@@ -13,7 +13,7 @@ Trivia
 
 External links
 
-[PabloDraw](https://picoe.ca/products/pablodraw/) Editor homepage
-[PabloView](http://picoe.ca/products/pabloview) for Windows ANSI/ASCII viewer for Microsoft Windows; requires .NET Framework
+* [PabloDraw](https://picoe.ca/products/pablodraw/) Editor homepage
+* [PabloView](http://picoe.ca/products/pabloview) for Windows ANSI/ASCII viewer for Microsoft Windows; requires .NET Framework
 
 Originally at: https://web.archive.org/web/20240517010837/https://en.wikipedia.org/wiki/PabloDraw
