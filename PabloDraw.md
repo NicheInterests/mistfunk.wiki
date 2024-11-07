@@ -15,5 +15,6 @@ External links
 
 * [PabloDraw](https://picoe.ca/products/pablodraw/) Editor homepage
 * [PabloView](http://picoe.ca/products/pabloview) for Windows ANSI/ASCII viewer for Microsoft Windows; requires .NET Framework
+* See also [our fanpage for older versions of PabloDraw](https://mistigris.org/pablo/pindex.html) and gallery of its interface and promotional art
 
 Originally at: https://web.archive.org/web/20240517010837/https://en.wikipedia.org/wiki/PabloDraw
