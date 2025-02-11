@@ -37,18 +37,18 @@ inverse block style (context: ASCII art)<br>
 shaded (context: ANSI art)<br>
 toon (context: ANSI art)
 
-GIF2ANS
-no tocar
-BIN
-XBIN
-FANSI 1 and 2
-AA (Japan)
-Shift-JIS
-Big 5
-text art
-textmode
-RTTY
-PETSCII
-ATASCII
-teletext
-IGS
+GIF2ANS<br>
+no tocar<br>
+BIN<br>
+XBIN<br>
+FANSI 1 and 2<br>
+AA (Japan)<br>
+Shift-JIS<br>
+Big 5<br>
+text art<br>
+textmode<br>
+RTTY<br>
+PETSCII<br>
+ATASCII<br>
+teletext<br>
+IGS<br>
