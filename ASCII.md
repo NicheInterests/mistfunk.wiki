@@ -41,7 +41,7 @@
     044 ,       060 <   076 L   092 \   108 l   124 |
     045 -       061 =   077 M   093 ]   109 m   125 }
     046 .       062 >   078 N   094 ^   110 n   126 ~
-    047 /       063 ?   079 O   095 _   111 o</pre>
+    047 /       063 ?   079 O   095 _   111 o </pre></p>
 
     There are other characters in the set (with the numbers 0 - 31 and
     127), but they can do unexpected things depending on the reader and/or
