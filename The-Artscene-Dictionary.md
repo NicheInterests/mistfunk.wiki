@@ -6,27 +6,27 @@ Inspired by ESR's work on the Jargon File / Hacker's Dictionary and any number o
 Terms defined included:<p>
 
 [437 ART](https://github.com/NicheInterests/mistfunk/wiki/437-art)<br>
-ANSI<br>
-ANSI ART<br>
-ANSImation<br>
-ASCII<br>
-ASCII Art<br>
-ARTPACK<br>
-COLLY<br>
-COMIC RIP<br>
-COMPO<br>
-COPY-ART<br>
-COPY<br>
-DEMOSCENE<br>
-DISKMAG<br>
-ELITE<br>
-EMAG<br>
-LAMER<br>
-NO-COPY<br>
-PIXEL<br>
-RIP<br>
-SCAN<br>
-SCROLLER<p>
+[ANSI]ANSI(https://github.com/NicheInterests/mistfunk/wiki/ANSI)<br>
+[ANSI ART](https://github.com/NicheInterests/mistfunk/wiki/ANSI-art)<br>
+[ANSImation](https://github.com/NicheInterests/mistfunk/wiki/ANSImation)<br>
+[ARTPACK](https://github.com/NicheInterests/mistfunk/wiki/artpack)<br>
+[ASCII](https://github.com/NicheInterests/mistfunk/wiki/ASCII)<br>
+[ASCII Art](https://github.com/NicheInterests/mistfunk/wiki/ANSI-art)<br>
+[COLLY](https://github.com/NicheInterests/mistfunk/wiki/colly)<br>
+[COMIC RIP](https://github.com/NicheInterests/mistfunk/wiki/comic-rip)<br>
+[COMPO](https://github.com/NicheInterests/mistfunk/wiki/compo)<br>
+[COPY-ART](https://github.com/NicheInterests/mistfunk/wiki/copy%E2%80%90art)<br>
+[COPY](https://github.com/NicheInterests/mistfunk/wiki/copy)<br>
+[DEMOSCENE](https://github.com/NicheInterests/mistfunk/wiki/demoscene)<br>
+[DISKMAG](https://github.com/NicheInterests/mistfunk/wiki/diskmag)<br>
+[ELITE](https://github.com/NicheInterests/mistfunk/wiki/elite)<br>
+[EMAG](https://github.com/NicheInterests/mistfunk/wiki/emag)<br>
+[LAMER](https://github.com/NicheInterests/mistfunk/wiki/lamer)<br>
+[NO COPY](https://github.com/NicheInterests/mistfunk/wiki/no-copy)<br>
+[PIXEL](https://github.com/NicheInterests/mistfunk/wiki/pixel)<br>
+[RIP](https://github.com/NicheInterests/mistfunk/wiki/rip)<br>
+[SCAN](https://github.com/NicheInterests/mistfunk/wiki/scan)<br>
+[SCROLLER](https://github.com/NicheInterests/mistfunk/wiki/scroller)<p>
 ﻿
 DEFINITIONS TO ADD:<p>
 ANSI art styles:<p>
@@ -36,3 +36,15 @@ block style (context: ASCII art)<br>
 inverse block style (context: ASCII art)<br>
 shaded (context: ANSI art)<br>
 toon (context: ANSI art)
+
+GIF2ANS
+no tocar
+BIN
+XBIN
+text art
+textmode
+RTTY
+PETSCII
+ATASCII
+teletext
+IGS
