@@ -5,7 +5,7 @@ Artscene groups listed here are organized bodies of artists within the undergrou
 Some artscene groups survived the transition to the internet during the 1990s. The surviving groups are either completely dedicated to modern, high resolution graphics, or release ANSI and ASCII art for nostalgic purposes. However, new groups continue to form to this day, adopting many of the habits of the older, BBS-driven artscene.
 
 Pages in category "Artscene groups"
-The following 9 pages are in this category, out of 9 total. [This list may not reflect recent changes](https://en.wikipedia.org/wiki/Wikipedia:FAQ/Categorization#Why_might_a_category_list_not_be_up_to_date?).
+The following 9 pages are in this category, out of 9 total.
 
 *
 [Minor artscene groups](https://en.wikipedia.org/wiki/Minor_artscene_groups)
@@ -16,3 +16,11 @@ B
 [Blade (artscene group)](https://en.wikipedia.org/wiki/Blade_(artscene_group))
 C
 [Creators of Intense Art](https://en.wikipedia.org/wiki/Creators_of_Intense_Art)
+D
+[Dark Illustrated](https://en.wikipedia.org/wiki/Dark_Illustrated)
+F
+[Fire (artscene group)](https://en.wikipedia.org/wiki/Fire_(artscene_group))
+I
+[ICE Advertisements](https://en.wikipedia.org/wiki/ICE_Advertisements)
+S
+[Superior Art Creations](https://en.wikipedia.org/wiki/Superior_Art_Creations)
