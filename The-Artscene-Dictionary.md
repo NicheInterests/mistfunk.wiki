@@ -6,7 +6,7 @@ Inspired by ESR's work on the Jargon File / Hacker's Dictionary and any number o
 Terms defined included:<p>
 
 [437 ART](https://github.com/NicheInterests/mistfunk/wiki/437-art)<br>
-[ANSI]ANSI(https://github.com/NicheInterests/mistfunk/wiki/ANSI)<br>
+[ANSI](https://github.com/NicheInterests/mistfunk/wiki/ANSI)<br>
 [ANSI ART](https://github.com/NicheInterests/mistfunk/wiki/ANSI-art)<br>
 [ANSImation](https://github.com/NicheInterests/mistfunk/wiki/ANSImation)<br>
 [ARTPACK](https://github.com/NicheInterests/mistfunk/wiki/artpack)<br>
@@ -41,6 +41,10 @@ GIF2ANS
 no tocar
 BIN
 XBIN
+FANSI 1 and 2
+AA (Japan)
+Shift-JIS
+Big 5
 text art
 textmode
 RTTY
