@@ -15,3 +15,5 @@ respective platforms. <br>
     ISO-646).
 
 from [The Artscene Dictionary](https://github.com/NicheInterests/mistfunk/wiki/The-Artscene-Dictionary)
+
+["ASCII art" at Wikipedia](https://en.wikipedia.org/wiki/ASCII_art) contains a great deal further information and, hopefully, is in no imminent danger of removal from there.
