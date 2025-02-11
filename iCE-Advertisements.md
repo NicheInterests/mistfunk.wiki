@@ -1,4 +1,4 @@
-["iCE Advertisements" at Wikipedia] contains a great deal of good information on this subject which I am mirroring here in the event that it gets removed from there:
+["iCE Advertisements" at Wikipedia](https://en.wikipedia.org/wiki/ICE_Advertisements) contains a great deal of good information on this subject which I am mirroring here in the event that it gets removed from there:
 
 iCE Advertisements (or more commonly and accurately simply "iCE") is a [digital art](https://en.wikipedia.org/wiki/Digital_art) group founded in Canada by Many Axe (later Frozen Tormentor) in 1991. Although the expanded title is rarely ever used, iCE is an acronym for Insane Creators Enterprise. iCE, along with [ACiD Productions](https://en.wikipedia.org/wiki/ACiD_Productions), was one of the most prominent and critically successful groups on the [underground computer artscene](https://en.wikipedia.org/wiki/Artscene).[[1]](https://en.wikipedia.org/wiki/ICE_Advertisements#cite_note-bbsdoc-1)
 
