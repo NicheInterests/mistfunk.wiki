@@ -1,0 +1,57 @@
+This is a mirror of ["RaD Man" on Wikipedia](https://en.wikipedia.org/wiki/RaD_Man):
+
+Christian Wirth (born in the 1970s), better known by the [pseudonym](https://en.wikipedia.org/wiki/Pseudonym) RaD Man, is an American computer [artist](https://en.wikipedia.org/wiki/Artist) and [historian](https://en.wikipedia.org/wiki/Historian). He works in the field of [ANSI art](https://en.wikipedia.org/wiki/ANSI_art), a method of creating art using a limited set of [text characters](https://en.wikipedia.org/wiki/Code_page_437) and [color](https://en.wikipedia.org/wiki/Color) [escape codes](https://en.wikipedia.org/wiki/ANSI_escape_code) based loosely on the relevant [ANSI](https://en.wikipedia.org/wiki/American_National_Standards_Institute) standard ([X3.64](https://en.wikipedia.org/wiki/ANSI_escape_code): [Control Sequences](https://en.wikipedia.org/wiki/Escape_sequence) for [Video Terminals](https://en.wikipedia.org/wiki/Computer_terminal) and [Peripherals](https://en.wikipedia.org/wiki/Peripheral)).
+
+RaD Man was initially involved with the [Aces of ANSI Art](https://en.wikipedia.org/wiki/Aces_of_ANSI_Art) (AAA), an organization which created ANSI artwork for a number of computer [bulletin board systems](https://en.wikipedia.org/wiki/Bulletin_board_system) from 1989 to 1991. With others, he created the "ANSI Creators in Demand" group (also known as [ACiD](https://en.wikipedia.org/wiki/ACiD_Productions)).[[1]](https://en.wikipedia.org/wiki/RaD_Man#cite_note-BBSDoc-1)
+
+Starting in 1990, ACiD released artwork on an ad hoc network of BBSes, updating a collection of art known as the ACiD Acquisition by sending a [compressed](https://en.wikipedia.org/wiki/Data_compression) file of all the completed work up to that time. By 1992, the increasing file size made this process impractical, and this led to the development of the [artpack](https://en.wikipedia.org/wiki/Artpack), where groups of artists (including ACiD) would upload monthly update packages instead.[[2]](https://en.wikipedia.org/wiki/RaD_Man#cite_note-citylights-2) In early 2004, RaD Man directed and produced ACiD Acquisition Update #100, colloquially known as "ACiD-100, the final artpack released by ACiD as a group.[[3]](https://en.wikipedia.org/wiki/RaD_Man#cite_note-tsifra-3)
+
+In 1996, RaD Man founded the ACiD Artpacks Archive to collect the artpacks created by the [hundreds of groups](http://artscene.textfiles.com/artpacks/) that followed in ACiD's footsteps. This collection eventually was transferred to [DVD](https://en.wikipedia.org/wiki/DVD) as Dark Domain: the artpacks.acid.org collection in 2004.[[4]](https://en.wikipedia.org/wiki/RaD_Man#cite_note-4)[[5]](https://en.wikipedia.org/wiki/RaD_Man#cite_note-5)[[6]](https://en.wikipedia.org/wiki/RaD_Man#cite_note-6)[[7]](https://en.wikipedia.org/wiki/RaD_Man#cite_note-darkdomain-7)
+
+Since 2002, RaD Man has worked as a historian and [spokesperson](https://en.wikipedia.org/wiki/Spokesperson) for the [artscene](https://en.wikipedia.org/wiki/Computer_art_scene), collecting information and [interviews](https://en.wikipedia.org/wiki/Interview) with the artists involved, and creating reports and presentations on the [lineage](https://en.wikipedia.org/wiki/History) of computer art. Some of this work includes The ARTS, a [talk radio](https://en.wikipedia.org/wiki/Talk_radio) show which discusses the many different facets of the creative [computer underground](https://en.wikipedia.org/wiki/Computer_art_scene) scenes [[8]](https://en.wikipedia.org/wiki/RaD_Man#cite_note-8) and the [Pilgrimage](https://en.wikipedia.org/wiki/Pilgrimage_(demoparty)) 2004 [demoparty](https://en.wikipedia.org/wiki/Demoscene#Parties).[[9]](https://en.wikipedia.org/wiki/RaD_Man#cite_note-3dluvr-9)[[10]](https://en.wikipedia.org/wiki/RaD_Man#cite_note-10)
+
+In 2006, RaD Man became a member of [cDc's](https://en.wikipedia.org/wiki/Cult_of_the_Dead_Cow) [Ninja Strike Force](https://en.wikipedia.org/wiki/Cult_of_the_Dead_Cow#Ninja_Strike_Force).[[11]](https://en.wikipedia.org/wiki/RaD_Man#cite_note-11)
+
+In 2007, he co-founded Blockparty with [Jason Scott](https://en.wikipedia.org/wiki/Jason_Scott_Sadofsky), a North American [demoparty](https://en.wikipedia.org/wiki/Demoscene#Parties).[[12]](https://en.wikipedia.org/wiki/RaD_Man#cite_note-hugi33-12) The event was produced in cooperation with [Notacon](https://en.wikipedia.org/wiki/Notacon) and took place annually in [Cleveland](https://en.wikipedia.org/wiki/Cleveland), Ohio, from 2007 to 2010.
+
+In November 2009, ANSI art group Blocktronics paid tribute to RaD Man and his contributions to the ANSI art scene by releasing an artpack titled "Codename Chris Wirth".[[13]](https://en.wikipedia.org/wiki/RaD_Man#cite_note-13)
+
+External links
+Interviews
+1992 - RaD Man interviews Ian Davis, author of TheDraw ANSI [edit](https://en.wikipedia.org/w/index.php?title=RaD_Man&action=edit&section=1)or
+1992 - NOT! magazine interview with RaD Man
+1994 - [Corruption magazine interview with RaD Man](https://web.archive.org/web/20040907032038/http://www.acid.org/radman/interviews/interview-radman-1994-corruption_emag-eternal_lie.txt)
+1994 - [Distorted magazine interview with RaD Man](https://web.archive.org/web/20040907031940/http://www.acid.org/radman/interviews/interview-radman-1994-distorted_emag-deeply_disturbed.txt)
+1995 - [Jonas magazine interview with RaD Man](https://web.archive.org/web/20041207173237/http://www.acid.org/radman/interviews/interview-radman-1995-jonas_emag-mogel.txt)
+1996 - [Beyond the Horizon interview with RaD Man](https://web.archive.org/web/20040907032309/http://www.acid.org/radman/interviews/interview-radman-1996-beyond_the_horizon-shivan_bastard.txt)
+1997 - [Acrylic magazine interview with RaD Man (reprint)](https://web.archive.org/web/20040907031907/http://www.acid.org/radman/interviews/interview-radman-1997-acrylic_reprint-whodini.html) [.ANS version (original)](https://web.archive.org/web/20040907032137/http://www.acid.org/radman/interviews/interview-radman-1997-acrylic_weekly-whodini.ans)
+1998 - [Woezine magazine interview with RaD Man](https://web.archive.org/web/20041207174025/http://www.acid.org/radman/interviews/interview-radman-1998-woezine-diadem.txt)
+1999 - [Acheron.org interview with RaD Man](https://web.archive.org/web/20040907031924/http://www.acid.org/radman/interviews/interview-radman-1999-acheron-dangermouse.html)
+2002 - [Interview with RaD Man](http://www.bbsdocumentary.com/photos/051radman/index.html) for the independent documentary film, [BBS: The Documentary](https://en.wikipedia.org/wiki/BBS:_The_Documentary)
+2003 - [iCE.org interview with RaD Man](https://web.archive.org/web/20041207174201/http://www.acid.org/radman/interviews/interview-radman-2003-ice-slothy.html)
+2004 - [Tsifra magazine interview with RaD Man](https://web.archive.org/web/20081017003223/http://www.acid.org/radman/interviews/interview-radman-2004-tsifra-jashiin-combined.html) (translated in both [English](https://en.wikipedia.org/wiki/English_language) and [Russian](https://en.wikipedia.org/wiki/Russian_language))
+2004 - [3dluvr.com interview with RaD Man and Legalize](http://www.3dluvr.com/content/article/144) concerning Pilgrimage 2004 and the state of the scene
+2007 - [Hugi Magazine interview with RaD Man and Jason Scott](http://www.hugimag.co.uk/online/hugi33/hugi%2033%20-%20demoscene%20interviews%20polaris%20jason%20scott%20and%20rad%20man%20of%20block%20party%20organizing.htm) concerning Blockparty 2007
+Speeches
+2004 - ["The Art of Textmode"](https://web.archive.org/web/20041012222106/http://www.assembly.org/seminars/speakers/others) at [Assembly 2004](https://en.wikipedia.org/wiki/Assembly_demo_party), August 5, 2004 - August 8, 2004
+2004 - [Jason Scott and RaD Man (ACiD) - 100 Years of the Computer Art Scene](https://archive.org/audio/audio-details-db.php?collectionid=notacon-artscene-2004-04-24&collection=textfiles_audio) Presented at [Notacon](https://en.wikipedia.org/wiki/Notacon) 1, April, 2004
+2005 - [Steering an Art Collective](https://web.archive.org/web/20050410031933/http://www.notacon.org/speakers.html#wirth) at [Notacon](https://en.wikipedia.org/wiki/Notacon)
+2005 - [Beyond ASCII the Art of Textmode](https://web.archive.org/web/20060103041712/http://www.deviantartsummit.com/news/32/) at the [DeviantArt Summit](https://en.wikipedia.org/wiki/DeviantArt#deviantART_Summit)
+2007 - [T506 - Self Publishing in the Underground](http://video.google.com/videoplay?docid=3533339596291562602&hl=en) at [DefCon](https://en.wikipedia.org/wiki/DefCon) 15, August 4, 2007
+Miscellaneous
+[Christian Wirth](https://www.imdb.com/name/nm1932774/) at [IMDb](https://en.wikipedia.org/wiki/IMDb_(identifier))
+[Official page](http://radman1.deviantart.com/) on DeviantArt
+References
+ Jason Scott (2005). "BBS: The Documentary" (DVD). Boston, Massachusetts: Bovine Ignition Systems.
+ Hargadon, Michael A. "[Like City Lights, Receding: ANSi Artwork and the Digital Underground, 1985-2000](http://spectrum.library.concordia.ca/7341/)." Concordia University, March 18, 2011. Retrieved October 18, 2011.
+ Jashiin (August 2004). ["Exclusive interview with RaD Man (Russian and English)"](https://web.archive.org/web/20081017003223/http://www.acid.org/radman/interviews/interview-radman-2004-tsifra-jashiin-combined.html). Tsifra Magazine. Archived from [the original](http://www.acid.org/radman/interviews/interview-radman-2004-tsifra-jashiin-combined.html) on October 17, 2008. Retrieved March 31, 2013.
+ [dark+domain: the artpacks.acid.org collection](http://cd.textfiles.com/darkdomain/whatisit.html)
+ [Dark Domain – Defacto2](http://www.defacto2.net/commercial/dark-domain)
+ [Dark + domain : the artpacks.acid.org collection (Computer file, 2004) [WorldCat.org]](https://www.worldcat.org/oclc/70198786)
+ Dark Domain: the artpacks.acid.org collection. San Jose, California: ACiD Productions. 2003. [ISBN](https://en.wikipedia.org/wiki/ISBN_(identifier)) [0-9746537-0-5](https://en.wikipedia.org/wiki/Special:BookSources/0-9746537-0-5).
+ [The ARTS :: Artscene Radio Talk Show](https://web.archive.org/web/20060507155100/http://www.acid.org/radio/)
+ Caballero, Enrique (August 29, 2004). ["Pilgrimage Inc Interview - Pilgrimage Demo Party 2004"](https://web.archive.org/web/20120204063640/http://www.acid.org/images/pilgrimage04/interview/interview-pilgrimage-2004-3dluvr-ccrat.html). 3DLUVR. Archived from [the original](http://www.acid.org/images/pilgrimage04/interview/interview-pilgrimage-2004-3dluvr-ccrat.html) on February 4, 2012. Retrieved March 31, 2013.
+ ["Pilgrimage website"](https://web.archive.org/web/20050305191933/http://pilgrimage.scene.org/). Pilgrimage, Inc. Archived from [the original](http://pilgrimage.scene.org/) on March 5, 2005. Retrieved 2013-03-31.
+ [CULT OF THE DEAD COW: Brand New NSFer & HAWT NEW musical release!!!](http://w3.cultdeadcow.com/cms/2006/06/brand-new-nsf-1.html)
+ Polaris (April 2007). ["Interview with Jason Scott and RaD Man"](http://hugi.scene.org/online/hugi33/hugi%2033%20-%20demoscene%20interviews%20polaris%20jason%20scott%20and%20rad%20man%20of%20block%20party%20organizing.htm). Hugi Magazine Issue 33. Retrieved March 31, 2013.
+ ["Blocktronics website"](https://web.archive.org/web/20091022091854/http://blocktronics.net/gallery/blocktronics-codename-chris-wirth/). Blocktronics. Archived from [the original](http://blocktronics.net/gallery/blocktronics-codename-chris-wirth/) on 2009-10-22. Retrieved 2013-03-31.
