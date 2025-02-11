@@ -5,8 +5,6 @@
         from others who would commonly use famous or not so famous 
         photographs of professional female models such as Cindy Crawford,
         sometimes nude or scantily clad as their source.  <p>
-
-
         Generally when something is referred to as a copy, this does not
         imply it is a "scan".<br>
 (See also: Scan, Rip)
