@@ -52,3 +52,6 @@ PETSCII<br>
 ATASCII<br>
 teletext<br>
 IGS<br>
+Acheron<br>
+Superunknown<br>
+the Blender<br>
