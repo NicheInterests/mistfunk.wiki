@@ -27,3 +27,5 @@ See Also: 437 Art<br>
 (source: everything2.com)<p>
 
 from [The Artscene Dictionary](https://github.com/NicheInterests/mistfunk/wiki/The-Artscene-Dictionary)
+
+["ANSI art" at Wikipedia](https://en.wikipedia.org/wiki/ANSI_art) likely contains a lot more information and is hopefully unlikely to disappear there anytime soon.
