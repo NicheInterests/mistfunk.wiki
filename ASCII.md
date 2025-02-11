@@ -45,10 +45,10 @@
 
 </pre></p>
 
-    <p>There are other characters in the set (with the numbers 0 - 31 and
+    There are other characters in the set (with the numbers 0 - 31 and
     127), but they can do unexpected things depending on the reader and/or
     platform viewer is using, so PLEASE DON'T USE THEM in your pictures 
     (except characters 10 and or 13 which are used to insert a new-line
-    by a wide variety of Operating Systems).<p>
+    by a wide variety of Operating Systems).
 
 from [The Artscene Dictionary](https://github.com/NicheInterests/mistfunk/wiki/The-Artscene-Dictionary)
