@@ -14,4 +14,4 @@ respective platform. <br>
     printable characters in the ASCII character set (as defined in
     ISO-646).
 
-<p>from [The Artscene Dictionary](https://github.com/NicheInterests/mistfunk/wiki/The-Artscene-Dictionary)
+from [The Artscene Dictionary](https://github.com/NicheInterests/mistfunk/wiki/The-Artscene-Dictionary)
