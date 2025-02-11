@@ -5,7 +5,7 @@ Inspired by ESR's work on the Jargon File / Hacker's Dictionary and any number o
 
 Terms defined included:<p>
 
-437 ART<br>
+[437 ART](https://github.com/NicheInterests/mistfunk/wiki/437-art)<br>
 ANSI<br>
 ANSI ART<br>
 ANSImation<br>
