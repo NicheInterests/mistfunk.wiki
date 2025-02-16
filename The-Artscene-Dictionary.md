@@ -37,23 +37,24 @@ inverse block style (context: ASCII art)<br>
 shaded (context: ANSI art)<br>
 toon (context: ANSI art)
 
-GIF2ANS<br>
-no tocar<br>
-BIN<br>
-XBIN<br>
-FANSI 1 and 2<br>
 AA (Japan)<br>
-Shift-JIS<br>
+Acheron<br>
+ANSCII<br>
+ATASCII<br>
 Big 5<br>
+BIN<br>
+FANSI 1 and 2 and 3<br>
+GIF2ANS<br>
+IGS<br>
+no tocar<br>
+PETSCII<br>
+RTTY<br>
+SAUCE<br>
+Shift-JIS<br>
+SPOON<br>
+Superunknown<br>
+teletext<br>
 text art<br>
 textmode<br>
-RTTY<br>
-PETSCII<br>
-ATASCII<br>
-teletext<br>
-IGS<br>
-Acheron<br>
-Superunknown<br>
 the Blender<br>
-SAUCE<br>
-SPOON<br>
+XBIN<br>
