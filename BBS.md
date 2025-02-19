@@ -1,4 +1,6 @@
-This is a mirror of the text of ["Bulletin Board System" on Wikipedia](https://en.wikipedia.org/wiki/Bulletin_board_system):
+About ten years before it began purging itself of underground artscene topics, Wikipedia also suffered a wave of removal of topics pertaining to Bulletin Board Systems.  In a venture similar to our own here, Josh "[Kirkman]" Renaud mirrored the BBS-related articles at the [Break Into Chat Wiki](https://breakintochat.com/), which explores many BBS-related topics in greater depth than we can get into here (or on Wikipedia, apparently.)  
+
+That said, here is a mirror of the text of the Wikipedia entry for ["Bulletin Board System" on Wikipedia](https://en.wikipedia.org/wiki/Bulletin_board_system), which is likely sufficiently noteworthy that it won't be going anywhere anytime soon:
 
 A bulletin board system (BBS), also called a computer bulletin board service (CBBS),[1] is a computer server running software that allows users to connect to the system using a terminal program. Once logged in, the user performs functions such as uploading and downloading software and data, reading news and bulletins, and exchanging messages with other users through public message boards and sometimes via direct chatting. In the early 1980s, message networks such as FidoNet were developed to provide services such as NetMail, which is similar to internet-based email.[2]
 
