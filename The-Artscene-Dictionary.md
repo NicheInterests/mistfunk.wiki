@@ -34,20 +34,29 @@ oldschool (context: ASCII art)<br>
 newschool (context: ASCII art)<br>
 block style (context: ASCII art)<br>
 inverse block style (context: ASCII art)<br>
+phunk (context: ANSI art)<br>
 shaded (context: ANSI art)<br>
 toon (context: ANSI art)
 
 AA (Japan)<br>
 Acheron<br>
 ANSCII<br>
+artgroup<br>
+artscene<br>
 ATASCII<br>
+Back to the BBS<br>
+BBS: The Documentary<br>
 Big 5<br>
 BIN<br>
+the Blender<br>
+Blocktronics<br>
 FANSI 1 and 2 and 3<br>
 GIF2ANS<br>
 IGS<br>
 no tocar<br>
+Paleotronic<br>
 PETSCII<br>
+Public Domain<br>
 RTTY<br>
 SAUCE<br>
 Shift-JIS<br>
@@ -56,5 +65,6 @@ Superunknown<br>
 teletext<br>
 text art<br>
 textmode<br>
-the Blender<br>
+underground<br>
+warez<br>
 XBIN<br>
