@@ -41,6 +41,7 @@ toon (context: ANSI art)
 AA (Japan)<br>
 Acheron<br>
 ANSCII<br>
+ANSI music<br>
 artgroup<br>
 artscene<br>
 ATASCII<br>
@@ -49,9 +50,11 @@ BBS: The Documentary<br>
 Big 5<br>
 BIN<br>
 the Blender<br>
+blinking<br>
 Blocktronics<br>
 FANSI 1 and 2 and 3<br>
 GIF2ANS<br>
+icecolor<br>
 IGS<br>
 no tocar<br>
 Paleotronic<br>
