@@ -1,4 +1,4 @@
-"[ACiD Productions](https://en.wikipedia.org/wiki/ACiD_Productions)" at Wikipedia] contains a great deal of useful information, which I am mirroring here in the event that it gets removed from there:
+"[ACiD Productions](https://en.wikipedia.org/wiki/ACiD_Productions)" at Wikipedia contains a great deal of useful information, which I am mirroring here in the event that it gets removed from there:
 
 ACiD Productions (ACiD) was a digital art group. Founded in 1990, the group originally specialized in [ANSI artwork](https://github.com/NicheInterests/mistfunk/wiki/ANSI-art) for [bulletin board systems](https://github.com/NicheInterests/mistfunk/wiki/BBS) (BBS). Later, they extended their reach into other graphical media and computer software development. During the BBS era, their biggest competitor was [iCE Advertisements](https://en.wikipedia.org/wiki/ICE_Advertisements).
 
@@ -32,6 +32,6 @@ The ARTS (news/talk radio)<br>
 pHluid Radio (music)<br>
 ACiD Radio (music)<p>
 References:<p>
- Garrett, Ben (2004-04-27). "Online Software Piracy of the Last Millennium". defacto2.net. "ACID (ANSI Creators In Demand) were the first of these international groups, trendsetters who originally specialised in ANSI art and ANSIMation ads. They earned their reputation at being one of the best groups by creating art for the best pirate boards of the time."<br>
+ Garrett, Ben (2004-04-27). "Online Software Piracy of the Last Millennium". defacto2.net. "ACID (ANSI Creators In Demand) were the first of these international groups, trendsetters who originally specialised in ANSI art and [ANSIMation](https://github.com/NicheInterests/mistfunk/wiki/ANSImation) ads. They earned their reputation at being one of the best groups by creating art for the best pirate boards of the time."<br>
  Hargadon, Michael A. "Like City Lights, Receding: ANSi Artwork and the Digital Underground, 1985-2000." Concordia University, 2011-03-18. Retrieved 2011-10-18.<br>
  "Artscene". BBS: The Documentary. 2005.
