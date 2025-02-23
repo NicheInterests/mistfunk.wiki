@@ -21,7 +21,7 @@ Danet, Brenda. "Cyberpl@y: Communicating Online". Oxford, UK: Berg Publishers, 2
 Hacker Chronicles, CD-Rom, produced and distributed by P-80 Systems.
 Scott, Jason. "[BBS: The Documentary]" (DVD). Boston, MA, USA: Bovine Ignition Systems, 2005.<br>
 Wands, Bruce (2006). Art of the Digital Age, London: Thames & Hudson.<br>
-[Zetter, Kim]. ["How Humble BBS Begat Wired World"](https://www.wired.com/news/culture/0,1284,67776,00.html). Wired News. June 8, 2005. Retrieved October 27, 2005.<p>
+Zetter, Kim. ["How Humble BBS Begat Wired World"](https://www.wired.com/news/culture/0,1284,67776,00.html). Wired News. June 8, 2005. Retrieved October 27, 2005.<p>
 References:<p>
  "BBSing.com, Aces of Ansi Art". ReadMe file of aaa-8991.zip. Retrieved March 18, 2010.<br>
  Jason Scott (2005). "BBS: The Documentary". Boston, MA: Bovine Ignition Systems.<br>
