@@ -7,3 +7,29 @@ The earliest Internet access in the area was first exclusively for UBC staff and
 Also present in 604's local manifestation of cyberspace were of course the underground bulletin boards (running [Forum hack]s such as [Telegard] and especially [Renegade]) that you wouldn't find on the PD BBS lists, where warez, porn (primarily erotic stories), and "anarchy" or [h/p/a] [tfile]s were traded among users who were able to not only find the phone number to begin with but also provide the [NUP (New User Password)].  And among them, you would find flashier BBSes decorated with a higher grade of [ANSI art], as this underground realm also consisted of the BBSes advertised by [elite] artists whose advertisements (not just ANSI screens, but also "[intro]s" and loaders, often juiced with [tracker] music) were collected and distributed in [artpack]s.  Shining examples of local group-agnostic underground [artscene] BBSes would include [Alpha Centauri] and [Atlantis]; the Mustang Ranch was the local ne plus ultra for 0-3 day warez ([Arkham Asylum] held down the oldwarez and erotic fiction beats) and Stonehenge was the local anarchy/free speech hub.  (And also, there was [TABNet].)
 
 Mistigris (as with its direct predecessors [iMPERiAL](https://github.com/NicheInterests/mistfunk/wiki/iMPERiAL), [NWA](https://github.com/NicheInterests/mistfunk/wiki/NWA-(New-Wave-Artists) ), [PAiN] and [POiSON]) was established in area code 604 and for most of the [Mist Classic] period of the late '90s primarily relied upon the local citizenry of its geographical area to populate its artpacks, though for the first few years we did also maintain an important output in Quebec City's [area code 418].  Consequently, in our online dealings and artwork, artists could feel free to make reference to local landmarks, politics and current events and their local colleagues and audiences could be expected to understand what the heck they were talking about.  Mist is still run and coordinated out of area code 604, but our ties to the 604 these days are primarily traditional -- after our 2014 reunion of local alumni, submissions originate from anywhere we can reach online, and we have featured artwork from artists on nearly every continent... but we will never forget the centrality of area code 604 to our early days, so we continue flying its flag to keep it real.
+
+...
+
+A brief timeline of area code 604 in tech and cyberspace:<p>
+
+1969: McDonald Dettwiler & Associates
+197x: phreaking hub - http://www.cs.ucsb.edu/~vigna/courses/cs279/HW1/rosenbaum71_bluebox.pdf<br>
+Sidney Development Corporation - Evolution (1981), Quest for Tire (1983)<br>
+Beyond the Tesseract (1983)<br>
+Distinctive Software (1983) -> EA Sports https://www.straight.com/article-198534/video-game-family-tree<br>
+1984: William Gibson writes Neuromancer.<br>
+Wimsy<br>
+MPR Teltech<br>
+Mainframe Entertainment (Reboot, 1990)<br>
+ICE Online (The Majic Realm, 1990)<br>
+Nettwerk Records - Moev - Zimmerkampf 1982, Skinny Puppy 1982, Front Line Assembly 1986, Delirium 1987 <br>
+Radical Entertainment (1991)<br>
+Gravis Ultrasound 1992<br>
+TABNet - 1993<br>
+Edgewise Electrolit Centre - 1994, Teen Telepoetics 1996<br>
+Douglas Coupland - Microserfs (1995)<br>
+Relic Entertainment (1997)<br>
+Barking Dog Studios (1998)<br>
+2002 - Game Neverending (crossed out) Flickr
+Hootsuite (2008)<br>
+2010 - Game Neverending (crossed out) Slack
