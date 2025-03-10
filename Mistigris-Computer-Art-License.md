@@ -21,22 +21,20 @@ Now, here's where the rubber meets the road:
 
 ...
 
-In the footsteps of ACiD Productions' much-derided 1995 [WE-WILL.SUE](https://16colo.rs/pack/acdu0595/WE-WILL.SUE) (which [we even poked fun at ourselves](https://mistigris.org/packs/MIST0415/we-will.sue.or-at-least-take-you-to.smallclaims.court_or.on-advice-from-our-legal-team_well-some-forum-posts-we-googled.use.intimidating-but-legallyunenforceable-boilerplate_to-send-you-a-ceaseanddesist-letter.asc)), this license was introduced in a sprawling, indulgent prototype form in MIST1220 (below), then tightened up at the end of 2020 to its current basic form (above, since updated to reflect emerging crypto, NFT and AI use cases).  It was first tested by Mikrobiiti Magazine in the summer of 2024, and was unexpectedly found being used by a different crew (who apparently agreed with our copyright terms) in March of 2025.
+In the footsteps of [ACiD Productions](https://github.com/NicheInterests/mistfunk/wiki/ACiD-Productions)' much-derided 1995 [WE-WILL.SUE](https://16colo.rs/pack/acdu0595/WE-WILL.SUE) (which [we even poked fun at ourselves](https://mistigris.org/packs/MIST0415/we-will.sue.or-at-least-take-you-to.smallclaims.court_or.on-advice-from-our-legal-team_well-some-forum-posts-we-googled.use.intimidating-but-legallyunenforceable-boilerplate_to-send-you-a-ceaseanddesist-letter.asc)), this license was introduced in a sprawling, indulgent prototype form in MIST1220 (below), then tightened up at the end of 2020 to its current basic form (above, since updated to reflect emerging crypto, NFT and AI use cases).  It was first tested by Mikrobiiti Magazine in the summer of 2024, and [was unexpectedly found being used by the chipshit crew](https://16colo.rs/pack/chipshit/License.txt) (who apparently agreed with our copyright terms) in March of 2025.
 
 The original version, including more explicit historical rationales for some of our decisions, follows:
 
 Gosh, here we are in the future, and here we are doing something these wild 
 and woolly info-anarchists of the '90s never in a million years anticipated: 
-stating out terms for fair use of the art contained in this archive.
-
+stating out terms for fair use of the art contained in this archive.<p>
 (We haven't just gotten uptight in our boneless dotage, actions on the part of 
 our fans and colleagues really have forced our hand in this matter!  We do 
 fully expect however that anyone viewing the artpacks on 16colo.rs or visiting 
 our website will have long since internalised all these unwritten guidelines, 
 and that it's the randos on social media -- who won't be visiting the source 
 or experiencing the works in their intended context, sand consequently... will 
-never be reading this in a million years -- we mostly need to worry about.)
-
+never be reading this in a million years -- we mostly need to worry about.)<p>
 There is an understanding that some parties are given license to use computer 
 art from artpacks.  If Bob draws an ANSI screen for John's BBS Deadly Bladez 
 and releases it in a g00bers artpack coordinated by TheDankGonch, it is 
@@ -52,8 +50,7 @@ reason (cough cough, Instagram) are unable to simply reshare the correctly-
 attributed posts we make, you should also feel at liberty to post the image 
 with full credit given to the original artist (ideally tagging them as your 
 choice of venue allows), which should be easy since we bake their ID into 
-every piece's filename in plaintext.
-
+every piece's filename in plaintext.<p>
 Can Bob print his art out on posters and sell them?  Absolutely, he made the 
 art!  (Well, Sam Kieth made the art, Bob just adapted it to ANSI, so he would 
 be pooh poohed from selling it at Fan Alley at a convention, and Sam might 
@@ -63,7 +60,7 @@ mutilate eg. for the needs of Deadly Bladez, to turn into a menu or use on a
 business card.  But don't sell your BBS' art on t-shirts if you didn't make 
 it, John, that's tremendously gauche!  Or if you want to go that way, license 
 the art from the creator.  No one else besides the original artists should be 
-manufacturing and vending merchandise featuring it.  You're not Bob or John?  
-Why are you even wondering, of course you need to go ask the original artist 
+manufacturing and vending merchandise featuring it.<p>
+You're not Bob or John?  Why are you even wondering, of course you need to go ask the original artist 
 for permission!  If you can't figure out how to contact them, please contact 
 US at info@mistigris.org and we will liaise on your behalf.
