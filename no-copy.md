@@ -5,6 +5,6 @@ antonym: copy (obviously)
 
 from [The Artscene Dictionary](https://github.com/NicheInterests/mistfunk/wiki/The-Artscene-Dictionary)
 
-Links:
-OG demoscene "no copy" gallery: http://www.kameli.net/nocopy/
-Where is the ANSI one?
+Links:<p>
+OG demoscene "no copy" gallery: http://www.kameli.net/nocopy/<br>
+modern ANSI art "no copy" gallery: https://rabioli.ca/nocopy/
