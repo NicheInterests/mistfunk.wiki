@@ -12,7 +12,7 @@ Mistigris (as with its direct predecessors [iMPERiAL](https://github.com/NicheIn
 
 A brief timeline of area code 604 in tech and cyberspace:<p>
 
-1969: McDonald Dettwiler & Associates
+1969: McDonald Dettwiler & Associates<br>
 197x: phreaking hub - http://www.cs.ucsb.edu/~vigna/courses/cs279/HW1/rosenbaum71_bluebox.pdf<br>
 Sidney Development Corporation - Evolution (1981), Quest for Tire (1983)<br>
 Beyond the Tesseract (1983)<br>
@@ -30,6 +30,6 @@ Edgewise Electrolit Centre - 1994, Teen Telepoetics 1996<br>
 Douglas Coupland - Microserfs (1995)<br>
 Relic Entertainment (1997)<br>
 Barking Dog Studios (1998)<br>
-2002 - Game Neverending (crossed out) Flickr
+2002 - Game Neverending (crossed out) Flickr<br>
 Hootsuite (2008)<br>
 2010 - Game Neverending (crossed out) Slack
