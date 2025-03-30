@@ -1,6 +1,6 @@
 **ARTPACK**<p>
 1. n. A package of artwork, historically released on a monthly
-                basis.  Original artpacks contained only ANSI art but now
+                basis.  Original artpacks contained only ANSI art but "now" [2004]
                 include ANSI, ASCII, high-resolution graphics,
                 music, animation and/or executable code.<p>
 2. n. What started out as an easier way to distribute artwork among BBSes grew
