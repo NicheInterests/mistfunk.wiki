@@ -12,7 +12,7 @@ the ECMA-48 standard, which shares both flaws. <P>
 3. n. [BBS jargon] The set of screen-painting codes that most MS-DOS and 
 Amiga computers accept. This comes from the ANSI.SYS device driver that
 must be loaded on an MS-DOS computer to view such codes. Unfortunately,
-neither DOS ANSI nor the BBS ANSIs derived from it exactly match the 
+neither DOS ANSI nor the [BBS](https://github.com/NicheInterests/mistfunk/wiki/BBS) ANSIs derived from it exactly match the 
 ANSI X3.64 terminal standard. For example, the ESC-[1m code turns on the
 bold highlight on large machines, but in IBM PC/MS-DOS ANSI, it turns on
 'intense' (bright) colors. Also, in BBS-land, the term 'ANSI' is often 
@@ -23,7 +23,7 @@ codes (a combination sometimes given the chimerical name [ANSCII](https://github
 
 4. n. [BBS jargon] The American National Standards Institute's (ANSI) Advanced Data Communication 
 Control Procedure (ADCCP) X3.64-1979 or 'ANSI X3.64-1979' for short.  To the
-common BBS user, simply 'ANSI' or 'ANSI-BBS'.  A textmode medium which consists
+common BBS user, simply 'ANSI' or 'ANSI-BBS'.  A [textmode] medium which consists
 of the standard IBM PC 256-character set (code page 437), enhanced by 16 
 foreground colors, 8 background colors, and the ability to control and move
 the cursor.<br>
