@@ -38,9 +38,10 @@ phunk (context: ANSI art)<br>
 shaded (context: ANSI art)<br>
 toon (context: ANSI art)
 
+1-bit<br>
+8-bit<br>
 AA (Japan)<br>
 Acheron<br>
-ANSCII<br>
 ANSI music<br>
 artgroup<br>
 artscene<br>
@@ -54,8 +55,10 @@ blinking<br>
 Blocktronics<br>
 FANSI 1 and 2 and 3<br>
 GIF2ANS<br>
+high ASCII<br>
 icecolor<br>
 IGS<br>
+low ASCII<br>
 no tocar<br>
 Paleotronic<br>
 PETSCII<br>
