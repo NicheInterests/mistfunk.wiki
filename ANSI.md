@@ -19,7 +19,7 @@ bold highlight on large machines, but in IBM PC/MS-DOS ANSI, it turns on
 used to imply that a particular computer uses or can emulate the IBM
 high-half character set from MS-DOS. Particular use depends on context.
 Occasionally, the vanilla ASCII character set is used with the color
-codes (a combination sometimes given the chimerical name [ANSCII]), but on BBSs, ANSI and 'IBM characters' tend to go together. <P>
+codes (a combination sometimes given the chimerical name [ANSCII](https://github.com/NicheInterests/mistfunk/wiki/ANSCII) ), but on BBSs, ANSI and 'IBM characters' tend to go together. <P>
 
 4. n. [BBS jargon] The American National Standards Institute's (ANSI) Advanced Data Communication 
 Control Procedure (ADCCP) X3.64-1979 or 'ANSI X3.64-1979' for short.  To the
