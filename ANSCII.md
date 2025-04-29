@@ -1,0 +1,3 @@
+A chimerical word typically indicating [ASCII art](https://github.com/NicheInterests/mistfunk/wiki/ASCII-art) made using [low ASCII] characters but taking advantage of the [ANSI](https://github.com/NicheInterests/mistfunk/wiki/ANSI) colours used in [ANSI art](https://github.com/NicheInterests/mistfunk/wiki/ANSI-art).  Pure ASCII art, by contrast, would be [monochrome].
+
+(Contrast with: [block ASCII], which is monochrome ASCII art made using [high ASCII] characters but not taking advantage of ANSI colour.)
