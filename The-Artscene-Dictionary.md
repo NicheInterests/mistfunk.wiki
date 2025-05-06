@@ -53,12 +53,15 @@ BIN<br>
 the Blender<br>
 blinking<br>
 Blocktronics<br>
+distro site<br>
 FANSI 1 and 2 and 3<br>
 GIF2ANS<br>
 high ASCII<br>
 icecolor<br>
 IGS<br>
+infofile<br>
 low ASCII<br>
+memberlist<br>
 no tocar<br>
 Paleotronic<br>
 PETSCII<br>
