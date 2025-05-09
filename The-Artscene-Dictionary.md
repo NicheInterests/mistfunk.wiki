@@ -62,6 +62,7 @@ IGS<br>
 infofile<br>
 low ASCII<br>
 memberlist<br>
+notepad<br>
 no tocar<br>
 Paleotronic<br>
 PETSCII<br>
