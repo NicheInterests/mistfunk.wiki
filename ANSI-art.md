@@ -5,7 +5,7 @@ and eight [blinking] ones. Manipulation of these (placement on the page
 akin to two-dimensional Lego) results in a visible, doublepluslow-resolution
 picture.  Though much recent subject matter has been original and/or
 abstract, traditionally it falls along the lines of comic book transcriptions.<br>
-(source: everything2.com)<p>
+(source: everything2.com -- heh, Cthulu wrote this definition there in 2000)<p>
 
 2. n. During the early to mid '90s, The ANSI [art scene] increasingly became a
 complex, soap opera-like world of competing groups, area codes and BBSes. Artists with
