@@ -69,7 +69,6 @@ Public Domain<br>
 RTTY<br>
 SAUCE<br>
 Shift-JIS<br>
-SPOON<br>
 Superunknown http://www.csusm.edu:80/public/guests/fm/su.html<br>
 teletext<br>
 text art<br>
