@@ -11,39 +11,15 @@ From the very beginning SAC had a very loose group structure. Members worked mos
 The role of the leader was primarily the task (which wasn't always simple) of collecting the new artwork produced by members and assembling the new SAC Art Pack, updating the group's NFO file and releasing the pack. This was not a problem because the leader of SAC Roy/SAC was also the [SysOp]of the SAC World headquarter BBS, "Closed Society".
 
 SAC artists created and still create today (when?) [ASCII art] & [ANSI art] art (.NFO release info file logos), [file_id.diz] logos , BBS artwork) and VGA pixel art for other computer groups, BBSess (bulletin board systems) and FTP sites, websites and more.
-SAC musicians created MOD and later also MP3 music; just as a standalone piece of art or to be used in "Intros", [Demo](https://en.wikipedia.org/wiki/Demo_(computer_programming)) and other programs such as "Installers".
-SAC "[coders](https://en.wikipedia.org/wiki/Coder)" or programmers programmed BBS ads, [Cracktros](https://en.wikipedia.org/wiki/Crack_intro) and [Intros](https://en.wikipedia.org/wiki/Introduction_(music)) using most of the time graphics and music created by fellow SAC Members.
+SAC musicians created MOD and later also MP3 music; just as a standalone piece of art or to be used in "Intros", [Demo] and other programs such as "Installers".
+SAC "coders" or programmers programmed BBS ads, [Cracktros] and [Intros] using most of the time graphics and music created by fellow SAC Members.
 SAC/PPE
 For a brief period, SAC also had a PPE (PCBoard Programming Executable) section; this was eventually separated out from SAC and became the PPE Group "Peanuts" (Abbreviation: PNS).
 
-PPE's are programs written in the proprietary [PCBoard](https://en.wikipedia.org/wiki/PCBoard) [Script Language](https://en.wikipedia.org/wiki/Scripting_programming_language) PPL (PCBoard Programming Language). They could only be used for PCBoard and no other [BBS Software](https://en.wikipedia.org/wiki/List_of_BBS_software). PCBoard was very popular at the time and was used by over 90% of the warez BBS systems that were running on a PC. The introduction of PPL in PCBoard Version 15.0 boosted the popularity of the until then fairly unknown BBS software by Clark Development. Up to this time the PC (warez) scene did not have a powerful BBS software that could compete with the Amiga BBS software Ami-Express (Short: Ami-X or simply /X). Almost all warez BBS systems running on [Amigas](https://en.wikipedia.org/wiki/Amiga) used /X. The PC adaptation of /X called PC Express saw a brief period of widespread use but was soon replaced by PCBoard 15.x.
+PPE's are programs written in the proprietary [PCBoard] Script Language PPL (PCBoard Programming Language). They could only be used for PCBoard and no other BBS Software. PCBoard was very popular at the time and was used by over 90% of the warez BBS systems that were running on a PC. The introduction of PPL in PCBoard Version 15.0 boosted the popularity of the until then fairly unknown BBS software by Clark Development. Up to this time the PC (warez) scene did not have a powerful BBS software that could compete with the Amiga BBS software Ami-Express (Short: Ami-X or simply /X). Almost all warez BBS systems running on Amigas used /X. The PC adaptation of /X called PC Express saw a brief period of widespread use but was soon replaced by PCBoard 15.x.
 
 All SAC PPE's and SAC Art Packs are available for download at the SAC founder's website. The official SAC website is currently under development.
 
-SAC today and tomorrow
-Towards the late 1990s, a good majority of [NFO](https://en.wikipedia.org/wiki/.nfo) file [ASCII art](https://en.wikipedia.org/wiki/ASCII_art) was created by various members of SAC. In 1999, lead ASCII artist ferrex ascended to the role of senior staff and leader, continuing to control the group to this day.
+Towards the late 1990s, a good majority of NFO file ASCII art was created by various members of SAC. In 1999, lead ASCII artist ferrex ascended to the role of senior staff and leader, continuing to control the group to this day.
 
 Now a globally operating organization, SAC employs approximately 40 artists and programmers worldwide [Ed. this seems impossible to believe by a conventional definition of "employed"] and continues to be one of the groups creating art for the warez scene.
-
-Gallery of works
-Dytec Ascii Logo by member artist Roy.
-Dytec Ascii Logo by member artist Roy.
- 
-Skylight BBS Ansi by member artist Roy.
-Skylight BBS Ansi by member artist Roy.
- 
-Energy VGA Logo by member artist Roy.
-Energy VGA Logo by member artist Roy.
-References
- [Hetero, un coder pas comme les autres](http://www.lkcc.org/hetero/selection_author.php) [Archived](https://archive.today/20070126001005/http://www.lkcc.org/hetero/selection_author.php) 2007-01-26 at [archive.today](https://en.wikipedia.org/wiki/Archive.today) (translated: Hetero, not a common coder) written by Line de Norvege (Line from Norway) PC Team Magazine (France), Issue #42, 01/1999, ISSN 1264-935X
- [Announcement of the release of SAC Pack #17](http://www.lkcc.org/hetero/selection_author.php) [Archived](https://archive.today/20070126001005/http://www.lkcc.org/hetero/selection_author.php) 2007-01-26 at [archive.today](https://en.wikipedia.org/wiki/Archive.today), mentioning Hetero, Dream Design and Roy and the group channel #SAC at the EFnet. PC Team Magazine (France), Issue #42, 01/1999, ISSN 1264-935X
-External links
-[Official Superior Art Creations website](http://www.superiorartcreations.com/) at SuperiorArtCreations.com
-[SAC Art Packs](http://www.roysac.com/sac-packs.html) available for download, with [file id.diz](https://en.wikipedia.org/wiki/File_id.diz)'s, comments and [NFO files](https://en.wikipedia.org/wiki/NFO_file) viewable on-line
-[Official homepage of the 1st SAC founder and group leader Roy](http://www.roysac.com/)
-[Dark Domain](https://web.archive.org/web/20040904031413/http://www.darkdomain.org/) The ACiD Artpacks Archive on DVD ([ISBN](https://en.wikipedia.org/wiki/ISBN_(identifier)) [0-9746537-0-5](https://en.wikipedia.org/wiki/Special:BookSources/0-9746537-0-5)), contains all SAC Packs until 2005
-[Video Captures of Cracktros created by SAC](https://www.youtube.com/view_play_list?p=C01587ED2DAB7040) ([YouTube.com](https://en.wikipedia.org/wiki/YouTube.com) playlist)
-Offline websites via Archive.org
-
-[Old Superior Art Creations website](https://web.archive.org/web/20030621125641/http://www.superiorart.org/) - superiorart.org snapshot on archive.org
-[Official homepage of the 2nd SAC founder Hetero](https://web.archive.org/web/20030621125641/http://www.lkcc.org/hetero/) (offline, via Archive.org)
