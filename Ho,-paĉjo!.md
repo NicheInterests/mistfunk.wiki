@@ -1,0 +1,1 @@
+Unofficial [Mist Classic](https://github.com/NicheInterests/mistfunk/wiki/Mist-Classic) greeting (a vague translation of "Hey, daddy-o!" in Esperanto) proposed on [KiTSCHNet](https://github.com/NicheInterests/mistfunk/wiki/KiTSCHNet) in the late '90s by Happyfish.
