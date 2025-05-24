@@ -6,5 +6,5 @@
 from [The Artscene Dictionary](https://github.com/NicheInterests/mistfunk/wiki/The-Artscene-Dictionary)
 
 Links:<p>
-OG demoscene "no copy?" gallery (usage: sarcastic) of copy art: http://www.kameli.net/nocopy/<br>
+OG demoscene "[no copy](https://github.com/NicheInterests/mistfunk/wiki/no-copy)?" gallery (usage: sarcastic) of copy art: http://www.kameli.net/nocopy/<br>
 modern ANSI art "no copy?" gallery: https://rabioli.ca/nocopy/
