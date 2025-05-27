@@ -4,7 +4,3 @@
 antonym: copy (obviously)
 
 from [The Artscene Dictionary](https://github.com/NicheInterests/mistfunk/wiki/The-Artscene-Dictionary)
-
-Links:<p>
-OG demoscene "no copy?" gallery (usage: sarcastic) of [copy art](https://github.com/NicheInterests/mistfunk/wiki/copy%E2%80%90art): http://www.kameli.net/nocopy/<br>
-modern ANSI art "no copy?" gallery: https://rabioli.ca/nocopy/
