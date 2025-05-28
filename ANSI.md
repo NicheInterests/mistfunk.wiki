@@ -29,3 +29,5 @@ foreground colors, 8 background colors, and the ability to control and move
 the cursor.<br>
 (source: artpacks.acid.org)<P>
 from [The Artscene Dictionary](https://github.com/NicheInterests/mistfunk/wiki/The-Artscene-Dictionary)
+
+5. Influential art exhibition at San Francisco's 20 GOTO 10 gallery Jan 12-Feb 3 2008, curated by Kevin "acidjazz" Olson and gallery owner Chris Abad, featuring classic historical [ANSI art](https://github.com/NicheInterests/mistfunk/wiki/ANSI-art) works by [ACiD](https://github.com/NicheInterests/mistfunk/wiki/ACiD-Productions) alumni Chris Lewis (aka Lord Jazz) and Jeff Lindsey (aka Somms).  Art was exhibited as prints in lightbox transparencies and on dedicated custom displays driven by parallax microcontrollers with SD cards soldered on to them.
