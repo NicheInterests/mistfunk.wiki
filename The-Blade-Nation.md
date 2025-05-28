@@ -4,7 +4,7 @@ Blade, also referred to as The Blade Nation, was an underground computer artscen
 
 The group was founded in New Jersey by ANSI artist Sub Zero, who quickly changed to Mindcrime after the first Blade release to avoid namespace conflict.
 
-Blade developed a long-standing rivalry with another artscene group headquartered in New Jersey, [Creators of Intense Art].
+Blade developed a long-standing rivalry with another artscene group headquartered in New Jersey, [Creators of Intense Art](https://github.com/NicheInterests/mistfunk/wiki/Creators-of-Intense-Art).
 
 At the end of 1996 Blade took part in the first successful [Mistigris World Tour] stop (BLDE9612), under which Mist released its artwork in other group's artpacks, as opposed to its own.
 
