@@ -11,6 +11,7 @@ Acheron<br>
 ACiDDraw<br>
 ACiDic<br>
 ACiDView<br>
+Acromania<br>
 Alpha Centauri<br>
 Amiga Topaz<br>
 Amish<br>
@@ -30,6 +31,7 @@ Back to the BBS<br>
 BBS: The Documentary<br>
 Big 5<br>
 BIN<br>
+BitchX<br>
 Bitcouver<br>
 bitmap<br>
 Blaze<br>
@@ -60,10 +62,12 @@ Dynix<br>
 Ebony Eyes<br>
 echomail<br>
 EdNet<br>
+EFNet<br>
+eggdrop bot<br>
 ENDOOM<br>
 Eto<br>
 EuphoniX<br>
-FANSI 1 (8bitMUSH) and 2 (??) and 3 (FART)<br>
+FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
 FidoNet<br>
 figlet<br>
 file_id.diz<br>
@@ -94,6 +98,7 @@ Integrity<br>
 Internet<br>
 intro<br>
 inverse block style<br>
+IRC<BR>
 Israfel<br>
 joint<br>
 JPETSCII<br>
@@ -111,13 +116,15 @@ memberlist<br>
 MIDI<br>
 minor artscene groups<br>
 Minus<br>
+MIRC<br>
+MIRCart<br>
 Misprint Manuscripts<br>
 Mistigris World Tour<br>
 modem<br>
 monochrome<br>
 Mortimer<br>
 MS-DOS<br>
-MUD<br>
+MUD (MUSH, MOO, MUCK, etc. MU* for the superclass)<br>
 music disk<br>
 Naid '95<br>
 Naid '96<br>
@@ -130,6 +137,7 @@ Null e-mag<br>
 NUP<br>
 oldschool<br>
 Ophidiac<br>
+ops<br>
 PAiN<br>
 Paleotronic<br>
 Patriot<br>
@@ -217,4 +225,5 @@ ASCII art<br>
 BBS<br>
 RadMan<br>
 RIP<br>
+SAC<br>
 etc.
