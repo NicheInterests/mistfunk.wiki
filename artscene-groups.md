@@ -20,3 +20,7 @@ I
 [ICE Advertisements](https://github.com/NicheInterests/mistfunk/wiki/iCE-Advertisements)
 S
 [Superior Art Creations](https://github.com/NicheInterests/mistfunk/wiki/Superior-Art-Creations)
+
+...
+
+for contemporary (post-2010) artscene reference, this should include: [Blocktronics], [Fuel], [Lazarus], [Galza], [Impure], [Break!ASCII], [Fire Dream], [Null e-mag], [Amish], [Sauna], and [Hermanas del Perro Magnético]
