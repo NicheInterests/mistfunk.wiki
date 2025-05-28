@@ -1,218 +1,220 @@
-#mist
-1-bit
-25-line mode
-50-line mode
-604 Music Disk
-8-bit
-8.3
-8bitMUSH
-AA (Japan)
-Acheron
-ACiDDraw
-ACiDic
-ACiDView
-Alpha Centauri
-Amiga Topaz
-Amish
-ANSI music
-ANSIlove
-April Fool's Pack
-area code 418
-Arkham Asylum
-Art of Beatz
-artgroup
-artpacks.org
-artscene
-ASCII Wars
-ATASCII
-Atlantis
-Back to the BBS
-BBS: The Documentary
-Big 5
-BIN
-Bitcouver
-bitmap
-Blaze
-blinking
-block ASCII
-block characters
-block style
-Blocktronics
-Break Into Chat
-Break!ASCII
-chatboard
-copyparty
-Crash '97
-Cthulu
-cyberspace
-Daemon's Gate
-Dark Domain
-de l'encre et des tripes
-demo
-demoparty
-dialup
-Digitallusions
-Digitizer
-distro site
-Durdraw
-Dynix
-Ebony Eyes
-echomail
-EdNet
-ENDOOM
-Eto
-EuphoniX
-FANSI 1 (8bitMUSH) and 2 (??) and 3 (FART)
-FidoNet
-figlet
-file_id.diz
-Fire Dream
-Fistful of Steel
-Forum hack
-freehand
-Fuel
-Galza
-GIF2ANS
-GOTHiC
-Gravis
-GRiP/AD
-h/p/a
-Hallucigenia
-Hermanas del Perro Magnético
-high ASCII
-hirez
-ICE Online
-icecolor
-iDraw
-IGS
-image viewer
-Impure
-infofile
-Infomatch
-Integrity
-Internet
-intro
-inverse block style
-Israfel
-joint
-JPETSCII
-Kaypro
-Kirkman
-Kithe
-kRAP
-landline
-Lazarus
-leetspeak
-long-distance
-low ASCII
-Lower Mainland
-memberlist
-MIDI
-minor artscene groups
-Minus
-Misprint Manuscripts
-Mistigris World Tour
-modem
-monochrome
-Mortimer
-MS-DOS
-MUD
-music disk
-Naid '95
-Naid '96
-New Media '95
-newschool
-no tocar
-Noel Gamboa
-notepad
-Null e-mag
-NUP
-oldschool
-Ophidiac
-PAiN
-Paleotronic
-Patriot
-PC-ASCII
-PETSCII
-pHluid
-phreaking
-phunk
-Pinion
-PLAYSCII
-POiSON
-Public Domain
-Radiance - both
-RAiD
-Reality
-Remorse
-Renegade
-RexPaint
-Revolt
-RTTY
-SAUCE
-Sauna
-ScrollZ
-senior staff
-shaded
-Shift-JIS
-sixel
-Sixteen Colors
-Sonic Equinox
-Soulz at Zero
-Superunknown http://www.csusm.edu:80/public/guests/fm/su.html
-TABNet
-TABNotes
-TDF
-Teen Telepoetics
-TeklordZ
-Telegard
-teletext
-terminal program
-text art
-textmode
-Textmod.es
-tfile
-the Blender
-the Clan
-the Edgewise Electrolit Centre
-The Immortal Syndicate
-The Jade Monkey
-The Living Closet
-The Majic Realm
-the Masters of Pixel Art
-The Narccissist
-The Product
-the Project
-The Screaming Tomato
-TheARTS
-toon
-tracker music
-Tradewars 2002
-Trideja
-Turner the Worm
-underground
-Uniserve
-Vancouver
-Vancouver Poetry Slam
-vector graphics
-VGANSI
-Videon
-warez
-WBT
-Wimsey
-Wizard BBS
-world headquarters
-XBIN
-zine
-ZZT
+#mist<br>
+1-bit<br>
+25-line mode<br>
+50-line mode<br>
+604 Music Disk<br>
+8-bit<br>
+8.3<br>
+8bitMUSH<br>
+AA (Japan)<br>
+Acheron<br>
+ACiDDraw<br>
+ACiDic<br>
+ACiDView<br>
+Alpha Centauri<br>
+Amiga Topaz<br>
+Amish<br>
+ANSI music<br>
+ANSIlove<br>
+April Fool's Pack<br>
+area code 418<br>
+Arkham Asylum<br>
+Art of Beatz<br>
+artgroup<br>
+artpacks.org<br>
+artscene<br>
+ASCII Wars<br>
+ATASCII<br>
+Atlantis<br>
+Back to the BBS<br>
+BBS: The Documentary<br>
+Big 5<br>
+BIN<br>
+Bitcouver<br>
+bitmap<br>
+Blaze<br>
+blinking<br>
+block ASCII<br>
+block characters<br>
+block style<br>
+Blocktronics<br>
+Break Into Chat<br>
+Break!ASCII<br>
+chatboard<br>
+Concrete<br>
+copyparty<br>
+Crash '97<br>
+Cthulu<br>
+cyberspace<br>
+Daemon's Gate<br>
+Dark Domain<br>
+de l'encre et des tripes<br>
+demo<br>
+demoparty<br>
+dialup<br>
+Digitallusions<br>
+Digitizer<br>
+distro site<br>
+Durdraw<br>
+Dynix<br>
+Ebony Eyes<br>
+echomail<br>
+EdNet<br>
+ENDOOM<br>
+Eto<br>
+EuphoniX<br>
+FANSI 1 (8bitMUSH) and 2 (??) and 3 (FART)<br>
+FidoNet<br>
+figlet<br>
+file_id.diz<br>
+Fire Dream<br>
+Fistful of Steel<br>
+Forum hack<br>
+freehand<br>
+Fuel<br>
+Galza<br>
+GIF2ANS<br>
+GOTHiC<br>
+Gravis<br>
+GRiP/AD<br>
+h/p/a<br>
+Hallucigenia<br>
+Hermanas del Perro Magnético<br>
+high ASCII<br>
+hirez<br>
+ICE Online<br>
+icecolor<br>
+iDraw<br>
+IGS<br>
+image viewer<br>
+Impure<br>
+infofile<br>
+Infomatch<br>
+Integrity<br>
+Internet<br>
+intro<br>
+inverse block style<br>
+Israfel<br>
+joint<br>
+JPETSCII<br>
+Kaypro<br>
+Kirkman<br>
+Kithe<br>
+kRAP<br>
+landline<br>
+Lazarus<br>
+leetspeak<br>
+long-distance<br>
+low ASCII<br>
+Lower Mainland<br>
+memberlist<br>
+MIDI<br>
+minor artscene groups<br>
+Minus<br>
+Misprint Manuscripts<br>
+Mistigris World Tour<br>
+modem<br>
+monochrome<br>
+Mortimer<br>
+MS-DOS<br>
+MUD<br>
+music disk<br>
+Naid '95<br>
+Naid '96<br>
+New Media '95<br>
+newschool<br>
+no tocar<br>
+Noel Gamboa<br>
+notepad<br>
+Null e-mag<br>
+NUP<br>
+oldschool<br>
+Ophidiac<br>
+PAiN<br>
+Paleotronic<br>
+Patriot<br>
+PC-ASCII<br>
+PETSCII<br>
+pHluid<br>
+phreaking<br>
+phunk<br>
+Pinion<br>
+PLAYSCII<br>
+POiSON<br>
+Public Domain<br>
+Radiance - both<br>
+RAiD<br>
+Reality<br>
+Remorse<br>
+Renegade<br>
+RexPaint<br>
+Revolt<br>
+RTTY<br>
+SAUCE<br>
+Sauna<br>
+ScrollZ<br>
+senior staff<br>
+shaded<br>
+Shift-JIS<br>
+sixel<br>
+Sixteen Colors<br>
+Sonic Equinox<br>
+Soulz at Zero<br>
+Superunknown http://www.csusm.edu:80/public/guests/fm/su.html<br>
+TABNet<br>
+TABNotes<br>
+TDF<br>
+Teen Telepoetics<br>
+TeklordZ<br>
+Telegard<br>
+teletext<br>
+terminal program<br>
+text art<br>
+textmode<br>
+Textmod.es<br>
+tfile<br>
+the Blender<br>
+the Clan<br>
+the Edgewise Electrolit Centre<br>
+The Immortal Syndicate<br>
+The Jade Monkey<br>
+The Living Closet<br>
+The Majic Realm<br>
+the Masters of Pixel Art<br>
+The Narccissist<br>
+the New Media Group<br>
+The Product<br>
+the Project<br>
+The Screaming Tomato<br>
+TheARTS<br>
+toon<br>
+tracker music<br>
+Tradewars 2002<br>
+Trideja<br>
+Turner the Worm<br>
+underground<br>
+Uniserve<br>
+Vancouver<br>
+Vancouver Poetry Slam<br>
+vector graphics<br>
+VGANSI<br>
+Videon<br>
+warez<br>
+WBT<br>
+Wimsey<br>
+Wizard BBS<br>
+world headquarters<br>
+XBIN<br>
+zine<br>
+ZZT<br>
 
 a good start!
 
 Plus some of the Wikipedia scrapes need to be radically revised:
 
-ANSI art
-ASCII art
-BBS
-RadMan
-RIP
+ANSI art<br>
+ASCII art<br>
+BBS<br>
+RadMan<br>
+RIP<br>
 etc.
