@@ -6,7 +6,7 @@ History
 
 Creators of Intense Art was founded during the summer of 1993 by a collective of ANSI artists and demo coders. Like other artscene groups at the time, members communicated primarily through the use of dial up bulletin board systems. The senior staff positions constantly changed hands during Cia's eight-year run, and it was ANSI artist Andrew Bell, under the pseudonym of Napalm, that kept the group on track . Though Napalm drifted in and out of the "president" position, he was always recognized as the head of Cia.
 
-Not unlike the rivalry between iCE and ACiD, there was highly visible competition between Cia and the members of artscene group [Blade](https://en.wikipedia.org/wiki/Blade_(artscene_group)).
+Not unlike the rivalry between iCE and ACiD, there was highly visible competition between Cia and the members of artscene group [Blade](https://github.com/NicheInterests/mistfunk/wiki/The-Blade-Nation).
 
 The 21st century was met with declining interest among Cia members, and the underground computer artscene in general. In early 2001, Napalm quietly disbanded Cia and its members pursued other artistic projects.
 
