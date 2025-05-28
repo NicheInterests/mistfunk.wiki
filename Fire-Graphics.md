@@ -8,7 +8,7 @@ In August 1995, Halaster quit ACiD and re-formed Fire. After its rebirth, Fire b
 
 Through most of its history, Fire was headquartered at The Regency BBS, located in Atlanta's 404 area code. The Regency was one of the few dial-up BBSs that transitioned to IP technology via use of the telnet protocol. This transition was short-lived and only marginally successful, but allowed Fire to retain its headquarters after most BBSs had closed. The Regency's geographic location contributed to the early history of the group, as most of its initial artistic roster hailed from Atlanta.
 
-In February 1997, Halaster stepped down from his leadership position and chose [hirez] artist God Among Lice, coordinator of the hirez section since April 1996, and ANSI artist Eerie to assume his duties of group leader and coordinator of the ANSI section respectively. After just one pack Eerie unexpectedly left the group and German ANSI artist Nail took over coordination of the ANSI section in April 1997, subsequently recruiting more European artists into the group's ranks.
+In February 1997, Halaster stepped down from his leadership position and chose [hirez] artist God Among Lice, coordinator of the hirez section since April 1996, and ANSI artist Eerie to assume his duties of group leader and coordinator of the ANSI section respectively. After just one pack Eerie unexpectedly left the group and German ANSI artist Nail took over coordination of the ANSI section in April 1997, subsequently recruiting more European artists into the group's ranks.  (Adding to the turmoil, April 1997 also saw Fire play host to the penultimate formal [Mistigris World Tour] stop in the FIRE0497 artpack.)
 
 However, with the rising popularity of the Internet and dropping interest in ANSI art Fire found itself struggling to stay true to its roots with more and more of its ANSI artists quitting the medium altogether.
 
@@ -18,7 +18,7 @@ God Among Lice and Nail eventually decided to end the group after pack #33 rathe
 
 In March 2021 [Blocktronics] released their 34th pack as Fire #34 with contributions from several former Fire members. Nail, who'd been a member of Blocktronics since 2015, left the group and scene shortly thereafter, only to return in summer of the following year with plans to actually revive Fire. After consulting with Halaster and God Among Lice and recruiting friends from the by-then defunct Blocktronics, the revival pack Fire #35 was released in December 2022. Fire has since adopted a new release schedule of three packs a year.
 
-Other projects
+Other projects: 
 Fire had a separate ASCII sub-group called Fire ASCII, but unlike the relationship between ACiD Productions and Remorse ASCII the art was, with just a few exceptions, released in the Fire packs instead of separate ASCII packs.
 
 Fire also maintained a separate music/tracking entity called Radiance.
