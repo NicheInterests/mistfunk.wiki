@@ -10,4 +10,4 @@ In addition, Dark, not unlike artscene groups such as Cia and iCE, used a shorte
 
 Dark was also the only artscene group to release annual "best of" compilations.
 
-In May of 1997 Dark Illustrated played host to the [Mistigris World Tour] in the DARK0597 artpack.
+In May of 1997 Dark Illustrated played host to the final formal [Mistigris World Tour] stop in the DARK0597 artpack.
