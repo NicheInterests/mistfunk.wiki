@@ -26,7 +26,7 @@ from [The Artscene Dictionary](https://github.com/NicheInterests/mistfunk/wiki/T
 
 ["ANSI art" at Wikipedia](https://en.wikipedia.org/wiki/ANSI_art) likely contains a lot more information and is hopefully unlikely to disappear there anytime soon.
 
-Note -- a few places you might be surprised to find ANSI art in use in the 21st century, outside of its traditional stomping grounds of [BBS]es and [MS-DOS] [textmode] applications:<p>
+Note -- a few places you might be surprised to find ANSI art in use in the 21st century, outside of its traditional stomping grounds of [BBS](https://github.com/NicheInterests/mistfunk/wiki/BBS)es and [MS-DOS] [textmode] applications:<p>
 * [MUD]s (specifically eg. the [8bitMUSH] at ansiart.com -- technically [FANSI])<br>
 * homebrew levels for the [ZZT] / MegaZeux games<br>
 * [ENDOOM] screens displayed at the end of fan-made Doom WAD files
