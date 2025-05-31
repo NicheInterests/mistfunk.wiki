@@ -56,7 +56,6 @@ demoparty<br>
 dialup<br>
 Digitallusions<br>
 Digitizer<br>
-distro site<br>
 Durdraw<br>
 Dynix<br>
 Ebony Eyes<br>
@@ -112,6 +111,7 @@ leetspeak<br>
 long-distance<br>
 low ASCII<br>
 Lower Mainland<br>
+member board<br>
 memberlist<br>
 MIDI<br>
 minor artscene groups<br>
