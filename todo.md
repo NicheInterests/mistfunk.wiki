@@ -82,6 +82,7 @@ Gravis<br>
 GRiP/AD<br>
 h/p/a<br>
 Hallucigenia<br>
+Hayes AT command set<br>
 Hermanas del Perro Magnético<br>
 high ASCII<br>
 hirez<br>
@@ -111,6 +112,7 @@ leetspeak<br>
 long-distance<br>
 low ASCII<br>
 Lower Mainland<br>
+MCI code<br>
 member board<br>
 memberlist<br>
 MIDI<br>
