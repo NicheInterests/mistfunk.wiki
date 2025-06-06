@@ -1,4 +1,5 @@
 25-line mode<br>
+2600<br>
 50-line mode<br>
 604 Music Disk<br>
 8-bit<br>
@@ -39,6 +40,7 @@ block style<br>
 Blocktronics<br>
 Break Into Chat<br>
 Break!ASCII<br>
+Cult of the Dead Cow<br>
 Cenobite<br>
 chatboard<br>
 Concrete<br>
@@ -151,6 +153,7 @@ Patriot<br>
 PC-ASCII<br>
 PETSCII<br>
 pHluid<br>
+pHRACK<br>
 phreaking<br>
 phunk<br>
 Pinion<br>
