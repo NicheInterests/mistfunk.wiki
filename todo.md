@@ -104,7 +104,6 @@ joint<br>
 JPETSCII<br>
 Kaypro<br>
 Kirkman<br>
-Kithe<br>
 kRAP<br>
 landline<br>
 Lazarus<br>
