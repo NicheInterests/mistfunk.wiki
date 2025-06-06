@@ -15,6 +15,7 @@ Acromania<br>
 Alpha Centauri<br>
 Amiga Topaz<br>
 Amish<br>
+ANSI from Hell<br>
 ANSI music<br>
 ANSIlove<br>
 April Fool's Pack<br>
