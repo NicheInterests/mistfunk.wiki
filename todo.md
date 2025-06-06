@@ -42,6 +42,7 @@ block style<br>
 Blocktronics<br>
 Break Into Chat<br>
 Break!ASCII<br>
+Cenobite<br>
 chatboard<br>
 Concrete<br>
 copyparty<br>
