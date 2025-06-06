@@ -42,6 +42,7 @@ Break!ASCII<br>
 Cenobite<br>
 chatboard<br>
 Concrete<br>
+conference call<br>
 copyparty<br>
 Crash '97<br>
 Cthulu<br>
@@ -94,6 +95,7 @@ ICE Online<br>
 icecolor<br>
 iDraw<br>
 IGS<br>
+Image comics<br>
 image viewer<br>
 Impure<br>
 infofile (NFO)<br>
@@ -152,6 +154,7 @@ pHluid<br>
 phreaking<br>
 phunk<br>
 Pinion<br>
+Pizzatoe<br>
 PLAYSCII<br>
 POiSON<br>
 Pouet<br>
@@ -176,6 +179,7 @@ sixel<br>
 Sixteen Colors<br>
 Sonic Equinox<br>
 Soulz at Zero<br>
+Spawn<br>
 Superunknown http://www.csusm.edu:80/public/guests/fm/su.html<br>
 TABNet<br>
 TABNotes<br>
@@ -198,6 +202,7 @@ The Jade Monkey<br>
 The Living Closet<br>
 The Majic Realm<br>
 the Masters of Pixel Art<br>
+the Maxx<br>
 The Narccissist<br>
 the New Media Group<br>
 The Product<br>
@@ -237,3 +242,17 @@ RadMan<br>
 RIP<br>
 SAC<br>
 etc.
+
+...
+
+It may be useful to consider the general disparate categories of terminology we may need to get into in order to explain our weird past, present and future:
+
+BBS / SysOp jargon (term programs, door games, echomail, etc.)<br>
+early Internet (IRC, shell accounts, telnet, newsgroup, MUDs, webrings, etc.) terminology<br>
+vintage computing (MS-DOS, C64, Amiga, Atari ST) subjects<br>
+computer underground (hacker/warez) culture and slang<br>
+phreaking terminology<br>
+computer graphics/audio/programming topics (bitmaps, vectors, anti-aliasing)<br>
+'90s popular culture phenomena (Image Comics, etc.)<br>
+Vancouver things<br>
+art history (Dada, pointillism, etc.)<br>
