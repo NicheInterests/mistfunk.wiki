@@ -1,17 +1,13 @@
-#mist<br>
-1-bit<br>
 25-line mode<br>
 50-line mode<br>
 604 Music Disk<br>
 8-bit<br>
-8.3<br>
 8bitMUSH<br>
 AA (Japan)<br>
 Acheron<br>
 ACiDDraw<br>
 ACiDic<br>
 ACiDView<br>
-Acromania<br>
 Alpha Centauri<br>
 Amiga Topaz<br>
 Amish<br>
@@ -52,14 +48,18 @@ Cthulu<br>
 cyberspace<br>
 Daemon's Gate<br>
 Dark Domain<br>
+Defacto 2<br>
 de l'encre et des tripes<br>
 demo<br>
 demoparty<br>
+Demozoo<br>
+DeviantArt<br>
 dialup<br>
 Digitallusions<br>
 Digitizer<br>
 Durdraw<br>
 Dynix<br>
+Eat Poop You Cat<br>
 Ebony Eyes<br>
 echomail<br>
 EdNet<br>
@@ -72,6 +72,7 @@ FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka n
 FidoNet<br>
 figlet<br>
 file_id.diz<br>
+file separator<br>
 Fire Dream<br>
 Fistful of Steel<br>
 Forum hack<br>
@@ -81,6 +82,7 @@ Galza<br>
 GIF2ANS<br>
 GOTHiC<br>
 Gravis<br>
+greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.<br>
 GRiP/AD<br>
 h/p/a<br>
 Hallucigenia<br>
@@ -94,7 +96,7 @@ iDraw<br>
 IGS<br>
 image viewer<br>
 Impure<br>
-infofile<br>
+infofile (NFO)<br>
 Infomatch<br>
 Integrity<br>
 Internet<br>
@@ -152,6 +154,7 @@ phunk<br>
 Pinion<br>
 PLAYSCII<br>
 POiSON<br>
+Pouet<br>
 Public Domain<br>
 Radiance - both<br>
 RAiD<br>
@@ -163,10 +166,12 @@ Revolt<br>
 RTTY<br>
 SAUCE<br>
 Sauna<br>
+[Scenelink](https://web.archive.org/web/19980626133845/http://www.scenelink.org/) https://defacto2.net/v/a42815<br>
 ScrollZ<br>
 senior staff<br>
 shaded<br>
 Shift-JIS<br>
+SITO<br>
 sixel<br>
 Sixteen Colors<br>
 Sonic Equinox<br>
@@ -186,6 +191,7 @@ Textmod.es<br>
 tfile<br>
 the Blender<br>
 the Clan<br>
+the Computer Paper<br>
 the Edgewise Electrolit Centre<br>
 The Immortal Syndicate<br>
 The Jade Monkey<br>
@@ -197,6 +203,7 @@ the New Media Group<br>
 The Product<br>
 the Project<br>
 The Screaming Tomato<br>
+The Stile Project<br>
 TheARTS<br>
 toon<br>
 tracker music<br>
