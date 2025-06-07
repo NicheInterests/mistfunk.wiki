@@ -1,13 +1,11 @@
 25-line mode<br>
 2600<br>
 50-line mode<br>
-604 Music Disk<br>
 8-bit<br>
 8bitMUSH<br>
 AA (Japan)<br>
 Acheron<br>
 ACiDDraw<br>
-ACiDic<br>
 ACiDView<br>
 Alpha Centauri<br>
 Amiga Topaz<br>
@@ -15,7 +13,6 @@ Amish<br>
 ANSI from Hell<br>
 ANSI music<br>
 ANSIlove<br>
-April Fool's Pack<br>
 area code 418<br>
 Arkham Asylum<br>
 Art of Beatz<br>
@@ -229,7 +226,6 @@ warez<br>
 WBT<br>
 Wimsey<br>
 Wizard BBS<br>
-world headquarters<br>
 XBIN<br>
 zine<br>
 ZZT<br>
