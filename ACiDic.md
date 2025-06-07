@@ -1,0 +1,1 @@
+ACiDic was [ACiD Productions](https://github.com/NicheInterests/mistfunk/wiki/ACiD-Productions)' [BBS](https://github.com/NicheInterests/mistfunk/wiki/BBS) modification branch, hard at work in the late '90s developing tools you could use to tweak and customize your bulletin board system... if you could find one in operation!
