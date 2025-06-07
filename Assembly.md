@@ -1,0 +1,1 @@
+Iconic annual Finnish [demoparty], traditionally associated with [Future Crew](https://github.com/NicheInterests/mistfunk/wiki/Future-Crew), taking place in Helsinki, established in 1992 -- making it the biggest and longest-running regular demoparty series in the world.  If someone knows of only one demoparty, typically it is Assembly.
