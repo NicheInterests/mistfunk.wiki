@@ -180,7 +180,6 @@ Sixteen Colors<br>
 Sonic Equinox<br>
 Soulz at Zero<br>
 Spawn<br>
-Superunknown http://www.csusm.edu:80/public/guests/fm/su.html<br>
 TABNet<br>
 TABNotes<br>
 TDF<br>
