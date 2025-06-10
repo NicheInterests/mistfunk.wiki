@@ -13,8 +13,6 @@ from [The Artscene Dictionary](https://github.com/NicheInterests/mistfunk/wiki/T
 
 ["artpack" at Wikipedia](https://en.wikipedia.org/wiki/Artpack) also has some good information, which I will mirror here in case it does not last there:
 
-[This article](https://en.wikipedia.org/wiki/Artpack) originally appeared on Wikipedia:
-
 An artpack is an archive of computer artwork which is distributed in a compressed format such as ZIP or RAR.
 
 While most artpacks today contain either [ANSI] and [ASCII art] or hirez [VGA], they may also include a combination of [RIPscrip] art, [tracked] or otherwise digital music, [poetry] and editorials, 3D [computer animation] and related software utilities.
