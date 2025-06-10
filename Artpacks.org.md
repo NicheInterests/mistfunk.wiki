@@ -1,0 +1,3 @@
+A rudimentary web art gallery, developed and maintained by sjs, allowing computer users to enjoy browsing the contents of [artpack]s from a web browser.  (Artpack file listings are delivered solely as text with no thumbnails offered.)  Though it has since been deprecated, the collection of artpacks at artpacks.org was at one point accessible through the related "ANSI & ASCII Art" app for Android mobile devices.
+
+See also: [Sixteen Colors], [textmod.es]
