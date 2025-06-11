@@ -46,7 +46,6 @@ copyparty<br>
 Crash '97<br>
 Cthulu<br>
 cyberspace<br>
-Daemon's Gate<br>
 Dark Domain<br>
 Defacto 2<br>
 de l'encre et des tripes<br>
@@ -57,6 +56,7 @@ DeviantArt<br>
 dialup<br>
 Digitallusions<br>
 Digitizer<br>
+Dreams of Dark, Enchanted Lizards<br>
 Durdraw<br>
 Dynix<br>
 Eat Poop You Cat<br>
@@ -219,7 +219,6 @@ Uniserve<br>
 Vancouver<br>
 Vancouver Poetry Slam<br>
 vector graphics<br>
-VGANSI<br>
 Videon<br>
 warez<br>
 WBT<br>
