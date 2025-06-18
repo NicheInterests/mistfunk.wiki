@@ -208,7 +208,7 @@ The Product<br>
 the Project<br>
 The Screaming Tomato<br>
 The Stile Project<br>
-TheARTS<br>
+The ARTS<br>
 toon<br>
 tracker music<br>
 Tradewars 2002<br>
