@@ -168,6 +168,7 @@ RexPaint<br>
 Revolt<br>
 RTTY<br>
 SAUCE<br>
+Sample Central<br>
 Sauna<br>
 [Scenelink](https://web.archive.org/web/19980626133845/http://www.scenelink.org/) https://defacto2.net/v/a42815<br>
 ScrollZ<br>
@@ -208,7 +209,6 @@ The Product<br>
 the Project<br>
 The Screaming Tomato<br>
 The Stile Project<br>
-The ARTS<br>
 toon<br>
 tracker music<br>
 Tradewars 2002<br>
