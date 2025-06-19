@@ -105,7 +105,6 @@ intro<br>
 inverse block style<br>
 IRC<BR>
 Israfel<br>
-joint<br>
 JPETSCII<br>
 Kaypro<br>
 Kirkman<br>
@@ -131,7 +130,6 @@ monochrome<br>
 Mortimer<br>
 MS-DOS<br>
 MUD (MUSH, MOO, MUCK, etc. MU* for the superclass)<br>
-music disk<br>
 Naid '95<br>
 Naid '96<br>
 New Media '95<br>
