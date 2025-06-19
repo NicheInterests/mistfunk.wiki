@@ -40,6 +40,7 @@ Break!ASCII<br>
 Cult of the Dead Cow<br>
 Cenobite<br>
 chatboard<br>
+column 80<br>
 Concrete<br>
 conference call<br>
 copyparty<br>
