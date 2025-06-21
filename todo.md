@@ -9,13 +9,11 @@ ACiDDraw<br>
 ACiDView<br>
 Alpha Centauri<br>
 Amiga Topaz<br>
-Amish<br>
 ANSI from Hell<br>
 ANSI music<br>
 ANSIlove<br>
 area code 418<br>
 Arkham Asylum<br>
-Art of Beatz<br>
 artgroup<br>
 artpacks.org<br>
 artscene<br>
@@ -38,7 +36,6 @@ Blocktronics<br>
 Break Into Chat<br>
 Break!ASCII<br>
 Cult of the Dead Cow<br>
-Cenobite<br>
 chatboard<br>
 column 80<br>
 Concrete<br>
@@ -47,7 +44,6 @@ copyparty<br>
 Crash '97<br>
 Cthulu<br>
 cyberspace<br>
-Dark Domain<br>
 Defacto 2<br>
 de l'encre et des tripes<br>
 demo<br>
@@ -55,7 +51,6 @@ demoparty<br>
 Demozoo<br>
 DeviantArt<br>
 dialup<br>
-Digitallusions<br>
 Digitizer<br>
 Dreams of Dark, Enchanted Lizards<br>
 Durdraw<br>
@@ -71,7 +66,6 @@ Eto<br>
 EuphoniX<br>
 FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
 FidoNet<br>
-figlet<br>
 file_id.diz<br>
 file separator<br>
 Fire Dream<br>
@@ -193,6 +187,7 @@ textmode<br>
 Textmod.es<br>
 tfile<br>
 the Blender<br>
+the Butchershop Floor<br>
 the Clan<br>
 the Computer Paper<br>
 the Edgewise Electrolit Centre<br>
