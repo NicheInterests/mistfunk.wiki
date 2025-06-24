@@ -1,0 +1,3 @@
+The 8bitMUSH is a [MUD] with an extraordinary feature: player-created [ANSI art](https://github.com/NicheInterests/mistfunk/wiki/ANSI-art) (well, [FANSI] technically) illustrations of in-game locations, characters and objects.  A number of ANSI illustrators in the Mist revival sphere, most notably LDA, cut their [textmode art] teeth drawing for this game.
+
+It is hosted at the auspicious URL https://ansiart.com/
