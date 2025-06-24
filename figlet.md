@@ -1,0 +1,1 @@
+Venerable command-line *nix program used to generate ASCII art banners, taking input phrases and outputting the same phrases writ large in ASCII art fonts.
