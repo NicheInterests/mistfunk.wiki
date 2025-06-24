@@ -1,1 +1,1 @@
-Solo label of area code 604's Atari ST tracker music composer Admiral Skuttlebutt.
+Solo label of area code 604's Atari ST .MOD tracker music composer Admiral Skuttlebutt.
