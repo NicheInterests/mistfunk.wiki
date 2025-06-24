@@ -5,9 +5,9 @@ ACiD Productions (ACiD) was a digital art group. Founded in 1990, the group orig
 History:<p>
 ACiD Productions was founded in 1990 as ANSI Creators in Demand by five members: RaD Man, Shadow Demon, Grimm, The Beholder, and Phantom. Their work originally concentrated on ANSI and [ASCII art](https://github.com/NicheInterests/mistfunk/wiki/ASCII-art), but the group later branched out into other artistic media such as [tracker music], [demo] coding, and multimedia software development (e.g., [image viewer]s). Membership rose from five members in 1990 to well over seven hundred by 2003.
 
-In the mid-1990s, ACiD created subsidiary groups responsible for these broader areas. For example, [Remorse] was the official ACiD sub-label responsible for ASCII art. Similarly, [pHluid] was responsible for module tracking and music production, and [ACiDic] handled [bulletin board software modification] and enhancement.
+In the mid-1990s, ACiD created subsidiary groups responsible for these broader areas. For example, [Remorse] was the official ACiD sub-label responsible for ASCII art. Similarly, [pHluid] was responsible for module tracking and music production, and [ACiDic](https://github.com/NicheInterests/mistfunk/wiki/ACiDic) handled [bulletin board software modification] and enhancement.
 
-In the post dial-up BBS era, ACiD focused largely on the preservation of digital art history, talk radio news ([TheARTS] podcast), the sale of their DVD-based artscene archives ([Dark Domain: The Artpacks.acid.org Collection), and sponsorship of demoparties.
+In the post dial-up BBS era, ACiD focused largely on the preservation of digital art history, talk radio news ([TheARTS] podcast), the sale of their DVD-based artscene archives ([Dark Domain](https://github.com/NicheInterests/mistfunk/wiki/Dark-Domain): The Artpacks.acid.org Collection), and sponsorship of demoparties.
 
 Works:<p>
 ACiD has produced a variety of well-received works and services. A select list follows:<p>
@@ -28,7 +28,7 @@ Disk magazines:<p>
 Lancelot II<br>
 ACiDnews<p>
 Radio programming:<p>
-The ARTS (news/talk radio)<br>
+[The ARTS](https://github.com/NicheInterests/mistfunk/wiki/The-ARTS) (news/talk radio)<br>
 pHluid Radio (music)<br>
 ACiD Radio (music)<p>
 References:<p>
