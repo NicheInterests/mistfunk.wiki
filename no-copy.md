@@ -4,4 +4,4 @@ antonym: [copy](https://github.com/NicheInterests/mistfunk/wiki/copy) (obviously
 
 from [The Artscene Dictionary](https://github.com/NicheInterests/mistfunk/wiki/The-Artscene-Dictionary)
 
-(This is demoscene terminology; in the '90s, artscene denizens would have said "[freehand]" to mean the same thing.)
+(This is demoscene terminology; in the '90s, artscene denizens would have said [freehand] to mean the same thing.)
