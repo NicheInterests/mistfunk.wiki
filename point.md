@@ -1,4 +1,4 @@
-This word has many different uses of course, but in our early cyberspace situation, a "point" was a private node on a [FidoNet]-style [echomail] network, allowing numerous [BBS]es hosted in different places to have slowly-synchronized shared network message bases: a private BBS maintained for the exclusive, local use of its [SysOp].
+This word has many different uses of course, but in our early cyberspace situation, a "point" was a private node on a [FidoNet]-style [echomail] network, allowing numerous [BBS](https://github.com/NicheInterests/mistfunk/wiki/BBS)es hosted in different places to have slowly-synchronized shared network message bases: a private BBS maintained for the exclusive, local use of its [SysOp](https://github.com/NicheInterests/mistfunk/wiki/SysOp).
 
 Q: Why would someone run a BBS with no outside callers even allowed?
 
