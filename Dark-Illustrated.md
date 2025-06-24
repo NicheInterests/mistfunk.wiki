@@ -4,7 +4,7 @@ Digital Artists of a Rare Kind, later known as Dark Illustrated or simply Dark, 
 
 Dark's monthly [artpacks](https://github.com/NicheInterests/mistfunk/wiki/artpack), referred to as "collections", were organized a bit differently than those of other artscene groups. While the naming scheme for the collections was the common "month/year" format (i.e. DARK0295.ZIP for Dark Collection 02/95, or February 1995), Dark titled the digital artwork files themselves in a unique manner.
 
-Dark chose not to follow the traditional "two character" artist abbreviation format, where the first two characters of an [8.3] filename are reserved for artist initials, followed by a dash, then a five character title. Instead the first five characters were reserved for the artist's name, followed by a dash, then a two digit number representing how many pieces the artist had released for the year.
+Dark chose not to follow the traditional "two character" artist abbreviation format, where the first two characters of an [8.3](https://github.com/NicheInterests/mistfunk/wiki/8.3) filename are reserved for artist initials, followed by a dash, then a five character title. Instead the first five characters were reserved for the artist's name, followed by a dash, then a two digit number representing how many pieces the artist had released for the year.
 
 In addition, Dark, not unlike artscene groups such as Cia and iCE, used a shortened version of their group name as the file suffix for [ANSI](https://github.com/NicheInterests/mistfunk/wiki/ANSI) files. In this case, .ANS became .DRK.
 
