@@ -23,4 +23,4 @@ S
 
 ...
 
-for contemporary (post-2010) artscene reference, this should include: [Blocktronics], [Fuel], [Lazarus], [Galza](https://github.com/NicheInterests/mistfunk/wiki/Galza), [Impure], [Break!ASCII], [Fire Dream], [Null e-mag], [Amish](https://github.com/NicheInterests/mistfunk/wiki/AMiSH-(ANSI-Masters-in-Straw-Hats)), [Sauna], and [Hermanas del Perro Magnético]
+for contemporary (post-2010) artscene reference, this should include: [Blocktronics](https://github.com/NicheInterests/mistfunk/wiki/Blocktronics), [Fuel], [Lazarus], [Galza](https://github.com/NicheInterests/mistfunk/wiki/Galza), [Impure], [Break!ASCII], [Fire Dream], [Null e-mag], [Amish](https://github.com/NicheInterests/mistfunk/wiki/AMiSH-(ANSI-Masters-in-Straw-Hats)), [Sauna], and [Hermanas del Perro Magnético]
