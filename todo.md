@@ -1,10 +1,7 @@
 25-line mode<br>
-2600<br>
 50-line mode<br>
 8-bit<br>
-8bitMUSH<br>
 AA (Japan)<br>
-Acheron<br>
 ACiDDraw<br>
 ACiDView<br>
 Alpha Centauri<br>
@@ -15,12 +12,9 @@ ANSIlove<br>
 area code 418<br>
 Arkham Asylum<br>
 artgroup<br>
-artpacks.org<br>
 artscene<br>
 ASCII Wars<br>
-ATASCII<br>
 Atlantis<br>
-Back to the BBS<br>
 BBS: The Documentary<br>
 Big 5<br>
 BIN<br>
@@ -32,7 +26,6 @@ blinking<br>
 block ASCII<br>
 block characters<br>
 block style<br>
-Blocktronics<br>
 Break Into Chat<br>
 Break!ASCII<br>
 Cult of the Dead Cow<br>
@@ -100,6 +93,7 @@ intro<br>
 inverse block style<br>
 IRC<BR>
 Israfel<br>
+Jason Scott<br>
 JPETSCII<br>
 Kaypro<br>
 Kirkman<br>
@@ -124,13 +118,11 @@ modem<br>
 monochrome<br>
 Mortimer<br>
 MS-DOS<br>
-MUD (MUSH, MOO, MUCK, etc. MU* for the superclass)<br>
 Naid '95<br>
 Naid '96<br>
 New Media '95<br>
 newschool<br>
 no tocar<br>
-Noel Gamboa<br>
 notepad<br>
 Null e-mag<br>
 NUP<br>
