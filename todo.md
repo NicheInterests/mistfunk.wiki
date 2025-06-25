@@ -10,6 +10,7 @@ Amiga Topaz<br>
 ANSI from Hell<br>
 ANSI music<br>
 ANSIlove<br>
+Apathy<br>
 area code 418<br>
 Arkham Asylum<br>
 artgroup<br>
@@ -165,6 +166,7 @@ Shift-JIS<br>
 SITO<br>
 sixel<br>
 Sixteen Colors<br>
+solo pack<br>
 Sonic Equinox<br>
 Soulz at Zero<br>
 Spawn<br>
