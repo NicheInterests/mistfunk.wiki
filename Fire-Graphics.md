@@ -16,7 +16,7 @@ God Among Lice and Nail eventually decided to end the group after pack #33 rathe
 
 "fire #33 - the final combustion" was eventually released several months late in September 1998.
 
-In March 2021 [Blocktronics] released their 34th pack as Fire #34 with contributions from several former Fire members. Nail, who'd been a member of Blocktronics since 2015, left the group and scene shortly thereafter, only to return in summer of the following year with plans to actually revive Fire. After consulting with Halaster and God Among Lice and recruiting friends from the by-then defunct Blocktronics, the revival pack Fire #35 was released in December 2022. Fire has since adopted a new release schedule of three packs a year.
+In March 2021 [Blocktronics](https://github.com/NicheInterests/mistfunk/wiki/Blocktronics) released their 34th pack as Fire #34 with contributions from several former Fire members. Nail, who'd been a member of Blocktronics since 2015, left the group and scene shortly thereafter, only to return in summer of the following year with plans to actually revive Fire. After consulting with Halaster and God Among Lice and recruiting friends from the by-then defunct Blocktronics, the revival pack Fire #35 was released in December 2022. Fire has since adopted a new release schedule of three packs a year.
 
 Other projects: 
 Fire had a separate ASCII sub-group called Fire ASCII, but unlike the relationship between ACiD Productions and Remorse ASCII the art was, with just a few exceptions, released in the Fire packs instead of separate ASCII packs.
