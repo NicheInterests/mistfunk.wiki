@@ -206,6 +206,7 @@ Trideja<br>
 Turner the Worm<br>
 underground<br>
 Uniserve<br>
+Valiant Comics<br>
 Vancouver<br>
 Vancouver Poetry Slam<br>
 vector graphics<br>
