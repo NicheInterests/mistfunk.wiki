@@ -70,6 +70,7 @@ Forum hack<br>
 freehand<br>
 Fuel<br>
 Galza<br>
+Geocities / Neocities<br>
 GIF2ANS<br>
 GOTHiC<br>
 Gravis<br>
@@ -96,7 +97,6 @@ intro<br>
 inverse block style<br>
 IRC<BR>
 Israfel<br>
-Jason Scott<br>
 JPETSCII<br>
 Kaypro<br>
 Kirkman<br>
