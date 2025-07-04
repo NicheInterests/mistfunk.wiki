@@ -210,14 +210,12 @@ Valiant Comics<br>
 Vancouver<br>
 Vancouver Poetry Slam<br>
 vector graphics<br>
-Videon<br>
 warez<br>
 WBT<br>
 Wimsey<br>
 Wizard BBS<br>
 XBIN<br>
 zine<br>
-ZZT<br>
 
 a good start!
 
