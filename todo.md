@@ -70,7 +70,7 @@ Forum hack<br>
 freehand<br>
 Fuel<br>
 Galza<br>
-Geocities / Neocities<br>
+Geocities / Neocities, see also Angelfire, Tripod<br>
 GIF2ANS<br>
 GOTHiC<br>
 Gravis<br>
