@@ -11,5 +11,5 @@ Why gather small loose ANSI screens into collies?  As [scroller](https://github.
 
 The Platonic ideal of collies saw multiple logos by the same artist collected together in the same file (a "logocolly", explicitly), but in a diluted form they could also serve as a round-up of loose logos by numerous artists, and sometimes would even include small (<25-line) illustrations, toon doodles or BBS menu screens.
 
-Often there would be delineation between discrete items in the colly through the inclusion of "cut lines" , dashed lines sometimes including an ASCII pair of scissors, like so:<br> - - - - - - - - - - - - 8< - - - - - - - - - - - - - <br>
-Collies were a standard way of releasing bodies of work in the Amiga ASCII 
+Often there would be delineation between discrete items in the colly through the inclusion of "cut lines" , dashed lines sometimes including an ASCII pair of scissors, like so:<P> - - - - - - - - - - - - 8< - - - - - - - - - - - - - <P>
+In the Amiga ASCII community, collies were a standard way of releasing bodies of work (such as might be found at [aSCIIaRENA]), supplanting [artpack](https://github.com/NicheInterests/mistfunk/wiki/artpack)s entirely.
