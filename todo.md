@@ -21,7 +21,6 @@ Atlantis<br>
 Big 5<br>
 BIN<br>
 BitchX<br>
-Bitcouver<br>
 bitmap<br>
 Blaze<br>
 blinking<br>
@@ -209,6 +208,7 @@ underground<br>
 Uniserve<br>
 Valiant Comics<br>
 Vancouver<br>
+Vancouver Chipmusic Society<br>
 Vancouver Poetry Slam<br>
 vector graphics<br>
 warez<br>
