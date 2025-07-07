@@ -5,6 +5,7 @@ AA (Japan)<br>
 ACiDDraw<br>
 ACiDView<br>
 Ai Fukusima<br>
+Al's House of Meats<br>
 Alpha Centauri<br>
 Amiga Topaz<br>
 ANSI from Hell<br>
@@ -17,7 +18,6 @@ artgroup<br>
 artscene<br>
 ASCII Wars<br>
 Atlantis<br>
-BBS: The Documentary<br>
 Big 5<br>
 BIN<br>
 BitchX<br>
@@ -93,6 +93,7 @@ infofile (NFO)<br>
 Infomatch<br>
 Integrity<br>
 Internet<br>
+Interzone<br>
 intro<br>
 inverse block style<br>
 IRC<BR>
