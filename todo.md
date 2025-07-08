@@ -27,8 +27,11 @@ blinking<br>
 block ASCII<br>
 block characters<br>
 block style<br>
+Bone<br>
 Break Into Chat<br>
 Break!ASCII<br>
+Calvin & Hobbes<br>
+Cerebus<br>
 Cult of the Dead Cow<br>
 chatboard<br>
 column 80<br>
@@ -146,7 +149,7 @@ Pizzatoe<br>
 PLAYSCII<br>
 POiSON<br>
 Pouet<br>
-Public Domain<br>
+QC<br>
 Radiance - both<br>
 RAiD<br>
 Reality<br>
@@ -159,14 +162,12 @@ SAUCE<br>
 Sample Central<br>
 Sauna<br>
 [Scenelink](https://web.archive.org/web/19980626133845/http://www.scenelink.org/) https://defacto2.net/v/a42815<br>
-ScrollZ<br>
 senior staff<br>
 shaded<br>
 Shift-JIS<br>
 SITO<br>
 sixel<br>
 Sixteen Colors<br>
-solo pack<br>
 Sonic Equinox<br>
 Soulz at Zero<br>
 Spawn<br>
