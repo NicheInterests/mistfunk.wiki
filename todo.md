@@ -71,7 +71,6 @@ Fistful of Steel<br>
 Forum hack<br>
 freehand<br>
 Fuel<br>
-Galza<br>
 Geocities / Neocities, see also Angelfire, Tripod<br>
 GIF2ANS<br>
 GOTHiC<br>
@@ -173,7 +172,6 @@ Soulz at Zero<br>
 Spawn<br>
 TABNet<br>
 TABNotes<br>
-TDF<br>
 Teen Telepoetics<br>
 TeklordZ<br>
 Telegard<br>
@@ -213,8 +211,6 @@ Vancouver Chipmusic Society<br>
 Vancouver Poetry Slam<br>
 vector graphics<br>
 warez<br>
-WBT<br>
-Wimsey<br>
 Wizard BBS<br>
 XBIN<br>
 zine<br>
