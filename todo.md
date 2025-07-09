@@ -59,7 +59,6 @@ EdNet<br>
 EFNet<br>
 eggdrop bot<br>
 ENDOOM<br>
-Epimundo<br>
 Eto<br>
 EuphoniX<br>
 FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
