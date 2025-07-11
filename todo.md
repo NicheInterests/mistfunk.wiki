@@ -4,7 +4,6 @@
 AA (Japan)<br>
 ACiDDraw<br>
 ACiDView<br>
-Ai Fukusima<br>
 Al's House of Meats<br>
 Alpha Centauri<br>
 Amiga Topaz<br>
@@ -73,7 +72,6 @@ Fuel<br>
 Geocities / Neocities, see also Angelfire, Tripod<br>
 GIF2ANS<br>
 GOTHiC<br>
-Gravis<br>
 greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.<br>
 GRiP/AD<br>
 h/p/a<br>
@@ -124,7 +122,7 @@ Mortimer<br>
 MS-DOS<br>
 Naid '95<br>
 Naid '96<br>
-New Media '95<br>
+New Media '94<br>
 newschool<br>
 no tocar<br>
 notepad<br>
@@ -178,6 +176,7 @@ teletext<br>
 terminal program<br>
 text art<br>
 textmode<br>
+Textmode Friends<br>
 Textmod.es<br>
 tfile<br>
 the Blender<br>
