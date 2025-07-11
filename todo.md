@@ -66,6 +66,7 @@ file_id.diz<br>
 file separator<br>
 Fire Dream<br>
 Fistful of Steel<br>
+flying monkey mode<br>
 Forum hack<br>
 freehand<br>
 Fuel<br>
@@ -117,6 +118,8 @@ MIRCart<br>
 Misprint Manuscripts<br>
 Mistigris World Tour<br>
 modem<br>
+Moebius<br>
+monkey fondulator drive<br>
 monochrome<br>
 Mortimer<br>
 MS-DOS<br>
@@ -158,7 +161,6 @@ SAUCE<br>
 Sample Central<br>
 Sauna<br>
 [Scenelink](https://web.archive.org/web/19980626133845/http://www.scenelink.org/) https://defacto2.net/v/a42815<br>
-senior staff<br>
 shaded<br>
 Shift-JIS<br>
 SITO<br>
@@ -176,7 +178,6 @@ teletext<br>
 terminal program<br>
 text art<br>
 textmode<br>
-Textmode Friends<br>
 Textmod.es<br>
 tfile<br>
 the Blender<br>
@@ -194,7 +195,6 @@ The Narccissist<br>
 the New Media Group<br>
 The Product<br>
 the Project<br>
-The Screaming Tomato<br>
 The Stile Project<br>
 toon<br>
 tracker music<br>
