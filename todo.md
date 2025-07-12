@@ -1,3 +1,4 @@
+0-3 day<br>
 25-line mode<br>
 50-line mode<br>
 8-bit<br>
@@ -39,6 +40,7 @@ conference call<br>
 copyparty<br>
 Crash '97<br>
 Cthulu<br>
+cybercrime / CCi<br>
 cyberspace<br>
 Defacto 2<br>
 de l'encre et des tripes<br>
@@ -57,6 +59,7 @@ echomail<br>
 EdNet<br>
 EFNet<br>
 eggdrop bot<br>
+ELiTE caps<br>
 ENDOOM<br>
 Eto<br>
 EuphoniX<br>
@@ -79,6 +82,8 @@ h/p/a<br>
 Hallucigenia<br>
 Hayes AT command set<br>
 Hermanas del Perro Magnético<br>
+hex<br>
+hexediting<br>
 high ASCII<br>
 hirez<br>
 ICE Online<br>
@@ -103,6 +108,7 @@ Kirkman<br>
 kRAP<br>
 landline<br>
 Lazarus<br>
+leech<br>
 leetspeak<br>
 long-distance<br>
 low ASCII<br>
@@ -116,7 +122,6 @@ Minus<br>
 MIRC<br>
 MIRCart<br>
 Misprint Manuscripts<br>
-Mistigris World Tour<br>
 modem<br>
 Moebius<br>
 monkey fondulator drive<br>
@@ -131,6 +136,7 @@ no tocar<br>
 notepad<br>
 Null e-mag<br>
 NUP<br>
+NUV (new user voting)<br>
 oldschool<br>
 Ophidiac<br>
 ops<br>
@@ -201,7 +207,6 @@ tracker music<br>
 Tradewars 2002<br>
 Trideja<br>
 Turner the Worm<br>
-underground<br>
 Uniserve<br>
 Valiant Comics<br>
 Vancouver<br>
