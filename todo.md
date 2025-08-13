@@ -77,9 +77,7 @@ Geocities / Neocities, see also Angelfire, Tripod<br>
 GIF2ANS<br>
 GOTHiC<br>
 greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.<br>
-GRiP/AD<br>
 h/p/a<br>
-Hallucigenia<br>
 Hayes AT command set<br>
 Hermanas del Perro Magnético<br>
 hex<br>
@@ -213,7 +211,6 @@ Vancouver<br>
 Vancouver Chipmusic Society<br>
 Vancouver Poetry Slam<br>
 vector graphics<br>
-warez<br>
 Wizard BBS<br>
 XBIN<br>
 zine<br>
