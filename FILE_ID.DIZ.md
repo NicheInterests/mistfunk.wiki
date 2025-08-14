@@ -23,7 +23,9 @@ Description separator: A single short hyphen "-".
 Description: The description of the file. The first two lines should be the short summary, as older BBSes cut off the rest. Anything beyond that should be extended description, for up to eight lines, the official cut-off size. Additional text could be included beyond that but might not be included by the BBS.
 Many archives would stick strictly to the 45-character plain ASCII format for the first 8 lines, then contain an appended 80-character wide 8-bit ASCII or ANSI graphic page with better-formatted documentation after that.
 
+*TODO: note FILE_ID.ANS, considerations for drawing a DIZ for an artpack.
+
 See also
-Portable Application Description  — a newer and more verbose alternative
+Portable Application Description  — a newer and more verbose alternative used by ASP
 DESC.SDI — a similar filename that had fairly wide support, including PCBoard.  It tended to be limited to a single line (smaller than a FILE_ID.DIZ file).
-DESCRIPT.ION — a text file containing line by line file (and directory) descriptions (and optional meta data), originally introduced by JP Software in 1989.
+DESCRIPT.ION — a 4DOS text file containing line by line file (and directory) descriptions (and optional meta data).
