@@ -8,6 +8,6 @@ Blocktronics suffered an existential chill when BYM died in 2014, and then lost 
 
 While they never formally wrapped, it is difficult to imagine what it might take to rouse Blocktronics from its doldrums.
 
-When they were still running hot, Blocktronics released a lot of themed artpacks, several of which celebrated defunct ANSI art crews of the '90s ([ACiD Productions](https://github.com/NicheInterests/mistfunk/wiki/ACiD-Productions), [iCE Advertisements](https://16colo.rs/pack/blocktronicsonice), [Apathy]), and launched a few [solo pack]s by Filth and several spin-offs including [AMiSH](https://github.com/NicheInterests/mistfunk/wiki/AMiSH-(ANSI-Masters-in-Straw-Hats)), [Sauna], and [Duo Daughters].  From 2019 through 2022 they released annual ANSI art calendars, a tradition upheld by Fire.
+When they were still running hot, Blocktronics released a lot of themed artpacks, several of which celebrated defunct ANSI art crews of the '90s ([ACiD Productions](https://github.com/NicheInterests/mistfunk/wiki/ACiD-Productions), [iCE Advertisements](https://16colo.rs/pack/blocktronicsonice), [Apathy]), and launched a few [solo pack]s by Filth and several spin-offs including [AMiSH](https://github.com/NicheInterests/mistfunk/wiki/AMiSH-(ANSI-Masters-in-Straw-Hats)), [Sauna](https://github.com/NicheInterests/mistfunk/wiki/Sauna), and [Duo Daughters].  From 2019 through 2022 they released annual ANSI art calendars, a tradition upheld by Fire since.
 
 https://16colo.rs/group/blocktronics
