@@ -8,7 +8,6 @@ ACiDView<br>
 Al's House of Meats<br>
 Alpha Centauri<br>
 Amiga Topaz<br>
-ANSI from Hell<br>
 ANSI music<br>
 ANSIlove<br>
 Apathy<br>
@@ -16,7 +15,6 @@ area code 418<br>
 Arkham Asylum<br>
 artgroup<br>
 artscene<br>
-ASCII Wars<br>
 Atlantis<br>
 Big 5<br>
 BIN<br>
@@ -36,7 +34,6 @@ Cult of the Dead Cow<br>
 chatboard<br>
 column 80<br>
 Concrete<br>
-conference call<br>
 copyparty<br>
 Crash '97<br>
 Cthulu<br>
@@ -53,19 +50,16 @@ Digitizer<br>
 Dreams of Dark, Enchanted Lizards<br>
 Durdraw<br>
 Dynix<br>
-Eat Poop You Cat<br>
 Ebony Eyes<br>
 echomail<br>
 EdNet<br>
 EFNet<br>
 eggdrop bot<br>
 ELiTE caps<br>
-ENDOOM<br>
 Eto<br>
 EuphoniX<br>
 FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
 FidoNet<br>
-file_id.diz<br>
 file separator<br>
 Fire Dream<br>
 Fistful of Steel<br>
@@ -73,7 +67,6 @@ flying monkey mode<br>
 Forum hack<br>
 freehand<br>
 Fuel<br>
-Geocities / Neocities, see also Angelfire, Tripod<br>
 GIF2ANS<br>
 GOTHiC<br>
 greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.<br>
@@ -163,7 +156,6 @@ Revolt<br>
 RTTY<br>
 SAUCE<br>
 Sample Central<br>
-Sauna<br>
 [Scenelink](https://web.archive.org/web/19980626133845/http://www.scenelink.org/) https://defacto2.net/v/a42815<br>
 shaded<br>
 Shift-JIS<br>
