@@ -1,0 +1,3 @@
+Creative Retrocomputing is a [webring] we hastily convoked in late 2023 in an bid to recapture some of the curated "open web" feel of the Web 1.0 mid '90s before everyone began spending all of their glowing rectangle time in three or four walled garden services.  The webring mostly consists of portfolios of artists in the Mistigris sphere or homepages for their [BBS]es, but outsiders are welcome to join as long as they are on the same wavelength.  The retroness of the computing is optional for inclusion, but the creativeness is mandatory!
+
+[Creative Retrocomputing webring](https://webri.ng/webring/creative_retrocomputing)
