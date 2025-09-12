@@ -1,0 +1,3 @@
+The Fire Dream crew very gradually (1 in 2012, 1 in 2014, 1 in 2018) releases [artpack]s exclusively featuring the distinctive [ANSI art](https://github.com/NicheInterests/mistfunk/wiki/ANSI-art) typography of cleaner, the architect of [ANSIlove], and his illustrator partner sylvao.  The concern might possibly be resolved after seven years of radio silence (longer than the time elapsed between their first and most recent releases), but of course I hope that every crew continues making releases forever, or at least as long as they want to.
+
+https://16colo.rs/group/fire%20dream
