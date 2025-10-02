@@ -4,4 +4,4 @@ In time the community achieved a stable plateau as a kind of [area code 604](htt
 
 SE (by which I mean Onyx's music and Eto's programming) were a major component of [the New Media Group]'s [604 Music Disc](https://github.com/NicheInterests/mistfunk/wiki/604-Music-Disk), and [Mist Classic](https://github.com/NicheInterests/mistfunk/wiki/Mist-Classic) released a de facto [Mistigris World Tour](https://github.com/NicheInterests/mistfunk/wiki/Mistigris-World-Tour) music disk with them -- SE_D0597 -- toward the end of our peregrinations.
 
-We kicked off 2024 by putting on our New Media Group hat and releasing a final Sonic Equinox music disk of unreleased music (SE_D0124), primarily the handiwork of Onyx.  (That disc contained _so much_ unreleased music -- hours of it -- that it more than doubled the overall quantity of SE music in circulation.)
+We kicked off 2024 by putting on our New Media Group hat and releasing a final Sonic Equinox music disk of unreleased music (SE_D0124), primarily the handiwork of Onyx.  (That disc contained _so much_ unreleased music -- hours of it -- that it quintupled the overall quantity of SE music in circulation.)
