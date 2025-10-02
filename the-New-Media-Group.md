@@ -10,6 +10,6 @@ The New Media Group was an umbrella organization cooked up to allow [area code 6
 
 ([Happy Fetus Records] were an obvious omission, and I can't explain their lack of involvement during this period other than to guess that they were on a downswing when we were putting this all together.)
 
-The major achievement of the New Media Group was cooking up the [604 Music Disk](https://github.com/NicheInterests/mistfunk/wiki/604-Music-Disk) to present at the [NAiD '96] demoparty.  Secondarily, it also hosted and presented [Tracker Fix] live get-togethers where 604-area music trackers and the tracker-curious could pop by and compose time-limited compositions from a compo sample pack.  (Tracker Fixes eventually went virtual.)
+The major achievement of the New Media Group was cooking up the [604 Music Disk](https://github.com/NicheInterests/mistfunk/wiki/604-Music-Disk) to present at the [NAiD '96] demoparty.  Secondarily (these actually started first, but they were more limited in their footprint), it also hosted and presented [Tracker Fix] live get-togethers where 604-area music trackers and the tracker-curious could pop by and compose time-limited compositions from a compo sample pack.  (Tracker Fixes eventually went virtual.)
 
 We host a homepage for them at https://mistigris.org/newmedia/
