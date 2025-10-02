@@ -1,4 +1,4 @@
-The New Media Group was an umbrella organization cooked up to allow [area code 604](https://github.com/NicheInterests/mistfunk/wiki/area-code-604)'s lively ecosystem of purveyors of tracker music to pool their resources without being required to sacrifice their autonomy and independence.  They consisted of:
+The New Media Group was an umbrella organization cooked up to allow [area code 604](https://github.com/NicheInterests/mistfunk/wiki/area-code-604)'s lively ecosystem of purveyors of tracker music to pool their resources without being required to sacrifice their autonomy and independence (right around the time that most of these concerns were winding up and their releases finding their way into Mist packs anyway.  This approach allowed them to be co-opted with some dignity.)  They consisted of:
 
 * [Digitallusions](https://github.com/NicheInterests/mistfunk/wiki/Digitallusions), a one-person label representing Admiral Skuttlebutt tracking away on the Atari ST;
 * [Mistigris](https://github.com/NicheInterests/mistfunk/wiki/Mistigris-computer-arts), a lively computer art collective that didn't specialise in music but still wound up sharing a lot of it;
