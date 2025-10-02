@@ -1,10 +1,10 @@
 The New Media Group was an umbrella organization cooked up to allow [area code 604](https://github.com/NicheInterests/mistfunk/wiki/area-code-604)'s lively ecosystem of purveyors of tracker music to pool their resources without being required to sacrifice their autonomy and independence (right around the time that most of these concerns were winding up and their releases finding their way into Mist packs anyway.  This approach allowed them to be co-opted with some dignity.)  They consisted of:
 
-* [Digitallusions](https://github.com/NicheInterests/mistfunk/wiki/Digitallusions), a one-person label representing Admiral Skuttlebutt tracking away on the Atari ST;
+* [Digitallusions](https://github.com/NicheInterests/mistfunk/wiki/Digitallusions), a one-person label representing Admiral Skuttlebutt tracking away on the [Atari ST];
 * [Mistigris](https://github.com/NicheInterests/mistfunk/wiki/Mistigris-computer-arts), a lively computer art collective that didn't specialise in music but still wound up sharing a lot of it;
 * Digitronic aka [Trideja](https://github.com/NicheInterests/mistfunk/wiki/Trideja), an Atari ST-loving group of friends who enjoyed making tracker music, and one of whom, Simon, enjoyed making incredible quantities of tracker music;
-* [EuphoniX], the Amiga-based rave crew;
-* [Radiance], a poorly-understood tracker crew coordinated by Zinc out of The Pelvis of Elvis BBS while the Happy Fetus Records crew were busy transforming into SPiCE;
+* [EuphoniX], the [Amiga]-based rave crew;
+* [Radiance], a poorly-understood tracker crew coordinated by Zinc out of [The Pelvis of Elvis] BBS while the HFR crew were busy transforming into SPiCE;
 * [the Immortal Syndicate], a demo crew whose liveliest composer was The Pope, who had already built bridges with Mistigris;
 * and [Sonic Equinox](https://github.com/NicheInterests/mistfunk/wiki/SONiC-EQUiNOX-(SE)), a tracker music social club.
 
