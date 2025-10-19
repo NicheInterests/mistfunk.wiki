@@ -5,3 +5,5 @@ In addition to offering some of the highest-quality lit in the artscene, their l
 Cenobite ran into some friction when the [ACiD artpacks FTP archive] determined that lit packs were external to the artpacks sphere and churlishly refused to support them -- a somewhat ironic, hypocritical position for them to hold given the uncomfortable position they'd been put in themselves when [Trixter] and the [Hornet] demoscene FTP archive had decided to stop hosting artpacks.  (And researching this blurb, I see that the Hornet Archive as well got a taste of this treatment down the line themselves, when [their Wikipedia article](https://www.hornet.org/wikipedia-hornet.txt) was removed for being external to, well, notability.)  
 
 (Unlike most lit writers, Schtroumpf did eventually publish a book, 2020's "[Who Ate all The Squid?: Football Adventures in South Korea](https://www.pitchpublishing.co.uk/shop/who-ate-all-squid)" from Pitch Publishing.)
+
+At one point they had a homepage up at http://www.ultranet.ca/cenobite/cenobite.html, but it was not mirrored by the Wayback Machine.
