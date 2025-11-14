@@ -63,7 +63,6 @@ GOTHiC<br>
 greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.<br>
 h/p/a<br>
 Hayes AT command set<br>
-Hermanas del Perro Magnético<br>
 hex<br>
 hexediting<br>
 * high ASCII<br>
@@ -125,14 +124,12 @@ PETSCII<br>
 pHRACK<br>
 phreaking<br>
 phunk<br>
-* Pinion<br>
 Pizzatoe<br>
 PLAYSCII<br>
 POiSON<br>
 Pouet<br>
 Quantum Wormhole<br>
 Radiance - both<br>
-RAiD<br>
 Reality<br>
 Remorse<br>
 Renegade<br>
@@ -147,7 +144,6 @@ Shift-JIS<br>
 SITO<br>
 sixel<br>
 Sixteen Colors<br>
-Sonic Equinox<br>
 Soulz at Zero<br>
 Spawn<br>
 TABNet<br>
@@ -170,16 +166,12 @@ The Living Closet<br>
 The Majic Realm<br>
 the Masters of Pixel Art<br>
 the Maxx<br>
-* the New Media Group<br>
 * The Product<br>
 the Project<br>
 * The Stile Project<br>
 * toon - Calvin, Bone, Bloom County, Animaniacs, Inspector / JeD, Toon Goon, watOr, Chromatik<br>
 tracker music<br>
 * Tradewars 2002<br>
-* Trideja<br>
-* Turner the Worm<br>
-underground<br>
 Uniserve<br>
 Valiant Comics<br>
 Vancouver<br>
