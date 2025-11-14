@@ -153,6 +153,7 @@ TeklordZ<br>
 Telegard<br>
 teletext<br>
 terminal program<br>
+text.0w.nz<br>
 text art<br>
 textmode<br>
 tfile<br>
