@@ -26,3 +26,5 @@ Fire also maintained a separate music/tracking entity called Radiance.
 Fire had a small crew of coders, headed up by Wintermute aka Winmutt and Maxwell. This group was responsible for creating Pyroview, which was among the first artscene viewers to support JPEG images.
 
 Another of the group's ground breaking creations was a raster-based graphics protocol with embedded sound support that was supported in Dialtone! (a serial communications / terminal emulation program) and the System/75 BBS software written for the MS-DOS operating systems. System/75 BBS was a full-featured message board and file sharing center. Dialtone! was one of the first serial comm apps to integrate a war dialer with a fully fledged dial comm supporting all of the popular file transfer protocols of the day.
+
+Fire maintains a web presence at www.fireweb.org
