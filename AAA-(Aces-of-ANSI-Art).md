@@ -5,7 +5,7 @@ Aces of ANSI Art (abbreviated as A.A.A.) was the first group of artists specific
 History:<p>
 The group was initially formed in 1989 during the [dialup] BBS era, but soon after the group's founding, [ANSI art groups](https://github.com/NicheInterests/mistfunk/wiki/artscene-groups) took on a life of their own, growing increasingly popular and spawning what would come to be known as the "[artscene]".  ANSI art was initially begun as a method for bulletin board sysops to draw users to their boards, but with the emergence of organized groups, the artscene became associated with "underground" culture, such as warez boards.
 
-In 1990, a schism occurred when a small but influential group of members left the group to form [ACiD Productions](https://github.com/NicheInterests/mistfunk/wiki/ACiD-Productions).  ACiD (ANSI Creators In Demand) grew to become the first international artscene group.
+In 1990, a schism occurred when a small but influential group of members left the group to form [ACiD Productions](https://github.com/NicheInterests/mistfunk/wiki/ACiD-Productions-(Artistic-Creations-In-Demand)).  ACiD (ANSI Creators In Demand) grew to become the first international artscene group.
 
 Membership:<p>
 Chips Ahoy (Founder)<br>
