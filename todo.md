@@ -1,9 +1,11 @@
 25-line mode<br>
+2600: The Hacker Quarterly<br>
 50-line mode<br>
 8-bit<br>
 AA (Japan)<br>
 ACiDDraw<br>
 ACiDView<br>
+Adventure<br>
 Alpha Centauri<br>
 Amiga Topaz<br>
 ANSI music<br>
@@ -14,6 +16,8 @@ ArakNet<br>
 Arkham Asylum<br>
 artgroup<br>
 artscene<br>
+Atari<br>
+Atari 2600<br>
 Atlantis<br>
 Big 5<br>
 BIN<br>
@@ -26,6 +30,7 @@ block characters<br>
 block style<br>
 Break Into Chat<br>
 Break!ASCII<br>
+Captain Crunch<br>
 Cult of the Dead Cow<br>
 chatboard<br>
 column 80<br>
@@ -40,8 +45,8 @@ de l'encre et des tripes<br>
 demo<br>
 demoparty<br>
 Demozoo<br>
-DeviantArt<br><br>
-dialup<br><br>
+DeviantArt<br>
+dialup<br>
 Digitizer<br>
 Dreams of Dark, Enchanted Lizards<br>
 Durdraw<br>
@@ -139,6 +144,7 @@ RTTY<br>
 SAUCE<br>
 Sample Central<br>
 Scenelink https://defacto2.net/v/a42815<br>
+scrolly bar<br>
 shaded<br>
 Shift-JIS<br>
 SITO<br>
@@ -162,6 +168,7 @@ the Butchershop Floor<br>
 the Clan<br>
 the Computer Paper<br>
 the Edgewise Electrolit Centre<br>
+the imagination liberation front<br>
 The Immortal Syndicate<br>
 The Jade Monkey<br>
 The Living Closet<br>
