@@ -1,3 +1,4 @@
+0-day<br>
 25-line mode<br>
 2600: The Hacker Quarterly<br>
 50-line mode<br>
@@ -118,6 +119,7 @@ Null e-mag<br>
 * NUP<br>
 NUV (new user voting)<br>
 oldschool<br>
+oldwarez<br>
 Ophidiac<br>
 ops<br>
 PAiN<br>
@@ -129,6 +131,7 @@ PETSCII<br>
 pHRACK<br>
 phreaking<br>
 phunk<br>
+pirate<br>
 Pizzatoe<br>
 PLAYSCII<br>
 POiSON<br>
@@ -181,6 +184,7 @@ the Project<br>
 * toon - Calvin, Bone, Bloom County, Animaniacs, Inspector / JeD, Toon Goon, watOr, Chromatik<br>
 tracker music<br>
 * Tradewars 2002<br>
+underground<br>
 Uniserve<br>
 Valiant Comics<br>
 Vancouver<br>
