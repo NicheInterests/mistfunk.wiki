@@ -7,7 +7,7 @@ ACiD Productions was founded in 1990 as ANSI Creators in Demand by five members:
 
 In the mid-1990s, ACiD created subsidiary groups responsible for these broader areas. For example, [Remorse] was the official ACiD sub-label responsible for ASCII art. Similarly, [pHluid] was responsible for module tracking and music production, and [ACiDic](https://github.com/NicheInterests/mistfunk/wiki/ACiDic) handled [bulletin board software modification] and enhancement.
 
-In the post dial-up BBS era, ACiD focused largely on the preservation of digital art history, talk radio news ([TheARTS] podcast), the sale of their DVD-based artscene archives ([Dark Domain](https://github.com/NicheInterests/mistfunk/wiki/Dark-Domain): The Artpacks.acid.org Collection), and sponsorship of demoparties.
+In the post dial-up BBS era, ACiD focused largely on the preservation of digital art history, talk radio news ([TheARTS](https://github.com/NicheInterests/mistfunk/wiki/The-ARTS) podcast), the sale of their DVD-based artscene archives ([Dark Domain](https://github.com/NicheInterests/mistfunk/wiki/Dark-Domain): The Artpacks.acid.org Collection), and sponsorship of demoparties.
 
 Works:<p>
 ACiD has produced a variety of well-received works and services. A select list follows:<p>
