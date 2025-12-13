@@ -5,12 +5,12 @@ and eight [blinking] ones. Manipulation of these (placement on the page
 akin to two-dimensional Lego) results in a visible, doublepluslow-resolution
 picture.  Though much recent subject matter has been original and/or
 abstract, traditionally it falls along the lines of comic book transcriptions.<br>
-(source: everything2.com -- heh, Cthulu wrote this definition there in 2000)<p>
+(source: [everything2.com] -- heh, [Cthulu] wrote this definition there in 2000)<p>
 
-2. n. During the early to mid '90s, The ANSI [art scene] increasingly became a
+2. n. During the early to mid '90s, The ANSI [artscene] increasingly became a
 complex, soap opera-like world of competing groups, area codes and BBSes. Artists with
 the most skills were offered to join bigger art groups, people actually paid
-cash money to get original ANSI graphics done, and [elitism] became the norm.
+cash money to get original ANSI graphics done, and [elitism](https://github.com/NicheInterests/mistfunk/wiki/elite) became the norm.
 Along with the [warez](https://github.com/NicheInterests/mistfunk/wiki/warez) scene, it was definitely one of the early breeding grounds
 for [l33+ sP33k]. <br>
 (source: everything2.com)<p>
