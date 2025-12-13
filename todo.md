@@ -3,6 +3,7 @@
 2600: The Hacker Quarterly<br>
 50-line mode<br>
 8-bit<br>
+8088 MPH<br>
 AA (Japan)<br>
 ACiDDraw<br>
 ACiDView<br>
@@ -12,14 +13,17 @@ Amiga Topaz<br>
 ANSI music<br>
 ANSIlove<br>
 Apathy<br>
+appgen (application generator)<br>
 area code 418<br>
 ArakNet<br>
 Arkham Asylum<br>
 artgroup<br>
 artscene<br>
+art viewer<br>
 Atari<br>
 Atari 2600<br>
 Atlantis<br>
+BBS door<br>
 Big 5<br>
 BIN<br>
 BitchX<br>
@@ -32,6 +36,7 @@ block style<br>
 Break Into Chat<br>
 Break!ASCII<br>
 Captain Crunch<br>
+CGA<br>
 Cult of the Dead Cow<br>
 chatboard<br>
 column 80<br>
@@ -41,6 +46,7 @@ Crash '97<br>
 Cthulu<br>
 cybercrime / (CCi)<br>
 cyberspace<br>
+Dark Domain<br>
 Defacto 2<br>
 de l'encre et des tripes<br>
 demo<br>
@@ -66,6 +72,7 @@ freehand<br>
 * Fuel<br>
 GIF2ANS<br>
 GOTHiC<br>
+greetz<br>
 greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.<br>
 h/p/a<br>
 Hayes AT command set<br>
@@ -73,6 +80,9 @@ hex<br>
 hexediting<br>
 * high ASCII<br>
 hirez<br>
+hirez.org<br>
+Hornet<br>
+IBM PC<br>
 ICE Online<br>
 icecolor<br>
 iDraw<br>
@@ -94,6 +104,8 @@ landline<br>
 leech<br>
 leetspeak<br>
 Legacy Krew<br>
+lit.org<br>
+loader<br>
 long-distance<br>
 * low ASCII<br>
 Lower Mainland<br>
@@ -138,6 +150,7 @@ POiSON<br>
 Pouet<br>
 Quantum Wormhole<br>
 Radiance - both<br>
+README<br>
 Reality<br>
 Remorse<br>
 Renegade<br>
@@ -157,6 +170,7 @@ Soulz at Zero<br>
 Spawn<br>
 TABNet<br>
 TABNotes<br>
+TDF<br>
 Teen Telepoetics<br>
 TeklordZ<br>
 Telegard<br>
@@ -184,6 +198,7 @@ the Project<br>
 * toon - Calvin, Bone, Bloom County, Animaniacs, Inspector / JeD, Toon Goon, watOr, Chromatik<br>
 tracker music<br>
 * Tradewars 2002<br>
+Trixter<br>
 underground<br>
 Uniserve<br>
 Valiant Comics<br>
