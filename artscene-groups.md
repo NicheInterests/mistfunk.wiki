@@ -24,3 +24,7 @@ S
 ...
 
 for contemporary (post-2010) artscene reference, this should include: [Blocktronics](https://github.com/NicheInterests/mistfunk/wiki/Blocktronics), [Fuel], [Lazarus](https://github.com/NicheInterests/mistfunk/wiki/Lazarus-Blocks), [Galza](https://github.com/NicheInterests/mistfunk/wiki/Galza), [Impure], [Break!ASCII], [Fire Dream], [Null e-mag], [Amish](https://github.com/NicheInterests/mistfunk/wiki/AMiSH-(ANSI-Masters-in-Straw-Hats)), [Sauna](https://github.com/NicheInterests/mistfunk/wiki/Sauna), and [Hermanas del Perro Magnético](https://github.com/NicheInterests/mistfunk/wiki/HPM-(Las-Hermanas-del-Perro-Magn%C3%A9ticos))
+
+...
+
+We have others documented here for Mist reasons: our Mistigris World Tour sites, NWA, GRiP/AD and iMPERiAL, Hallucigenia and possibly even others!
