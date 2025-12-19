@@ -3,12 +3,12 @@
  codes used to represent letters, numbers, a few symbols, and control 
  characters.  Originally designed for teletype operations, it has found
  wide application in computers. A seven-digit (or seven-bit) binary 
- number (see binary system) can represent one of 128 distinct codes. 
+ number (see binary system) can represent one of 128 distinct codes ("[low ascii]"). 
  Thus, in decimal equivalents, the series "72, 69, 76, 76, 79" 
  represents the letters "h, e, l, l, o" in ASCII.  With the 
  introduction of its personal computer in 1981, the International 
  Business Machines Company (IBM) increased the number of available
- characters to 256 by using an eight-bit byte.  This IBM-extended 
+ characters to 256 ("[high ascii]") by using an eight-bit byte.  This IBM-extended 
  ASCII set has become a de facto standard. However, the inability 
  of US-ASCII to correctly represent many other languages became an 
  obvious and intolerable misfeature as computer use outside the United
