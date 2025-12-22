@@ -66,6 +66,7 @@ Dynix<br>
 Ebony Eyes<br>
 echomail<br>
 EdNet<br>
+Eerie<br>
 eggdrop bot<br>
 Eto<br>
 EuphoniX<br>
