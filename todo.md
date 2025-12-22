@@ -70,6 +70,7 @@ eggdrop bot<br>
 Eto<br>
 EuphoniX<br>
 FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
+FAQ (Frequently Asked Questions)<br>
 FidoNet<br>
 Fistful of Steel<br>
 font<br>
@@ -210,6 +211,7 @@ tracker music<br>
 Trixter<br>
 underground<br>
 Uniserve<br>
+UseNet<br>
 Valiant Comics<br>
 Vancouver<br>
 Vancouver Chipmusic Society<br>
