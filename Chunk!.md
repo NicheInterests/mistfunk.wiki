@@ -1,1 +1,3 @@
 An enthusiastic piece of positive [Mist Classic](https://github.com/NicheInterests/mistfunk/wiki/Mist-Classic) slang (if you will, a Misty spin on the problematic [elite](https://github.com/NicheInterests/mistfunk/wiki/elite)) whose use was proposed on [KiTSCHNet](https://github.com/NicheInterests/mistfunk/wiki/KiTSCHNet) in the late '90s by Tincat.  (What, exactly, is so great about chunks?  Well, why have just a little taste of something when you could be enjoying a big, juicy hunk of it?)  Contrast with: [Flog!](https://github.com/NicheInterests/mistfunk/wiki/Flog!)
+
+(Very few people have put this to the test, but if you send in an e-mail inquiry via the mistigris.org homepage, the message will auto-populate with "Chunk!" as its subject line.)
