@@ -8,6 +8,7 @@ AA (Japan)<br>
 ACiDDraw<br>
 ACiDView<br>
 Adventure<br>
+affil<br>
 Alpha Centauri<br>
 Amiga Topaz<br>
 ANSI music<br>
