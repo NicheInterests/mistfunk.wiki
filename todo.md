@@ -190,6 +190,7 @@ the Edgewise Electrolit Centre<br>
 the imagination liberation front<br>
 The Immortal Syndicate<br>
 The Jade Monkey<br>
+the Kitsilano Ideograph<br>
 The Living Closet<br>
 The Majic Realm<br>
 the Masters of Pixel Art<br>
