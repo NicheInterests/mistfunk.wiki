@@ -74,6 +74,7 @@ FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka n
 FAQ (Frequently Asked Questions)<br>
 FidoNet<br>
 Fistful of Steel<br>
+Flashparty<br>
 font<br>
 Forum hack<br>
 freehand<br>
@@ -219,6 +220,7 @@ Vancouver<br>
 Vancouver Chipmusic Society<br>
 vector graphics<br>
 webring<br>
+William Gibson<br>
 Wizard BBS<br>
 XBIN<br>
 zine<br>
