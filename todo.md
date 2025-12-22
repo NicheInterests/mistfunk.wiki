@@ -72,6 +72,7 @@ EuphoniX<br>
 FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
 FidoNet<br>
 Fistful of Steel<br>
+font<br>
 Forum hack<br>
 freehand<br>
 * Fuel<br>
@@ -111,6 +112,7 @@ leetspeak<br>
 Legacy Krew<br>
 lit.org<br>
 loader<br>
+logo<br>
 long-distance<br>
 * low ASCII<br>
 Lower Mainland<br>
