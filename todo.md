@@ -145,6 +145,7 @@ oldwarez<br>
 Ophidiac<br>
 ops<br>
 PAiN<br>
+PATRiOT<br>
 Paleotronic<br>
 Patriot<br>
 PC-ASCII<br>
@@ -202,6 +203,7 @@ The Jade Monkey<br>
 the Jargon File<br>
 the Kitsilano Ideograph<br>
 The Living Closet<br>
+the Lower Mainland<br>
 The Majic Realm<br>
 the Masters of Pixel Art<br>
 the Maxx<br>
