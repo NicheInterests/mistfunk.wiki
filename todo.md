@@ -70,6 +70,7 @@ Eerie<br>
 eggdrop bot<br>
 Eto<br>
 EuphoniX<br>
+everything2<br>
 FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
 FAQ (Frequently Asked Questions)<br>
 FidoNet<br>
