@@ -234,12 +234,20 @@ a good start!
 
 Plus some of the Wikipedia scrapes need to be radically revised:
 
+ACiD Productions<br>
 ANSI art<br>
 ASCII art<br>
 BBS<br>
+Creators of Intense Art<br>
+Dark Illustrated<br>
+FILE_ID.DIZ<br>
+Fire Graphics<br>
+iCE Enterprises<br>
+lit<br>
 RadMan<br>
 RIP<br>
 SAC<br>
+the Blade Nation<br>
 etc.<br>
 
 ...
