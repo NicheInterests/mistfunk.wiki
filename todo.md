@@ -128,6 +128,7 @@ MIDI<br>
 minor artscene groups<br>
 Minus<br>
 Misprint Manuscripts<br>
+mISTFUNK<br>
 modem<br>
 Moebius<br>
 monkey fondulator drive<br>
