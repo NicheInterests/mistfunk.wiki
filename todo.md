@@ -163,6 +163,7 @@ Pizzatoe<br>
 PLAYSCII<br>
 POiSON<br>
 Pouet<br>
+QC (quality control)<br>
 Quantum Wormhole<br>
 Radiance - both<br>
 RAD (Radioactive Aardvark Dung)<br>
