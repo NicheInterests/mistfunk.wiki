@@ -44,6 +44,7 @@ CGA<br>
 Cult of the Dead Cow<br>
 chatboard<br>
 column 80<br>
+CoolPhat<br>
 Concrete<br>
 copyparty<br>
 Crash '97<br>
