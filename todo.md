@@ -28,6 +28,7 @@ Atlantis<br>
 AWE Lettering<br>
 BBS door<br>
 bbs.ninja<br>
+Beatle<br>
 Big 5<br>
 BIN<br>
 BitchX<br>
@@ -117,6 +118,7 @@ landline<br>
 leech<br>
 leetspeak<br>
 Legacy Krew<br>
+legacy mode<br>
 lit.org<br>
 loader<br>
 logo<br>
