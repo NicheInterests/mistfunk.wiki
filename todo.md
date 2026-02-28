@@ -62,7 +62,7 @@ demoparty<br>
 Demozoo<br>
 DeviantArt<br>
 dialup<br>
-Digitizer<br>
+Digitiser<br>
 Dreams of Dark, Enchanted Lizards<br>
 Durdraw<br>
 Dynix<br>
