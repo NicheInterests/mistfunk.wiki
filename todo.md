@@ -26,6 +26,7 @@ Atari<br>
 Atari 2600<br>
 Atlantis<br>
 AWE Lettering<br>
+AWOL Love Vibe<br>
 BBS door<br>
 bbs.ninja<br>
 Beatle<br>
@@ -194,7 +195,7 @@ Spawn<br>
 TABNet<br>
 TABNotes<br>
 TDF<br>
-Teen Telepoetics<br>
+telepoetics<br>
 TeklordZ<br>
 Telegard<br>
 teletext<br>
