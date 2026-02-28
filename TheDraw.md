@@ -17,11 +17,11 @@ Some features of the editor include:
 * Load/Save function to save only the selected area or load an ANSI/ASCII from the hard disk into the selected area (replace).
 * Font manager to create/modify and organize [TDF](https://github.com/NicheInterests/mistfunk/wiki/TDF) ASCII and ANSI fonts to be used within the editor
 * Additional file format support including:
-** The proprietary PCBoard (.PCB) and Wildcat! BBS (.BBS) file formats.
-** The AVATAR (.AVT) file standard defined by FidoNet.
-** Save files for various programming languages, including Assembly (.ASM), C (.H) and Turbo Pascal (.PAS).
-** Ability to save ANSIs as .COM binary, .BIN and object code (.OBJ).
-** Other supported formats: BSave (.BSV) and backup files (.BAK)
+* * The proprietary PCBoard (.PCB) and Wildcat! BBS (.BBS) file formats.
+* * The AVATAR (.AVT) file standard defined by FidoNet.
+* * Save files for various programming languages, including Assembly (.ASM), C (.H) and Turbo Pascal (.PAS).
+* * Ability to save ANSIs as .COM binary, .BIN and object code (.OBJ).
+* * Other supported formats: BSave (.BSV) and backup files (.BAK)
 * Comprehensive help screens
 * Preset transition animations to wipe or change the image
 * The "Draw Mode" used automatically the appropriate character from the currently selected set to draw lines and corners by simply using the cursor keys (up/down/left/right)
