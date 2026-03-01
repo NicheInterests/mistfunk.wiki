@@ -51,6 +51,7 @@ Concrete<br>
 copyparty<br>
 courier<br>
 Crash '97<br>
+crippleware<br>
 Cthulu<br>
 cybercrime / (CCi)<br>
 cyberspace<br>
@@ -81,9 +82,11 @@ FAQ (Frequently Asked Questions)<br>
 FidoNet<br>
 Fistful of Steel<br>
 Flashparty<br>
+floppy diskette<br>
 font<br>
 Forum hack<br>
 freehand<br>
+freeware<br>
 * Fuel<br>
 GET LAMP<br>
 GIF2ANS<br>
@@ -186,18 +189,22 @@ Scenelink https://defacto2.net/v/a42815<br>
 scrolly bar<br>
 Septic<br>
 shaded<br>
+shareware<br>
 Shift-JIS<br>
+shovelware<br>
 SITO<br>
 sixel<br>
 Sixteen Colors<br>
 Soulz at Zero<br>
 Spawn<br>
+STatariART<br>
 TABNet<br>
 TABNotes<br>
 TDF<br>
 telepoetics<br>
 TeklordZ<br>
 Telegard<br>
+Telemate<br>
 teletext<br>
 terminal program<br>
 text.0w.nz<br>
