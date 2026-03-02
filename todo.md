@@ -43,6 +43,7 @@ Break Into Chat<br>
 Break!ASCII<br>
 Captain Crunch<br>
 CGA<br>
+character graphics<br>
 Cult of the Dead Cow<br>
 chatboard<br>
 column 80<br>
@@ -54,6 +55,7 @@ Crash '97<br>
 crippleware<br>
 Cthulu<br>
 cybercrime / (CCi)<br>
+Cyber Purge<br>
 cyberspace<br>
 Dada<br>
 Dark Domain<br>
@@ -183,6 +185,7 @@ Remorse<br>
 Renegade<br>
 RexPaint<br>
 Revolt<br>
+roguelike<br>
 RTTY<br>
 SAUCE<br>
 Sample Central<br>
@@ -218,6 +221,7 @@ the Butchershop Floor<br>
 the Clan<br>
 the Computer Paper<br>
 the Edgewise Electrolit Centre<br>
+the Green Herring<br>
 the imagination liberation front<br>
 The Immortal Syndicate<br>
 The Jade Monkey<br>
