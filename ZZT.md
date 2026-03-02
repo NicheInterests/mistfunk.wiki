@@ -2,7 +2,7 @@ ZZT (the "Zoo of Zero Tolerance" is its unofficial [Acromania](https://github.co
 
 ZZT's use of textmode character graphics features similar but different constraints from regular ANSI art.
 
-The only ANSI artist known to straddle the gap between ZZT and the underground computer artscene is The Green Herring (whose ZZT magnum opus was "Cyber Purge"), but ZZT ANSI art is a whole world of its own, totally unknown to outsiders.  Here are some recommended highlights: [WiL](https://stale-meme.itch.io/), 
+The only ANSI artist known to straddle the gap between ZZT and the underground computer artscene is [the Green Herring] (whose ZZT magnum opus was "[Cyber Purge]"), but ZZT ANSI art is a whole world of its own, totally unknown to outsiders.  Here are some recommended highlights: [WiL](https://stale-meme.itch.io/), 
 PogeSoft ([1](https://museumofzzt.com/file/view/need2drw/), [2](https://museumofzzt.com/file/view/wap/), [3](https://museumofzzt.com/file/view/zzthnk/), [4](https://museumofzzt.com/file/view/zzthin/)), [myth](https://museumofzzt.com/file/view/winter/), Commodore ([1](https://museumofzzt.com/file/view/solarwar/), [2](https://museumofzzt.com/file/view/arch/)), Zephyr ([1](https://museumofzzt.com/file/view/yuki/), [2](https://museumofzzt.com/file/view/on_a_distant_moon/)), and [RT-55J](https://museumofzzt.com/file/search/?q=RT-55J&sort=-release).
 
 In June of 2014 Anna Anthropy released [a book about ZZT](https://www.simonandschuster.ca/books/ZZT/Anna-Anthropy/Boss-Fight-Books/9781940535029) (titled, simply, _ZZT_), third in the series of Boss Fight Books.  The focus is on the gameplay and level design aspects rather than the minimalist textmode aesthetic, but it's something!
