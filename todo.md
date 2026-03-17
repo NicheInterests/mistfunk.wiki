@@ -120,6 +120,7 @@ intro<br>
 inverse block style<br>
 IRC<br>
 * Israfel<br>
+jgs<br>
 Kaypro<br>
 Kirkman<br>
 landline<br>
