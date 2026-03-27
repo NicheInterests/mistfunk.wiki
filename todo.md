@@ -41,6 +41,7 @@ block characters<br>
 block style<br>
 Break Into Chat<br>
 Break!ASCII<br>
+bridge<br>
 Captain Crunch<br>
 CGA<br>
 character graphics<br>
@@ -104,6 +105,7 @@ hexediting<br>
 hirez<br>
 hirez.org<br>
 Hornet<br>
+IBM codepage 437<br>
 IBM PC<br>
 ICE Online<br>
 icecolor<br>
@@ -184,14 +186,16 @@ Radiance - both<br>
 RAD (Radioactive Aardvark Dung)<br>
 README<br>
 Reality<br>
+RECOiL<br>
 Remorse<br>
 Renegade<br>
 RexPaint<br>
 Revolt<br>
 roguelike<br>
 RTTY<br>
-SAUCE<br>
+salon de refuses<br>
 Sample Central<br>
+SAUCE<br>
 Scenelink https://defacto2.net/v/a42815<br>
 scrolly bar<br>
 Septic<br>
@@ -225,6 +229,7 @@ the Clan<br>
 the Computer Paper<br>
 the Edgewise Electrolit Centre<br>
 the Green Herring<br>
+the ilf<br>
 the imagination liberation front<br>
 The Immortal Syndicate<br>
 The Jade Monkey<br>
@@ -261,14 +266,19 @@ zine<br>
 
 a good start!
 
-Plus some of the Wikipedia scrapes need to be radically revised:
+Plus some of the Wikipedia scrapes and Artscene Dictionary entries need to be radically revised:
 
+AAA<br>
 ACiD Productions<br>
 ANSI art<br>
+artpack<br>
+artscene groups<br>
+ASCII<br>
 ASCII art<br>
 BBS<br>
 Creators of Intense Art<br>
 Dark Illustrated<br>
+diskmag - vs. e-mag<br>
 FILE_ID.DIZ<br>
 Fire Graphics<br>
 iCE Enterprises<br>
