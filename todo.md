@@ -45,8 +45,8 @@ bridge<br>
 Captain Crunch<br>
 CGA<br>
 character graphics<br>
-Cult of the Dead Cow<br>
 chatboard<br>
+chiptune<br>
 column 80<br>
 CoolPhat<br>
 Concrete<br>
@@ -55,6 +55,7 @@ courier<br>
 Crash '97<br>
 crippleware<br>
 Cthulu<br>
+Cult of the Dead Cow<br>
 cybercrime / (CCi)<br>
 Cyber Purge<br>
 cyberspace<br>
@@ -72,6 +73,7 @@ Divine<br>
 Dreams of Dark, Enchanted Lizards<br>
 Durdraw<br>
 Dynix<br>
+Easter Egg<br>
 Ebony Eyes<br>
 echomail<br>
 EdNet<br>
@@ -197,6 +199,7 @@ salon de refuses<br>
 Sample Central<br>
 SAUCE<br>
 Scenelink https://defacto2.net/v/a42815<br>
+screensaver<br>
 scrolly bar<br>
 Septic<br>
 shaded<br>
@@ -206,23 +209,25 @@ shovelware<br>
 SITO<br>
 sixel<br>
 Sixteen Colors<br>
+SMILE<br>
 Soulz at Zero<br>
 Spawn<br>
 STatariART<br>
 TABNet<br>
 TABNotes<br>
-TDF<br>
+Tales of the Bus<br>
 telepoetics<br>
 TeklordZ<br>
 Telegard<br>
 Telemate<br>
 teletext<br>
-terminal program<br>
+terminal<br>
 text.0w.nz<br>
 text art<br>
 textmode<br>
 tfile<br>
 The Art of Warez<br>
+the Bells of Yule<br>
 The Big Dig<br>
 the Butchershop Floor<br>
 the Clan<br>
@@ -283,8 +288,9 @@ FILE_ID.DIZ<br>
 Fire Graphics<br>
 iCE Enterprises<br>
 lit<br>
+Pablodraw<br>
 RadMan<br>
-RIP<br>
+Remote Imaging Protocol<br>
 SAC<br>
 the Blade Nation<br>
 etc.<br>
