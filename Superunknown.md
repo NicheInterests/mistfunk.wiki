@@ -6,4 +6,4 @@ Superunknown was formerly located at [http://www.csusm.edu:80/public/guests/fm/s
 
 A 1995 solicitation for listings [can be seen on 16c.](https://16colo.rs/pack/su-info/SU-INFO.TXT)
 
-Superunknown was a good start, but it was succeeded by [Acheron], which had quite a bit more of a Web 2.0 thing going on.
+Superunknown was a good start, but it was succeeded by [Acheron](https://github.com/NicheInterests/mistfunk/wiki/Acheron), which had quite a bit more of a Web 2.0 thing going on.
