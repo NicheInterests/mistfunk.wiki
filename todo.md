@@ -5,29 +5,29 @@
 50-line mode<br>
 8-bit<br>
 8088 MPH<br>
-AA (Japan)<br>
+* AA (Japan)<br>
 ACiDDraw<br>
 ACiDView<br>
 Adventure<br>
-affil<br>
+* affil<br>
 Alpha Centauri<br>
 Amiga Topaz<br>
-ANSI music<br>
+* ANSI music<br>
 ANSIlove<br>
 Apathy<br>
 appgen (application generator)<br>
 area code 418<br>
 ArakNet<br>
 Arkham Asylum<br>
-artgroup<br>
+* artgroup<br>
 artscene<br>
 art viewer<br>
-Atari<br>
+* Atari<br>
 Atari 2600<br>
 Atlantis<br>
 AWE Lettering<br>
-AWOL Love Vibe<br>
-BBS door<br>
+* AWOL Love Vibe<br>
+* BBS door<br>
 bbs.ninja<br>
 Beatle<br>
 Big 5<br>
@@ -41,63 +41,63 @@ block characters<br>
 block style<br>
 Break Into Chat<br>
 Break!ASCII<br>
-bridge<br>
+* bridge<br>
 Captain Crunch<br>
 CGA<br>
 character graphics<br>
-chatboard<br>
+* chatboard<br>
 chiptune<br>
-column 80<br>
+* column 80<br>
 CoolPhat<br>
 Concrete<br>
-copyparty<br>
+* copyparty<br>
 courier<br>
 Crash '97<br>
-crippleware<br>
+* crippleware<br>
 Cthulu<br>
 Cult of the Dead Cow<br>
 cybercrime / (CCi)<br>
-Cyber Purge<br>
+* Cyber Purge<br>
 cyberspace<br>
 Dada<br>
-Dark Domain<br>
+* Dark Domain<br>
 Defacto 2<br>
 de l'encre et des tripes<br>
 demo<br>
 demoparty<br>
 Demozoo<br>
-DeviantArt<br>
+* DeviantArt<br>
 dialup<br>
 Digitiser<br>
 Divine<br>
-Dreams of Dark, Enchanted Lizards<br>
-Durdraw<br>
+* Dreams of Dark, Enchanted Lizards<br>
+* Durdraw<br>
 Dynix<br>
 Easter Egg<br>
-Ebony Eyes<br>
+* Ebony Eyes<br>
 echomail<br>
-EdNet<br>
+* EdNet<br>
 Eerie<br>
 eggdrop bot<br>
 EMIK<br>
 Eto<br>
-EuphoniX<br>
+* EuphoniX<br>
 everything2<br>
-FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
+* FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
 FAQ (Frequently Asked Questions)<br>
 FidoNet<br>
-Fistful of Steel<br>
-Flashparty<br>
-floppy diskette<br>
+* Fistful of Steel<br>
+* Flashparty<br>
+* floppy diskette<br>
 font<br>
-Forum hack<br>
+* Forum hack<br>
 freehand<br>
 freeware<br>
 * Fuel<br>
 GET LAMP<br>
 GIF2ANS<br>
 GOTHiC<br>
-greetz<br>
+* greetz<br>
 greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.<br>
 h/p/a<br>
 Hayes AT command set<br>
@@ -109,17 +109,18 @@ hirez.org<br>
 Hornet<br>
 IBM codepage 437<br>
 IBM PC<br>
-ICE Online<br>
+* ICE Online<br>
 icecolor<br>
+IcyDraw<br>
 iDraw<br>
-IGS<br>
-Image comics<br>
+* IGS<br>
+* Image Comics<br>
 image viewer<br>
 Impure<br>
 infofile (NFO)<br>
 Infomatch<br>
 Internet<br>
-Interzone<br>
+* Interzone<br>
 intro<br>
 inverse block style<br>
 IRC<br>
@@ -141,12 +142,12 @@ Lower Mainland<br>
 lvllvl<br>
 MCI code<br>
 MegaZeux<br>
-member board<br>
+* member board<br>
 memberlist<br>
 MIDI<br>
 minor artscene groups<br>
 Minus<br>
-Misprint Manuscripts<br>
+* Misprint Manuscripts<br>
 Mistigram (Mistodon, Miscord, etc.)<br>
 mISTFUNK<br>
 modem<br>
@@ -165,11 +166,11 @@ Null e-mag<br>
 NUV (new user voting)<br>
 oldschool<br>
 oldwarez<br>
-Ophidiac<br>
+* Ophidiac<br>
 ops<br>
 PAiN<br>
 PATRiOT<br>
-Paleotronic<br>
+* Paleotronic<br>
 Patriot<br>
 PC-ASCII<br>
 PETSCII<br>
@@ -178,14 +179,14 @@ pHRACK<br>
 phreaking<br>
 phunk<br>
 pirate<br>
-Pizzatoe<br>
+* Pizzatoe<br>
 PLAYSCII<br>
 POiSON<br>
 Pouet<br>
-QC (quality control)<br>
+* QC (quality control)<br>
 Quantum Wormhole<br>
 Radiance - both<br>
-RAD (Radioactive Aardvark Dung)<br>
+* RAD (Radioactive Aardvark Dung)<br>
 README<br>
 Reality<br>
 RECOiL<br>
@@ -195,27 +196,27 @@ RexPaint<br>
 Revolt<br>
 roguelike<br>
 RTTY<br>
-salon de refuses<br>
+* salon de refuses<br>
 Sample Central<br>
-SAUCE<br>
+* SAUCE<br>
 Scenelink https://defacto2.net/v/a42815<br>
 screensaver<br>
-scrolly bar<br>
+* scrolly bar<br>
 Septic<br>
 shaded<br>
 shareware<br>
-Shift-JIS<br>
+* Shift-JIS<br>
 shovelware<br>
-SITO<br>
+* SITO<br>
 sixel<br>
-Sixteen Colors<br>
-SMILE<br>
-Soulz at Zero<br>
-Spawn<br>
-STatariART<br>
+* Sixteen Colors<br>
+* SMILE<br>
+* Soulz at Zero<br>
+* Spawn<br>
+* STatariART<br>
 TABNet<br>
 TABNotes<br>
-Tales of the Bus<br>
+* Tales of the Bus<br>
 telepoetics<br>
 TeklordZ<br>
 Telegard<br>
@@ -224,31 +225,32 @@ teletext<br>
 terminal<br>
 text.0w.nz<br>
 text art<br>
-textmode<br>
+* textmode<br>
 tfile<br>
 The Art of Warez<br>
-the Bells of Yule<br>
-The Big Dig<br>
-the Butchershop Floor<br>
+* the Bells of Yule<br>
+* The Big Dig<br>
+* the Butchershop Floor<br>
 the Clan<br>
-the Computer Paper<br>
-the Edgewise Electrolit Centre<br>
+* the Computer Paper<br>
+* the Edgewise Electrolit Centre<br>
 the Green Herring<br>
-the ilf<br>
 the imagination liberation front<br>
-The Immortal Syndicate<br>
-The Jade Monkey<br>
-the Jargon File<br>
-the Kitsilano Ideograph<br>
-The Living Closet<br>
-the Lower Mainland<br>
+* The Immortal Syndicate<br>
+* The Jade Monkey<br>
+* the Jargon File<br>
+* the Kitsilano Ideograph<br>
+* The Living Closet<br>
+* the Lower Mainland<br>
 The Majic Realm<br>
 the Masters of Pixel Art<br>
-the Maxx<br>
+* the Maxx<br>
+* the Pelvis of Elvis BBS<br>
 * The Product<br>
-the Project<br>
+* the Project<br>
 * The Stile Project<br>
 * toon - Calvin, Bone, Bloom County, Animaniacs, Inspector / JeD, Toon Goon, watOr, Chromatik<br>
+* Total Eclipse ][ BBS<br>
 * Tracker Fix<br>
 tracker music<br>
 * Tradewars 2002<br>
@@ -259,19 +261,20 @@ underground<br>
 Unicode<br>
 Uniserve<br>
 UseNet<br>
-Valiant Comics<br>
-Vancouver<br>
+* Valiant Comics<br>
+* Vancouver<br>
 Vancouver Chipmusic Society<br>
 vector graphics<br>
-webring<br>
-William Gibson<br>
+* videopoem<br>
+* webring<br>
+* William Gibson<br>
 Wizard BBS<br>
 XBIN<br>
 zine<br>
 
 a good start!
 
-Plus some of the Wikipedia scrapes and Artscene Dictionary entries need to be radically revised:
+Plus some of the Wikipedia scrapes and Artscene Dictionary entries need to be radically revised (basically rewritten):
 
 AAA<br>
 ACiD Productions<br>
@@ -293,6 +296,7 @@ RadMan<br>
 Remote Imaging Protocol<br>
 SAC<br>
 the Blade Nation<br>
+TheDraw<br>
 etc.<br>
 
 ...
@@ -306,5 +310,6 @@ computer underground (hacker/warez) culture and slang<br>
 phreaking terminology<br>
 computer graphics/audio/programming topics (bitmaps, vectors, anti-aliasing)<br>
 '90s popular culture phenomena (Image Comics, etc.)<br>
-Vancouver things<br>
+computer music topics<br>
+Just Vancouver things<br>
 art history (Dada, pointillism, etc.)<br>
