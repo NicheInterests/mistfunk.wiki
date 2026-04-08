@@ -12,6 +12,7 @@ Adventure<br>
 * affil<br>
 Alpha Centauri<br>
 Amiga Topaz<br>
+angry fruit salad<br>
 * ANSI music<br>
 ANSIlove<br>
 Apathy<br>
