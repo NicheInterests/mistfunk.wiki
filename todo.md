@@ -179,6 +179,7 @@ PETSCII<br>
 pHRACK<br>
 phreaking<br>
 phunk<br>
+pipe code<br>
 pirate<br>
 * Pizzatoe<br>
 PLAYSCII<br>
