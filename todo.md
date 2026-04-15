@@ -149,7 +149,6 @@ MIDI<br>
 minor artscene groups<br>
 Minus<br>
 * Misprint Manuscripts<br>
-Mistigram (Mistodon, Miscord, etc.)<br>
 mISTFUNK<br>
 modem<br>
 Moebius<br>
