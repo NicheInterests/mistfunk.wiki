@@ -1,0 +1,5 @@
+A half-hour 2019 documentary made by Oliver Payne in collaboration with Kevin Bouton-Scott (aka Veks), detailing the history of underground computer art, specifically in reference to [ANSI art](https://github.com/NicheInterests/mistfunk/wiki/ANSI-art) and the cracktros that led to the development of the [demoscene](https://github.com/NicheInterests/mistfunk/wiki/demoscene).
+
+https://vimeo.com/341663153
+
+Issue 9 of Oliver's Safe Crackers [zine] was guest-edited by Veks as The Art of Warez Companion Reader, designed and laid out as [tfile]s (and possibly, someone would need to have a copy at hand to confirm, simply consisting of a digest of classic existing tfiles.)  (The two prior issues of Safe Crackers, now out of print, cover similarly nerdy topics of Japanese "bullet hell" video games (#8) and video arcade tokens (#7).)
