@@ -1,0 +1,3 @@
+David Malmberg's 1987 extension on Mark J. Welch's earlier 1985 GAGS (Generic Adventure Game System) provided a simple, Pascal-like system for would-be late '80s game developers to crate text adventures for primarily MS-DOS systems through a process of filling in blanks to instruct an existing text adventure engine.  Similar work was done earlier with Gilsoft's The Quill on C64s, and in 1993 Graham Nelson's work on Inform would fly where AGT games merely ran.
+
+(But what did Mist do with the AGT?)
