@@ -42,6 +42,7 @@ Break Into Chat<br>
 Break!ASCII<br>
 * bridge<br>
 Captain Crunch<br>
+Celerity<br>
 CGA<br>
 character graphics<br>
 * chatboard<br>
@@ -154,6 +155,7 @@ monkey fondulator drive<br>
 * monochrome<br>
 Mortimer<br>
 MS-DOS<br>
+Mystic<br>
 Naid '95<br>
 Naid '96<br>
 New Media '94<br>
@@ -171,12 +173,12 @@ PATRiOT<br>
 * Paleotronic<br>
 Patriot<br>
 PC-ASCII<br>
+PCBoard<br>
 PETSCII<br>
 * pHluid<br>
 pHRACK<br>
 phreaking<br>
 phunk<br>
-pipe code<br>
 pirate<br>
 * Pizzatoe<br>
 PLAYSCII<br>
@@ -266,6 +268,7 @@ Vancouver Chipmusic Society<br>
 vector graphics<br>
 * videopoem<br>
 * webring<br>
+Wildcat<br>
 * William Gibson<br>
 Wizard BBS<br>
 XBIN<br>
