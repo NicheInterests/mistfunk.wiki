@@ -9,7 +9,6 @@
 ACiDDraw<br>
 ACiDView<br>
 Adventure<br>
-* affil<br>
 Alpha Centauri<br>
 Amiga Topaz<br>
 angry fruit salad<br>
