@@ -1,4 +1,3 @@
-*nix<br>
 0-day<br>
 25-line mode<br>
 2600: The Hacker Quarterly<br>
@@ -10,6 +9,7 @@ ACiDDraw<br>
 ACiDView<br>
 Adventure<br>
 Alpha Centauri<br>
+Amiga<br>
 Amiga Topaz<br>
 angry fruit salad<br>
 * ANSI music<br>
@@ -23,6 +23,7 @@ artscene<br>
 art viewer<br>
 * Atari<br>
 Atari 2600<br>
+Atari ST<br>
 Atlantis<br>
 AWE Lettering<br>
 * AWOL Love Vibe<br>
@@ -48,8 +49,10 @@ character graphics<br>
 * chatboard<br>
 chiptune<br>
 * column 80<br>
-CoolPhat<br>
+Commodore<br>
+computer room<br>
 Concrete<br>
+CoolPhat<br>
 * copyparty<br>
 courier<br>
 Crash '97<br>
@@ -79,6 +82,7 @@ echomail<br>
 * EdNet<br>
 Eerie<br>
 eggdrop bot<br>
+e-mail<br>
 EMIK<br>
 Eto<br>
 * EuphoniX<br>
@@ -93,7 +97,9 @@ font<br>
 * Forum hack<br>
 freehand<br>
 freeware<br>
+FTP<br>
 * Fuel<br>
+GEM<br>
 GET LAMP<br>
 GIF2ANS<br>
 GOTHiC<br>
@@ -107,6 +113,7 @@ hexediting<br>
 hirez<br>
 hirez.org<br>
 Hornet<br>
+IBM<br>
 IBM codepage 437<br>
 IBM PC<br>
 * ICE Online<br>
@@ -133,6 +140,7 @@ leech<br>
 leetspeak<br>
 Legacy Krew<br>
 legacy mode<br>
+Linux<br>
 lit.org<br>
 loader<br>
 logo<br>
@@ -140,26 +148,33 @@ long-distance<br>
 * low ASCII<br>
 Lower Mainland<br>
 lvllvl<br>
+mainframe<br>
 MCI code<br>
 MegaZeux<br>
 * member board<br>
 memberlist<br>
+microcomputer<br>
+Microsoft<br>
 MIDI<br>
+minicomputer<br>
 minor artscene groups<br>
 Minus<br>
 * Misprint Manuscripts<br>
 mISTFUNK<br>
+MIT<BR>
 modem<br>
 Moebius<br>
 monkey fondulator drive<br>
 * monochrome<br>
 Mortimer<br>
 MS-DOS<br>
+Multics<br>
 Mystic<br>
 Naid '95<br>
 Naid '96<br>
 New Media '94<br>
 newschool<br>
+NExTstep<br>
 no tocar<br>
 Null e-mag<br>
 * NUP<br>
@@ -258,7 +273,6 @@ tracker music<br>
 TraxWeekly https://resources.openmpt.org/traxweekly/ <br>
 Traxinspace<br>
 Trixter<br>
-underground<br>
 Unicode<br>
 Uniserve<br>
 UseNet<br>
@@ -268,6 +282,7 @@ Vancouver Chipmusic Society<br>
 vector graphics<br>
 * videopoem<br>
 * webring<br>
+wildcard<br>
 Wildcat<br>
 * William Gibson<br>
 Wizard BBS<br>
