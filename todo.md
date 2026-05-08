@@ -172,6 +172,7 @@ Multics<br>
 Mystic<br>
 Naid '95<br>
 Naid '96<br>
+net.art<br>
 New Media '94<br>
 newschool<br>
 NExTstep<br>
@@ -281,6 +282,7 @@ UseNet<br>
 * Vancouver<br>
 Vancouver Chipmusic Society<br>
 vector graphics<br>
+video art<br>
 Visible Verse festival<br>
 * webring<br>
 wildcard<br>
