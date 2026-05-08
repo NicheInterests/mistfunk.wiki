@@ -183,6 +183,7 @@ oldschool<br>
 oldwarez<br>
 * Ophidiac<br>
 ops<br>
+Pacific Cinematheque<br>
 PAiN<br>
 PATRiOT<br>
 * Paleotronic<br>
@@ -280,7 +281,7 @@ UseNet<br>
 * Vancouver<br>
 Vancouver Chipmusic Society<br>
 vector graphics<br>
-* videopoem<br>
+Visible Verse festival<br>
 * webring<br>
 wildcard<br>
 Wildcat<br>
