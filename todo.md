@@ -8,6 +8,7 @@
 ACiDDraw<br>
 ACiDView<br>
 Adventure<br>
+Agrippa<br>
 Alpha Centauri<br>
 Amiga<br>
 Amiga Topaz<br>
@@ -173,6 +174,7 @@ Mystic<br>
 Naid '95<br>
 Naid '96<br>
 net.art<br>
+Neuromancer<br>
 New Media '94<br>
 newschool<br>
 NExTstep<br>
