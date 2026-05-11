@@ -45,6 +45,7 @@ Break!ASCII<br>
 * bridge<br>
 Captain Crunch<br>
 Celerity<br>
+Cerebus<br>
 CGA<br>
 character graphics<br>
 * chatboard<br>
@@ -232,7 +233,6 @@ sixel<br>
 * Sixteen Colors<br>
 * SMILE<br>
 * Soulz at Zero<br>
-* Spawn<br>
 * STatariART<br>
 TABNet<br>
 TABNotes<br>
@@ -269,6 +269,7 @@ the Masters of Pixel Art<br>
 * The Product<br>
 * the Project<br>
 * The Stile Project<br>
+Todd McFarlane<br>
 * toon - Calvin, Bone, Bloom County, Animaniacs, Inspector / JeD, Toon Goon, watOr, Chromatik<br>
 * Total Eclipse ][ BBS<br>
 * Tracker Fix<br>
@@ -289,7 +290,6 @@ Visible Verse festival<br>
 * webring<br>
 wildcard<br>
 Wildcat<br>
-* William Gibson<br>
 Wizard BBS<br>
 XBIN<br>
 zine<br>
