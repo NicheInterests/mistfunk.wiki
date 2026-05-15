@@ -108,6 +108,7 @@ GOTHiC<br>
 * greetz<br>
 greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.<br>
 h/p/a<br>
+hacker<br>
 Hayes AT command set<br>
 hex<br>
 hexediting<br>
@@ -126,6 +127,7 @@ iDraw<br>
 * Image Comics<br>
 image viewer<br>
 Impure<br>
+Infocom<br>
 infofile (NFO)<br>
 Infomatch<br>
 Internet<br>
@@ -155,6 +157,7 @@ MCI code<br>
 MegaZeux<br>
 * member board<br>
 memberlist<br>
+Memex<br>
 microcomputer<br>
 Microsoft<br>
 MIDI<br>
@@ -163,7 +166,6 @@ minor artscene groups<br>
 Minus<br>
 * Misprint Manuscripts<br>
 mISTFUNK<br>
-MIT<BR>
 modem<br>
 Moebius<br>
 monkey fondulator drive<br>
