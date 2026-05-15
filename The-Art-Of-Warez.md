@@ -2,4 +2,4 @@ A half-hour 2019 documentary made by Oliver Payne in collaboration with Kevin Bo
 
 https://vimeo.com/341663153
 
-Issue 9 of Oliver's Safe Crackers [zine] was guest-edited by Veks as The Art of Warez Companion Reader, designed and laid out as [tfile]s (and possibly, someone would need to have a copy at hand to confirm, simply consisting of a digest of classic existing tfiles.)  (The two prior issues of Safe Crackers, now out of print, cover similarly nerdy topics of Japanese "bullet hell" video games (#8) and video arcade tokens (#7).)
+Issue 9 of Oliver's Safe Crackers [zine](https://github.com/NicheInterests/mistfunk/wiki/zine) was guest-edited by Veks as The Art of Warez Companion Reader, designed and laid out as [tfile]s (and possibly, someone would need to have a copy at hand to confirm, simply consisting of a digest of existing classic tfiles.)  (The two prior issues of Safe Crackers, now out of print, cover similarly nerdy topics of Japanese "bullet hell" video games (#8) and video arcade tokens (#7).)
