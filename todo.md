@@ -4,7 +4,6 @@
 50-line mode<br>
 8-bit<br>
 8088 MPH<br>
-* AA (Japan)<br>
 ACiDDraw<br>
 ACiDView<br>
 Adventure<br>
@@ -12,7 +11,6 @@ Agrippa<br>
 Alpha Centauri<br>
 Amiga<br>
 Amiga Topaz<br>
-angry fruit salad<br>
 * ANSI music<br>
 ANSIlove<br>
 Apathy<br>
