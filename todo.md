@@ -20,12 +20,10 @@ ArakNet<br>
 Arkham Asylum<br>
 artscene<br>
 art viewer<br>
-* Atari<br>
 Atari 2600<br>
 Atari ST<br>
 Atlantis<br>
 AWE Lettering<br>
-* AWOL Love Vibe<br>
 * BBS door<br>
 bbs.ninja<br>
 Beatle<br>
@@ -63,8 +61,8 @@ cybercrime / (CCi)<br>
 * Cyber Purge<br>
 cyberspace<br>
 Dada<br>
-* Dark Domain<br>
 Defacto 2<br>
+Defcon<br>
 de l'encre et des tripes<br>
 demo<br>
 demoparty<br>
@@ -246,8 +244,8 @@ terminal<br>
 text.0w.nz<br>
 text art<br>
 * textmode<br>
+textfiles.com<br>
 tfile<br>
-The Art of Warez<br>
 * the Bells of Yule<br>
 * The Big Dig<br>
 * the Butchershop Floor<br>
@@ -292,7 +290,6 @@ wildcard<br>
 Wildcat<br>
 Wizard BBS<br>
 XBIN<br>
-zine<br>
 
 a good start!
 
