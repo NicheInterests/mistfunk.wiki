@@ -50,11 +50,9 @@ chiptune<br>
 Commodore<br>
 computer room<br>
 Concrete<br>
-CoolPhat<br>
 * copyparty<br>
 courier<br>
 Crash '97<br>
-* crippleware<br>
 Cthulu<br>
 Cult of the Dead Cow<br>
 cybercrime / (CCi)<br>
@@ -101,7 +99,6 @@ GEM<br>
 GET LAMP<br>
 GIF2ANS<br>
 GOTHiC<br>
-* greetz<br>
 greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.<br>
 h/p/a<br>
 hacker<br>
@@ -136,7 +133,6 @@ jgs<br>
 Kaypro<br>
 Kirkman<br>
 landline<br>
-leech<br>
 leetspeak<br>
 Legacy Krew<br>
 legacy mode<br>
@@ -184,7 +180,6 @@ NUV (new user voting)<br>
 oldschool<br>
 oldwarez<br>
 * Ophidiac<br>
-ops<br>
 Pacific Cinematheque<br>
 PAiN<br>
 PATRiOT<br>
