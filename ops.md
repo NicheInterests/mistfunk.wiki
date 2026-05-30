@@ -1,0 +1,1 @@
+"ops" are like [SysOp](https://github.com/NicheInterests/mistfunk/wiki/SysOp-(system-operator))s on BBSes, but in [IRC] channels.  Notably, users entering a channel where they feel they warrant being endowed with operator powers will clamour for the +o status using the phrase or saying "op me!"
