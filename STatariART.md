@@ -1,0 +1,3 @@
+During a brief period between Dec 2016 and Apr of 2017, The_Elk coordinated two physical [floppy diskette] artdisk releases of [Atari ST] fanart by members of this community he convoked (as well as working with Mist to jointly cook up the Christmas-themed MIST1216 artpack collection, which is why we document them here), before pivoting his historic platform of choice to the [Acorn Electron].
+
+Nominally they had a forum hosted at https://st-atari-art.forumotion.com/ (still up, but never very active even in their time of greatest activity.)  Charmingly, The_Elk consistently styled the word "artist" as "/|\rtist" in emulation of George Opperman and Evelyn Seto's "Fuji" [Atari](https://github.com/NicheInterests/mistfunk/wiki/Atari) logo.
