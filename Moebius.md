@@ -3,3 +3,5 @@ Possibly the preeminent [ANSI art editor] of the modern era, [Andy Herbert]'s so
 As an Electron app, Moebius can run easily on Windows, Mac and Linux machines, though it initially launched as an Apple exclusive.  ([Grymmjack innovated a trick on Apple hardware](https://www.youtube.com/watch?v=7CJg0KDasnM) allowing artists to run Moebius on a Mac computer and remotely communicate input and output with an iPad screen being drawn on with an Apple stylus, yielding the world's first specific [ANSI art](https://github.com/NicheInterests/mistfunk/wiki/ANSI-art) tablet arrangement.)  At the time of its introduction, the quality it touted as distinguishing it from the competition was "the 'half-block' brush which allows editing in a style closer to Photoshop than a text editor".
 
 While it is not currently being actively developed further by AndyH (Mission accomplished!), because Moebius is open-source, it has been forked many times in many different ways to shoehorn in further needs specific users have wanted to add to it.
+
+It has a homepage at https://blocktronics.github.io/moebius/
