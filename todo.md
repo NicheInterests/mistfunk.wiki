@@ -41,11 +41,9 @@ Break!ASCII<br>
 * bridge<br>
 Captain Crunch<br>
 Celerity<br>
-Cerebus<br>
 CGA<br>
 character graphics<br>
 * chatboard<br>
-chiptune<br>
 * column 80<br>
 Commodore<br>
 computer room<br>
@@ -117,7 +115,6 @@ icecolor<br>
 IcyDraw<br>
 iDraw<br>
 * IGS<br>
-* Image Comics<br>
 image viewer<br>
 Impure<br>
 Infocom<br>
@@ -132,7 +129,6 @@ IRC<br>
 jgs<br>
 Kaypro<br>
 Kirkman<br>
-landline<br>
 leetspeak<br>
 Legacy Krew<br>
 legacy mode<br>
@@ -226,7 +222,6 @@ sixel<br>
 * Sixteen Colors<br>
 * SMILE<br>
 * Soulz at Zero<br>
-* STatariART<br>
 TABNet<br>
 TABNotes<br>
 * Tales of the Bus<br>
