@@ -16,6 +16,7 @@ ANSIlove<br>
 Apathy<br>
 appgen (application generator)<br>
 area code 418<br>
+area code 905<br>
 ArakNet<br>
 Arkham Asylum<br>
 artscene<br>
@@ -93,6 +94,7 @@ freehand<br>
 freeware<br>
 FTP<br>
 * Fuel<br>
+Gel<br>
 GEM<br>
 GET LAMP<br>
 GIF2ANS<br>
@@ -116,7 +118,7 @@ IcyDraw<br>
 iDraw<br>
 * IGS<br>
 image viewer<br>
-Impure<br>
+The Impure Express<br>
 Infocom<br>
 infofile (NFO)<br>
 Infomatch<br>
@@ -137,6 +139,7 @@ lit.org<br>
 loader<br>
 logo<br>
 long-distance<br>
+Lord Nikon<br>
 * low ASCII<br>
 Lower Mainland<br>
 lvllvl<br>
@@ -193,6 +196,7 @@ pirate<br>
 PLAYSCII<br>
 POiSON<br>
 Pouet<br>
+Pungas De Villa Martelli<br>
 * QC (quality control)<br>
 Quantum Wormhole<br>
 Radiance - both<br>
@@ -279,6 +283,7 @@ Visible Verse festival<br>
 wildcard<br>
 Wildcat<br>
 Wizard BBS<br>
+Woe<br>
 XBIN<br>
 
 a good start!
