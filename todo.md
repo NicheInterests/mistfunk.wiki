@@ -32,14 +32,17 @@ Big 5<br>
 BIN<br>
 BitchX<br>
 bitmap<br>
+Black Sheep Books<br>
 Blaze<br>
 blinking<br>
 block ASCII<br>
 block characters<br>
 block style<br>
+blog<br>
 Break Into Chat<br>
 Break!ASCII<br>
 * bridge<br>
+CanLit<br>
 Captain Crunch<br>
 Celerity<br>
 CGA<br>
@@ -82,6 +85,7 @@ EMIK<br>
 Eto<br>
 * EuphoniX<br>
 everything2<br>
+The Extremist<br>
 * FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
 FAQ (Frequently Asked Questions)<br>
 FidoNet<br>
@@ -90,6 +94,7 @@ FidoNet<br>
 * floppy diskette<br>
 font<br>
 * Forum hack<br>
+the Four Horsemen<br>
 freehand<br>
 freeware<br>
 FTP<br>
@@ -99,6 +104,7 @@ GEM<br>
 GET LAMP<br>
 GIF2ANS<br>
 GOTHiC<br>
+Great Worm Distro<br>
 greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.<br>
 h/p/a<br>
 hacker<br>
@@ -144,6 +150,7 @@ Lord Nikon<br>
 Lower Mainland<br>
 lvllvl<br>
 mainframe<br>
+Majordomo<br>
 MCI code<br>
 MegaZeux<br>
 * member board<br>
@@ -194,13 +201,17 @@ phunk<br>
 pirate<br>
 * Pizzatoe<br>
 PLAYSCII<br>
+poetry<br>
+poetry slam<br>
 POiSON<br>
+POTS<br>
 Pouet<br>
 Pungas De Villa Martelli<br>
 * QC (quality control)<br>
 Quantum Wormhole<br>
 Radiance - both<br>
 * RAD (Radioactive Aardvark Dung)<br>
+raw text<br>
 README<br>
 Reality<br>
 RECOiL<br>
@@ -221,14 +232,17 @@ shaded<br>
 shareware<br>
 * Shift-JIS<br>
 shovelware<br>
-* SITO<br>
 sixel<br>
 * Sixteen Colors<br>
+small press<br>
 * SMILE<br>
 * Soulz at Zero<br>
+Starstew<br>
 TABNet<br>
 TABNotes<br>
 * Tales of the Bus<br>
+telephone<br>
+telephony<br>
 telepoetics<br>
 TeklordZ<br>
 Telegard<br>
