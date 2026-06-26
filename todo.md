@@ -4,6 +4,7 @@
 50-line mode<br>
 8-bit<br>
 8088 MPH<br>
+aalib<br>
 ACiDDraw<br>
 ACiDView<br>
 Adventure<br>
