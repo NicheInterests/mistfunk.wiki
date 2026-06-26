@@ -54,6 +54,7 @@ computer room<br>
 Concrete<br>
 * copyparty<br>
 courier<br>
+cowsay<br>
 Crash '97<br>
 Cthulu<br>
 Cult of the Dead Cow<br>
@@ -72,7 +73,6 @@ dialup<br>
 Digitiser<br>
 Divine<br>
 * Dreams of Dark, Enchanted Lizards<br>
-* Durdraw<br>
 Dynix<br>
 Easter Egg<br>
 * Ebony Eyes<br>
