@@ -9,3 +9,5 @@ In all, over the course of Mist Classic's four years, Kithe released a respectab
 Many issues of Kithe were adapted to once-working HTML at the [Kithe Online Archive](https://mistigris.org/kithe/INDEX.HTML), only to break compatibility when consistent capitalization of filenames was required.  Someday, they will be repaired.
 
 Someday... there will be further issues of Kithe.  After all, even with our now-indulgent infofiles (and what could be more sprawling and all-encompassing than a wiki?), it turns out we still have a lot to discuss!  Someday!!!
+
+(No relation to the literary journal formerly (2021-24) hosted at https://www.kithejournal.com/ )
