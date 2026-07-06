@@ -234,11 +234,11 @@ shareware<br>
 * Shift-JIS<br>
 shovelware<br>
 sixel<br>
-* Sixteen Colors<br>
 small press<br>
 * SMILE<br>
 * Soulz at Zero<br>
 Starstew<br>
+Sweet Sixteen Colors<br>
 TABNet<br>
 TABNotes<br>
 * Tales of the Bus<br>
