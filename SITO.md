@@ -4,7 +4,7 @@ In 1995 Los Angeles' longstanding Otis College of Art and Design, est. 1918, ser
 
 After pivoting to the emerging web, circa 1996-1997 (and still active today!) SITO introduced HyGrid and Gridcosm, flavours of collaborative collages that are in some ways similar to the "Tiles" formerly presented at [ice](https://github.com/NicheInterests/mistfunk/wiki/iCE-Advertisements-(Insane-Creators-Enterprise)).org
 
-SITO is currently maintained remotely by Mumonkan -- the hardware lives under the generous custody of Novia.net in Omaha.
+SITO is currently maintained by Mumonkan.
 
 https://www.sito.org/
 https://en.wikipedia.org/wiki/SITO_(artist_collective)
