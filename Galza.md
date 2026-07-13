@@ -2,4 +2,4 @@ The Galza textmode art crew was established in 1999 as the [ASCII art](https://g
 
 Inviting Cthulu out of retirement to write lits to accompany pieces in 2014's GALZA-22 is largely responsible for the Mistigris reunion and revival that followed.  (Otium has a lot to answer for!)
 
-https://16colo.rs/group/galza
+https://galza.org/ https://16colo.rs/group/galza
