@@ -8,7 +8,7 @@ The New Media Group was an umbrella organization cooked up to allow [area code 6
 * [the Immortal Syndicate], a demo crew whose liveliest composer was The Pope, who had already built bridges with Mistigris;
 * and [Sonic Equinox](https://github.com/NicheInterests/mistfunk/wiki/SONiC-EQUiNOX-(SE)), a tracker music social club.
 
-([Happy Fetus Records] were an obvious omission, and I can't explain their lack of involvement during this period other than to guess that they were on a downswing when we were putting this all together.)
+([Happy Fetus Records](https://github.com/NicheInterests/mistfunk/wiki/Happy-Fetus-Records) were an obvious omission, and I can't explain their lack of involvement during this period other than to guess that they were on a downswing when we were putting this all together.)
 
 The major achievement of the New Media Group was cooking up the [604 Music Disk](https://github.com/NicheInterests/mistfunk/wiki/604-Music-Disk) to present at the [NAiD '96] demoparty.  Secondarily (these actually started first, but they were more limited in their footprint), it also hosted and presented [Tracker Fix] live get-togethers where 604-area music trackers and the tracker-curious could pop by and compose time-limited compositions from a compo sample pack.  (Tracker Fixes eventually went virtual.)
 
