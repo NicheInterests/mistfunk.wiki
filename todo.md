@@ -15,6 +15,7 @@ Amiga Topaz<br>
 ANSI bomb<br>
 * ANSI music<br>
 ANSIlove<br>
+ao<br>
 Apathy<br>
 appgen (application generator)<br>
 area code 418<br>
@@ -48,6 +49,7 @@ CanLit<br>
 Captain Crunch<br>
 Celerity<br>
 CGA<br>
+chapbook<br>
 character graphics<br>
 * chatboard<br>
 * column 80<br>
@@ -64,6 +66,7 @@ cybercrime / (CCi)<br>
 * Cyber Purge<br>
 cyberspace<br>
 Dada<br>
+ddir<br>
 Defacto 2<br>
 Defcon<br>
 de l'encre et des tripes<br>
@@ -85,13 +88,11 @@ eggdrop bot<br>
 e-mail<br>
 EMIK<br>
 Eto<br>
-* EuphoniX<br>
 everything2<br>
 The Extremist<br>
 * FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
 FAQ (Frequently Asked Questions)<br>
 FidoNet<br>
-* Fistful of Steel<br>
 * Flashparty<br>
 * floppy diskette<br>
 font<br>
@@ -100,11 +101,12 @@ the Four Horsemen<br>
 freehand<br>
 freeware<br>
 FTP<br>
-* Fuel<br>
 Gel<br>
 GEM<br>
 GET LAMP<br>
 GIF2ANS<br>
+glow3<br>
+GoldView<br>
 GOTHiC<br>
 Great Worm Distro<br>
 greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.<br>
@@ -149,8 +151,7 @@ logo<br>
 long-distance<br>
 Lord Nikon<br>
 * low ASCII<br>
-Lower Mainland<br>
-lvllvl<br>
+lvllvl - creator died, who will maintain it?<br>
 mainframe<br>
 Majordomo<br>
 MCI code<br>
@@ -166,11 +167,12 @@ minor artscene groups<br>
 Minus<br>
 * Misprint Manuscripts<br>
 mISTFUNK<br>
+MistView<br>
 modem<br>
 Moebius<br>
 monkey fondulator drive<br>
 * monochrome<br>
-Mortimer<br>
+Mortimer - "Dean Richardson, president of Left Coast Systems Corp. (www.mortimer.com), an ISP in Vancouver, British Columbia, Canada"<br>
 MS-DOS<br>
 Multics<br>
 Mystic<br>
@@ -187,6 +189,7 @@ Null e-mag<br>
 NUV (new user voting)<br>
 oldschool<br>
 oldwarez<br>
+Operation Rescue<br>
 * Ophidiac<br>
 Pacific Cinematheque<br>
 PAiN<br>
@@ -235,6 +238,7 @@ shareware<br>
 * Shift-JIS<br>
 shovelware<br>
 sixel<br>
+Six Pack<br>
 small press<br>
 * SMILE<br>
 * Soulz at Zero<br>
@@ -264,7 +268,6 @@ the Clan<br>
 * the Edgewise Electrolit Centre<br>
 the Green Herring<br>
 the imagination liberation front<br>
-* The Immortal Syndicate<br>
 * The Jade Monkey<br>
 * the Jargon File<br>
 * the Kitsilano Ideograph<br>
@@ -277,6 +280,7 @@ the Masters of Pixel Art<br>
 * The Product<br>
 * the Project<br>
 * The Stile Project<br>
+tmode<br>
 Todd McFarlane<br>
 * toon - Calvin, Bone, Bloom County, Animaniacs, Inspector / JeD, Toon Goon, watOr, Chromatik<br>
 * Total Eclipse ][ BBS<br>
@@ -286,6 +290,7 @@ tracker music<br>
 TraxWeekly https://resources.openmpt.org/traxweekly/ <br>
 Traxinspace<br>
 Trixter<br>
+Undergrown - using Browser<br>
 Unicode<br>
 Uniserve<br>
 UseNet<br>
