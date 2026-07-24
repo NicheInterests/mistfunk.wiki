@@ -1,0 +1,1 @@
+A May 1995 music disk release of tracker tunes by The Pope, a Mistigris / Immortal Syndicate co-production.  Mavrik of Mist contributed text graphics and Mnementh programmed it using MIKMOD sound routines by MikMak.
