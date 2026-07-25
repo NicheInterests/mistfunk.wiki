@@ -1,0 +1,1 @@
+After moving on from his [Pinion](https://github.com/NicheInterests/mistfunk/wiki/Pinion) project, across a four month period in 1995, writer Magik Elvis shared 13 vignettes set on or inspired by public transit with [TABNet], loosely considered to constitute a suite of "tales from the bus" pieces of short fiction.  They were collected in MIST0395, MIST0495, and MIST0695.
