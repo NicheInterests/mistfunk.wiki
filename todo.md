@@ -12,6 +12,7 @@ Agrippa<br>
 Alpha Centauri<br>
 Amiga<br>
 Amiga Topaz<br>
+andyh<br>
 ANSI bomb<br>
 * ANSI music<br>
 ANSIlove<br>
@@ -40,6 +41,7 @@ Blaze<br>
 blinking<br>
 block ASCII<br>
 block characters<br>
+Blockstackers<br>
 block style<br>
 blog<br>
 Break Into Chat<br>
@@ -88,7 +90,6 @@ eggdrop bot<br>
 e-mail<br>
 EMIK<br>
 Eto<br>
-everything2<br>
 The Extremist<br>
 * FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
 FAQ (Frequently Asked Questions)<br>
@@ -108,7 +109,6 @@ GIF2ANS<br>
 glow3<br>
 GoldView<br>
 GOTHiC<br>
-Great Worm Distro<br>
 greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.<br>
 h/p/a<br>
 hacker<br>
@@ -154,7 +154,6 @@ Lord Nikon<br>
 lvllvl - creator died, who will maintain it?<br>
 mainframe<br>
 Majordomo<br>
-MCI code<br>
 MegaZeux<br>
 * member board<br>
 memberlist<br>
@@ -162,6 +161,7 @@ Memex<br>
 microcomputer<br>
 Microsoft<br>
 MIDI<br>
+MIKMOD<br>
 minicomputer<br>
 minor artscene groups<br>
 Minus<br>
@@ -169,7 +169,6 @@ Minus<br>
 mISTFUNK<br>
 MistView<br>
 modem<br>
-Moebius<br>
 monkey fondulator drive<br>
 * monochrome<br>
 Mortimer - "Dean Richardson, president of Left Coast Systems Corp. (www.mortimer.com), an ISP in Vancouver, British Columbia, Canada"<br>
@@ -190,21 +189,19 @@ NUV (new user voting)<br>
 oldschool<br>
 oldwarez<br>
 Operation Rescue<br>
-* Ophidiac<br>
 Pacific Cinematheque<br>
 PAiN<br>
-PATRiOT<br>
 * Paleotronic<br>
-Patriot<br>
+PATRiOT<br>
 PC-ASCII<br>
 PCBoard<br>
+Perl<br>
 PETSCII<br>
 * pHluid<br>
 pHRACK<br>
 phreaking<br>
 phunk<br>
 pirate<br>
-* Pizzatoe<br>
 PLAYSCII<br>
 poetry<br>
 poetry slam<br>
@@ -239,6 +236,7 @@ shareware<br>
 shovelware<br>
 sixel<br>
 Six Pack<br>
+Slashdot<br>
 small press<br>
 * SMILE<br>
 * Soulz at Zero<br>
@@ -255,7 +253,6 @@ Telegard<br>
 Telemate<br>
 teletext<br>
 terminal<br>
-text.0w.nz<br>
 text art<br>
 * textmode<br>
 textfiles.com<br>
@@ -272,7 +269,6 @@ the imagination liberation front<br>
 * the Jargon File<br>
 * the Kitsilano Ideograph<br>
 * The Living Closet<br>
-* the Lower Mainland<br>
 The Majic Realm<br>
 the Masters of Pixel Art<br>
 * the Maxx<br>
@@ -280,7 +276,6 @@ the Masters of Pixel Art<br>
 * The Product<br>
 * the Project<br>
 * The Stile Project<br>
-tmode<br>
 Todd McFarlane<br>
 * toon - Calvin, Bone, Bloom County, Animaniacs, Inspector / JeD, Toon Goon, watOr, Chromatik<br>
 * Total Eclipse ][ BBS<br>
