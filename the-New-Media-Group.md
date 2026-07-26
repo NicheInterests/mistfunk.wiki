@@ -5,7 +5,7 @@ The New Media Group was an umbrella organization cooked up to allow [area code 6
 * Digitronic aka [Trideja](https://github.com/NicheInterests/mistfunk/wiki/Trideja), an Atari ST-loving group of friends who enjoyed making tracker music, and one of whom, Simon, enjoyed making incredible quantities of tracker music;
 * [EuphoniX](https://github.com/NicheInterests/mistfunk/wiki/EuphoniX), the [Amiga]-based rave crew;
 * [Radiance], a poorly-understood tracker crew coordinated by Zinc out of [The Pelvis of Elvis] BBS while the HFR crew were busy transforming into SPiCE;
-* [the Immortal Syndicate], a demo crew whose liveliest composer was The Pope, who had already built bridges with Mistigris;
+* [the Immortal Syndicate](https://github.com/NicheInterests/mistfunk/wiki/The-Immortal-Syndicate), a demo crew whose liveliest composer was The Pope, who had already built bridges with Mistigris;
 * and [Sonic Equinox](https://github.com/NicheInterests/mistfunk/wiki/SONiC-EQUiNOX-(SE)), a tracker music social club.
 
 ([Happy Fetus Records](https://github.com/NicheInterests/mistfunk/wiki/Happy-Fetus-Records) were an obvious omission, and I can't explain their lack of involvement during this period other than to guess that they were on a downswing when we were putting this all together.)
