@@ -2,9 +2,7 @@
 25-line mode<br>
 2600: The Hacker Quarterly<br>
 50-line mode<br>
-8-bit<br>
 8088 MPH<br>
-aalib<br>
 ACiDDraw<br>
 ACiDView<br>
 Adventure<br>
@@ -19,7 +17,6 @@ ANSIlove<br>
 ao<br>
 Apathy<br>
 appgen (application generator)<br>
-area code 418<br>
 area code 905<br>
 ArakNet<br>
 Arkham Asylum<br>
@@ -29,7 +26,6 @@ Atari 2600<br>
 Atari ST<br>
 Atlantis<br>
 AWE Lettering<br>
-* BBS door<br>
 bbs.ninja<br>
 Beatle<br>
 Big 5<br>
@@ -44,9 +40,7 @@ block characters<br>
 Blockstackers<br>
 block style<br>
 blog<br>
-Break Into Chat<br>
 Break!ASCII<br>
-* bridge<br>
 CanLit<br>
 Captain Crunch<br>
 Celerity<br>
@@ -54,7 +48,6 @@ CGA<br>
 chapbook<br>
 character graphics<br>
 * chatboard<br>
-* column 80<br>
 Commodore<br>
 computer room<br>
 Concrete<br>
@@ -75,7 +68,6 @@ de l'encre et des tripes<br>
 demo<br>
 demoparty<br>
 Demozoo<br>
-* DeviantArt<br>
 dialup<br>
 Digitiser<br>
 Divine<br>
@@ -94,7 +86,6 @@ The Extremist<br>
 * FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
 FAQ (Frequently Asked Questions)<br>
 FidoNet<br>
-* Flashparty<br>
 * floppy diskette<br>
 font<br>
 * Forum hack<br>
@@ -235,20 +226,16 @@ shareware<br>
 * Shift-JIS<br>
 shovelware<br>
 sixel<br>
-Six Pack<br>
 Slashdot<br>
 small press<br>
 * SMILE<br>
 * Soulz at Zero<br>
 Starstew<br>
 Sweet Sixteen Colors<br>
-TABNet<br>
 TABNotes<br>
-* Tales of the Bus<br>
 telephone<br>
 telephony<br>
 telepoetics<br>
-TeklordZ<br>
 Telegard<br>
 Telemate<br>
 teletext<br>
@@ -259,13 +246,10 @@ textfiles.com<br>
 tfile<br>
 * the Bells of Yule<br>
 * The Big Dig<br>
-* the Butchershop Floor<br>
 the Clan<br>
-* the Computer Paper<br>
 * the Edgewise Electrolit Centre<br>
 the Green Herring<br>
 the imagination liberation front<br>
-* The Jade Monkey<br>
 * the Jargon File<br>
 * the Kitsilano Ideograph<br>
 * The Living Closet<br>
