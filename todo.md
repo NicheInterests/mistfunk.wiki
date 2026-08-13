@@ -73,14 +73,13 @@ Digitiser<br>
 Divine<br>
 * Dreams of Dark, Enchanted Lizards<br>
 Dynix<br>
-Easter Egg<br>
 * Ebony Eyes<br>
 echomail<br>
 * EdNet<br>
 Eerie<br>
 eggdrop bot<br>
 e-mail<br>
-EMIK<br>
+EMIK - EMIK (Equinox Music Interface Kit v1.1) by Hexx<br>
 Eto<br>
 The Extremist<br>
 * FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
@@ -88,7 +87,7 @@ FAQ (Frequently Asked Questions)<br>
 FidoNet<br>
 * floppy diskette<br>
 font<br>
-* Forum hack<br>
+* forum hack: https://mirrors.archeobits.com/bbs/software.bbsdocumentary.com/IBM/DOS/BRANDX/index.html , http://software.bbsdocumentary.com/IBM/DOS/MONARCH/ <br>
 the Four Horsemen<br>
 freehand<br>
 freeware<br>
