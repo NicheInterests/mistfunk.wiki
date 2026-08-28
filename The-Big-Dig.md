@@ -6,4 +6,6 @@ The proposed theme for this scroller was just to travel down into the bowels of 
 
 Part of the initial formal concept of The Big Dig was an exploration of alternate underground computer art release paradigms, thinking about how the [Amiga] [ASCII art](https://github.com/NicheInterests/mistfunk/wiki/ASCII-art) community makes its releases in the form of [collies](https://github.com/NicheInterests/mistfunk/wiki/colly) rather than artpacks, with everything -- the art and its infofiles -- all integrated into one big datafile.  Cthulu spent a lot of time fruitlessly spinning his wheels attempting to devise a FILE_ID.DIZ in the sky to inaugurate the single-file release with.  Instead, we vented it as part of MIST1223 as a holiday celebration allowing us to start 2024 without it dangling over us like a the Unfinished Business of Damocles.
 
-It was a lot of thing, and I would also be very surprised if we ever attempt such an undertaking again!
+It was a lot of fun, and I would also be very surprised if we ever attempt such an undertaking again!
+
+Participating artists were Zeus II, LDA, Zylone, Teleko, Polyducks, cccfire, PixelDud, Odd, Savage and Cthulu.
