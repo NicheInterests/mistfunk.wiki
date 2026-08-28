@@ -83,13 +83,10 @@ EMIK - EMIK (Equinox Music Interface Kit v1.1) by Hexx<br>
 Eto<br>
 The Extremist<br>
 * FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
-FAQ (Frequently Asked Questions)<br>
 FidoNet<br>
 * floppy diskette<br>
 font<br>
-* forum hack: https://mirrors.archeobits.com/bbs/software.bbsdocumentary.com/IBM/DOS/BRANDX/index.html , http://software.bbsdocumentary.com/IBM/DOS/MONARCH/ <br>
 the Four Horsemen<br>
-freehand<br>
 freeware<br>
 FTP<br>
 Gel<br>
@@ -117,7 +114,6 @@ icecolor<br>
 IcyDraw<br>
 iDraw<br>
 * IGS<br>
-image viewer<br>
 The Impure Express<br>
 Infocom<br>
 infofile (NFO)<br>
@@ -162,7 +158,6 @@ modem<br>
 monkey fondulator drive<br>
 * monochrome<br>
 Mortimer - "Dean Richardson, president of Left Coast Systems Corp. (www.mortimer.com), an ISP in Vancouver, British Columbia, Canada"<br>
-MS-DOS<br>
 Multics<br>
 Mystic<br>
 Naid '95<br>
@@ -185,12 +180,13 @@ PAiN<br>
 PATRiOT<br>
 PC-ASCII<br>
 PCBoard<br>
-Perl<br>
+Perl - doomed projects eg. e2, slashdot, mobygames<br>
 PETSCII<br>
 * pHluid<br>
 pHRACK<br>
 phreaking<br>
 phunk<br>
+pillow shading<br>
 pirate<br>
 PLAYSCII<br>
 poetry<br>
@@ -254,7 +250,6 @@ the imagination liberation front<br>
 * The Living Closet<br>
 The Majic Realm<br>
 the Masters of Pixel Art<br>
-* the Maxx<br>
 * the Pelvis of Elvis BBS<br>
 * The Product<br>
 * the Project<br>
@@ -272,7 +267,6 @@ Undergrown - using Browser<br>
 Unicode<br>
 Uniserve<br>
 UseNet<br>
-* Valiant Comics<br>
 * Vancouver<br>
 Vancouver Chipmusic Society<br>
 vector graphics<br>
