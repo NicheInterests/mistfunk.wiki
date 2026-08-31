@@ -10,4 +10,4 @@ Its turn at demoparty glory satisfied, it was time for us to collect the screens
 
 In any event, before we start work on the next Turner the Worm fancomic we have one final piece of outstanding business to conclude: [Misprint Manuscripts] needs to release a limited edition run of print copies of the comic to share with its contributors, sure to happen Any Day Now.
 
-Those contributors, coincidentally, are: Uglifruit, [Illarterate], TitaniumDave, Nikki, Mr. Biffo, [Horsenburger], and AtonalOsprey.  
+Those contributors, incidentally, are: Uglifruit, [Illarterate], TitaniumDave, Nikki, Mr. Biffo, [Horsenburger], and AtonalOsprey.  
