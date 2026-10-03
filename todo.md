@@ -21,12 +21,10 @@ area code 905<br>
 ArakNet<br>
 Arkham Asylum<br>
 artscene<br>
-art viewer<br>
 Atari 2600<br>
 Atari ST<br>
 Atlantis<br>
 AWE Lettering<br>
-bbs.ninja<br>
 Beatle<br>
 Big 5<br>
 BIN<br>
@@ -53,7 +51,6 @@ computer room<br>
 Concrete<br>
 * copyparty<br>
 courier<br>
-cowsay<br>
 Crash '97<br>
 Cthulu<br>
 Cult of the Dead Cow<br>
@@ -94,7 +91,6 @@ GEM<br>
 GET LAMP<br>
 GIF2ANS<br>
 glow3<br>
-GoldView<br>
 GOTHiC<br>
 greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.<br>
 h/p/a<br>
@@ -128,7 +124,6 @@ jgs<br>
 Kaypro<br>
 Kirkman<br>
 leetspeak<br>
-Legacy Krew<br>
 legacy mode<br>
 Linux<br>
 lit.org<br>
@@ -153,7 +148,6 @@ minor artscene groups<br>
 Minus<br>
 * Misprint Manuscripts<br>
 mISTFUNK<br>
-MistView<br>
 modem<br>
 monkey fondulator drive<br>
 * monochrome<br>
@@ -195,7 +189,6 @@ POiSON<br>
 POTS<br>
 Pouet<br>
 Pungas De Villa Martelli<br>
-* QC (quality control)<br>
 Quantum Wormhole<br>
 Radiance - both<br>
 * RAD (Radioactive Aardvark Dung)<br>
@@ -240,13 +233,11 @@ text art<br>
 textfiles.com<br>
 tfile<br>
 * the Bells of Yule<br>
-* The Big Dig<br>
 the Clan<br>
 * the Edgewise Electrolit Centre<br>
 the Green Herring<br>
 the imagination liberation front<br>
 * the Jargon File<br>
-* the Kitsilano Ideograph<br>
 * The Living Closet<br>
 The Majic Realm<br>
 the Masters of Pixel Art<br>
@@ -263,7 +254,6 @@ tracker music<br>
 TraxWeekly https://resources.openmpt.org/traxweekly/ <br>
 Traxinspace<br>
 Trixter<br>
-Undergrown - using Browser<br>
 Unicode<br>
 Uniserve<br>
 UseNet<br>
