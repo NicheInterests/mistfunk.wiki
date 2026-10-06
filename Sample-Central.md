@@ -1,0 +1,3 @@
+As a follow-up to his remastering of the archival recordings of [The ARTS](https://github.com/NicheInterests/mistfunk/wiki/The-ARTS-(Artscene-Radio-Talk-Show)) episodes, in 2019 Cranksy made 20 episodes of the [Sample] Central [podcast], featuring DJ sets and incredibly detailed deep dives into classic and foundational [tracker music] compositions.  (Sometime in 2019, I guess he burned out or decided that he'd achieved what he'd hoped to get done, and no further episodes followed.)  When they were fresh, new episodes were announced on Twitter, but the only place they can be found today (though we have mirrored them!) is on Meatlotion's thE qUAntUm wEbhOlE web extension of his Quantum Wormhole BBS:
+
+https://erb.pw/projects/sample-central/
