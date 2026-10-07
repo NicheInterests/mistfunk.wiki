@@ -1,4 +1,4 @@
-A little art history for you: _Salon des refusés_ is French, literally translates as "exhibition of rejects".
+A little art history for you: _Salon des refusés_ is French, and literally translates as "exhibition of rejects".
 
 Starting in 1667, the _Académie des Beaux-Arts_ in Paris began hosting annual _Salons_, or exhibitions, of the best visual art in France, and by proxy, the world. Wikipedia notes that between 1748 and 1890 they were considered to be arguably the greatest art events in the Western world.  These exhibitions were juried, and by the 1960s roughly half the works submitted, many by avant garde _en plein air_ painters and emerging talents of the Impressionist movement, were rejected by the conservative juries, who were measuring submissions according to the status quo described by the Realism of Courbet and the Barbizon school.
 
