@@ -1,6 +1,6 @@
 condensed from https://en.wikipedia.org/wiki/FILE_ID.DIZ
 
-FILE_ID.DIZ is a plain-text (ASCII) file containing a brief description of the content of the archive (zipfile) to which it belongs.  Such files were originally used in archives distributed through bulletin board systems (BBSes) and are still used in the [warez] scene and underground computer artscene. FILE_ID stands for "file identification". DIZ stands for "description in zipfile".
+FILE_ID.DIZ is a plain-text (ASCII) file containing a brief description of the content of the archive (zipfile) to which it belongs.  Such files were originally used in archives distributed through bulletin board systems (BBSes) and are still used in the [warez](https://github.com/NicheInterests/mistfunk/wiki/warez) scene and underground computer artscene. FILE_ID stands for "file identification". DIZ stands for "description in zipfile".
 
 Traditionally, a FILE_ID.DIZ should be "up to 10 lines of text, each line being no more than 45 characters long", according to v.1.9 of the specification.  The intent of .DIZ files was to allow for a concise description of uploaded files to be automatically applied.
 
