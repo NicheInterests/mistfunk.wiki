@@ -1,5 +1,5 @@
 **LAMER**<p>
-1. n. [originally among Amiga fans] 1. Synonym for luser, not used much by [hacker]s but common among [warez] d00dz, [cracker]s, and [phreaker]s. 
+1. n. [originally among Amiga fans] 1. Synonym for luser, not used much by [hacker]s but common among [warez](https://github.com/NicheInterests/mistfunk/wiki/warez) d00dz, [cracker]s, and [phreaker]s. 
 A person who downloads much, but who never uploads. (Also known as '[leech]er'). Oppose [elite](https://github.com/NicheInterests/mistfunk/wiki/elite). Has the same connotations of self-conscious elitism that use of luser does among hackers. <p>
 
 2. Someone who tries to crack a [BBS](https://github.com/NicheInterests/mistfunk/wiki/BBS). 3. Someone who annoys the [SysOp](https://github.com/NicheInterests/mistfunk/wiki/SysOp) or other BBS users - for instance, by posting lots of silly messages, uploading virus-ridden software, frequently [dropping carrier], etc. <p>
