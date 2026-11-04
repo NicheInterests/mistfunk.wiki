@@ -1,313 +1,405 @@
-0-day<br>
-25-line mode<br>
-2600: The Hacker Quarterly<br>
-50-line mode<br>
-8088 MPH<br>
-ACiDDraw<br>
-ACiDView<br>
-Adventure<br>
-Agrippa<br>
-Alpha Centauri<br>
-Amiga<br>
-Amiga Topaz<br>
-andyh<br>
-ANSI bomb<br>
-* ANSI music<br>
-ANSIlove<br>
-ao<br>
-Apathy<br>
-appgen (application generator)<br>
-area code 905<br>
-ArakNet<br>
-Arkham Asylum<br>
-artscene<br>
-Atari 2600<br>
-Atari ST<br>
-Atlantis<br>
-AWE Lettering<br>
-Beatle<br>
-Big 5<br>
-BIN<br>
-BitchX<br>
-bitmap<br>
-Black Sheep Books<br>
-Blaze<br>
-blinking<br>
-block ASCII<br>
-block characters<br>
-Blockstackers<br>
-block style<br>
-blog<br>
-Break!ASCII<br>
-CanLit<br>
-Captain Crunch<br>
-Celerity<br>
-CGA<br>
-chapbook<br>
-character graphics<br>
-* chatboard<br>
-Commodore<br>
-computer room<br>
-Concrete<br>
-* copyparty<br>
-courier<br>
-Crash '97<br>
-Cthulu<br>
-Cult of the Dead Cow<br>
-cybercrime / (CCi)<br>
-* Cyber Purge<br>
-cyberspace<br>
-Dada<br>
-ddir<br>
-Defacto 2<br>
-Defcon<br>
-de l'encre et des tripes<br>
-demo<br>
-demoparty<br>
-Demozoo<br>
-dialup<br>
-Digitiser<br>
-Divine<br>
-* Dreams of Dark, Enchanted Lizards<br>
-Dynix<br>
-* Ebony Eyes<br>
-echomail<br>
-* EdNet<br>
-Eerie<br>
-eggdrop bot<br>
-e-mail<br>
-EMIK - EMIK (Equinox Music Interface Kit v1.1) by Hexx<br>
-Eto<br>
-The Extremist<br>
-* FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
-FidoNet<br>
-* floppy diskette<br>
-font<br>
-the Four Horsemen<br>
-freeware<br>
-FTP<br>
-Gel<br>
-GEM<br>
-GET LAMP<br>
-GIF2ANS<br>
-glow3<br>
-GOTHiC<br>
-greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.<br>
-h/p/a<br>
-hacker<br>
-Hayes AT command set<br>
-hex<br>
-hexediting<br>
-* high ASCII<br>
-hirez<br>
-hirez.org<br>
-Hornet<br>
-IBM<br>
-IBM codepage 437<br>
-IBM PC<br>
-* ICE Online<br>
-icecolor<br>
-IcyDraw<br>
-iDraw<br>
-* IGS<br>
-The Impure Express<br>
-Infocom<br>
-infofile (NFO)<br>
-Infomatch<br>
-Internet<br>
-* Interzone<br>
-intro<br>
-inverse block style<br>
-IRC<br>
-* Israfel<br>
-jgs<br>
-Kaypro<br>
-Kirkman<br>
-leetspeak<br>
-legacy mode<br>
-Linux<br>
-lit.org<br>
-loader<br>
-logo<br>
-long-distance<br>
-Lord Nikon<br>
-* low ASCII<br>
-lvllvl - creator died, who will maintain it?<br>
-mainframe<br>
-Majordomo<br>
-MegaZeux<br>
-* member board<br>
-memberlist<br>
-Memex<br>
-microcomputer<br>
-Microsoft<br>
-MIDI<br>
-MIKMOD<br>
-minicomputer<br>
-minor artscene groups<br>
-Minus<br>
-* Misprint Manuscripts<br>
-mISTFUNK<br>
-modem<br>
-monkey fondulator drive<br>
-* monochrome<br>
-Mortimer - "Dean Richardson, president of Left Coast Systems Corp. (www.mortimer.com), an ISP in Vancouver, British Columbia, Canada"<br>
-Multics<br>
-Mystic<br>
-Naid '95<br>
-Naid '96<br>
-net.art<br>
-Neuromancer<br>
-New Media '94<br>
-newschool<br>
-NExTstep<br>
-no tocar<br>
-Null e-mag<br>
-* NUP<br>
-NUV (new user voting)<br>
-oldschool<br>
-oldwarez<br>
-Operation Rescue<br>
-Pacific Cinematheque<br>
-PAiN<br>
-* Paleotronic<br>
-PATRiOT<br>
-PC-ASCII<br>
-PCBoard<br>
-Perl - doomed projects eg. e2, slashdot, mobygames<br>
-PETSCII<br>
-* pHluid<br>
-pHRACK<br>
-phreaking<br>
-phunk<br>
-pillow shading<br>
-pirate<br>
-Pixel Pompeii<br>
-PLAYSCII<br>
-poetry<br>
-poetry slam<br>
-POiSON<br>
-POTS<br>
-Pouet<br>
-Pungas De Villa Martelli<br>
-Quantum Wormhole<br>
-Radiance - both<br>
-* RAD (Radioactive Aardvark Dung)<br>
-raw text<br>
-README<br>
-Reality<br>
-RECOiL<br>
-Remorse<br>
-Renegade<br>
-RexPaint<br>
-Revolt<br>
-roguelike<br>
-RTTY<br>
-* salon de refuses<br>
-Sample Central<br>
-* SAUCE<br>
-Scenelink https://defacto2.net/v/a42815<br>
-screensaver<br>
-* scrolly bar<br>
-Septic<br>
-shaded<br>
-shareware<br>
-* Shift-JIS<br>
-shovelware<br>
-sixel<br>
-Slashdot<br>
-small press<br>
-* SMILE<br>
-* Soulz at Zero<br>
-Starstew<br>
-Sweet Sixteen Colors<br>
-TABNotes<br>
-telephone<br>
-telephony<br>
-telepoetics<br>
-Telegard<br>
-Telemate<br>
-teletext<br>
-terminal<br>
-text art<br>
-* textmode<br>
-textfiles.com<br>
-tfile<br>
-* the Bells of Yule<br>
-the Clan<br>
-* the Edgewise Electrolit Centre<br>
-the Green Herring<br>
-the imagination liberation front<br>
-* the Jargon File<br>
-* The Living Closet<br>
-The Majic Realm<br>
-the Masters of Pixel Art<br>
-* the Pelvis of Elvis BBS<br>
-* The Product<br>
-* the Project<br>
-* The Stile Project<br>
-Todd McFarlane<br>
-* toon - Calvin, Bone, Bloom County, Animaniacs, Inspector / JeD, Toon Goon, watOr, Chromatik<br>
-* Total Eclipse ][ BBS<br>
-* Tracker Fix<br>
-tracker music<br>
-* Tradewars 2002<br>
-TraxWeekly https://resources.openmpt.org/traxweekly/ <br>
-Traxinspace<br>
-Trixter<br>
-Unicode<br>
-Uniserve<br>
-UseNet<br>
-* Vancouver<br>
-Vancouver Chipmusic Society<br>
-vector graphics<br>
-video art<br>
-Visible Verse festival<br>
-* webring<br>
-wildcard<br>
-Wildcat<br>
-Wizard BBS<br>
-Woe<br>
-XBIN<br>
+0-day
+25-line mode
+256
+2600: The Hacker Quarterly
+3-day-novel
+50-line mode
+8088 MPH
+AAG (ANSI Art Gallery)
+Ace
+ACiDDraw
+ACiDView
+Activision
+Adlib - HSC music
+Adventure
+Agrippa
+Alpha Centauri
+Amiga
+Amiga Topaz
+Amstrad CPC
+andyh
+ANSI bomb
+ANSI music
+ANSIlove
+ANSIpants
+ao
+Apathy
+appgen (application generator)
+Apple
+ArakNet
+arcade
+area code 905
+Arkham Asylum
+art viewer
+artscene
+aSCIIaRENA
+Astek
+Atari 2600
+Atari Games
+Atari ST
+Atari Video Music
+Atlantis
+AWE Lettering
+Bast / Akasha
+BBC Micro
+BC Tel
+Beatle
+Bell Labs
+Big 5
+BIN
+binary
+BitchX
+bitmap
+Black Sheep Books
+Blade Runner
+Blaze
+blinking
+block ASCII
+block characters
+block style
+Blockstackers
+blog
+break movies
+Break!ASCII
+Breakout
+byte
+CanLit
+Captain Crunch
+Celerity
+CGA
+chapbook
+character graphics
+Charcoal
+chatboard
+City iZ Burning
+CLI (command line interface)
+Commodore
+computer animation
+computer room
+Concrete
+copyparty
+courier
+CPU
+crack
+cracker
+cracktro
+Crash '97
+Crowkeeper
+Cthulu
+Cult of the Dead Cow
+Cyber Purge
+cybercrime / (CCi)
+cyberspace
+Dada
+ddir
+de l'encre et des tripes
+Defacto 2
+Defcon
+demo
+demoparty
+Demosplash
+Demozoo
+dialup
+Digitiser
+dithering
+Divine
+dot matrix printer
+Draw32
+Dreams of Dark, Enchanted Lizards
+Duo Daughters
+Dynix
+e-mail
+Ebony Eyes
+echomail
+EdNet
+Eerie
+eggdrop bot
+electronic music
+EMIK - EMIK (Equinox Music Interface Kit v1.1) by Hexx
+enzo
+Eto
+FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)
+FidoNet
+filth
+Floppotron
+floppy diskette
+FM synthesis
+font
+freeware
+FTP
+Game Boy
+Gel
+GEM
+GET LAMP
+GIF2ANS
+glow3
+Glyph Drawing Club
+GOTHiC
+greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.
+h/p/a
+hacker
+Hayes AT command set
+hex
+hexediting
+high ASCII
+hirez
+hirez.org
+Hornet
+IBM
+IBM codepage 437
+IBM PC
+ICE Online
+icecolor
+IcyDraw
+iDraw
+IGS
+Infocom
+infofile (NFO)
+Infomatch
+Intel
+Internet
+Interzone
+intro
+inverse block style
+Irato
+IRC
+Israfel
+jgs
+Kaypro
+keygen music
+Kirkman
+leetspeak
+legacy mode
+Linux
+lit.org
+loader
+logo
+long-distance
+Lord Nikon
+low ASCII
+LSDJ
+lvllvl - creator died, who will maintain it?
+machine conversion
+mainframe
+Majordomo
+Mario Paint Composer
+mattmatthew / ts
+Maze
+MegaZeux
+member board
+memberlist
+Memex
+metadata
+microcomputer
+Microsoft
+MIDI
+MIDI
+MIKMOD
+minicomputer
+minor artscene groups
+Minus
+misfit
+Misprint Manuscripts
+Mistergirls
+mISTFUNK
+MML BASIC music
+modem
+monkey fondulator drive
+monochrome
+Mortimer - "Dean Richardson, president of Left Coast Systems Corp. (www.mortimer.com), an ISP in Vancouver, British Columbia, Canada"
+Multics
+Mystic
+Naid '95
+Naid '96
+NES
+net.art
+Neuromancer
+New Media '94
+newschool
+NExTstep
+no tocar
+Null e-mag
+NUP
+NUV (new user voting)
+octet
+oldschool
+oldwarez
+operating system
+Operation Rescue
+Pacific Cinematheque
+PAiN
+Paleotronic
+PATRiOT
+pay phone
+PC Engine
+PC-ASCII
+PCBoard
+Perl - doomed projects eg. e2, slashdot, mobygames
+PETSCII
+pHluid
+phosphor.work
+pHRACK
+phreaking
+phunk
+pillow shading
+pirate
+Pixel Pompeii
+PLAYSCII
+podcast
+poetry
+poetry slam
+POiSON
+POTS
+Pouet
+punch card
+Pungas De Villa Martelli
+Quantum Wormhole
+RAD (Radioactive Aardvark Dung)
+Radiance - both
+raw text
+README
+Reality
+RECOiL
+Remorse
+Renegade
+Revolt
+RexPaint
+roguelike
+RTTY
+salon de refuses
+Sample Central
+Sarcastic Toaster
+SAUCE
+Scenelink https://defacto2.net/v/a42815
+screensaver
+scrolly bar
+Septic
+shaded
+shareware
+Shift-JIS
+shovelware
+SID chip
+sixel
+Slashdot
+small press
+SMILE
+SMS
+Soulz at Zero
+Starstew
+Steve Jobs
+Steve Wozniak
+Stylus
+sysadmin
+tabber
+tabhouse
+TABNotes
+Telegard
+Telemate
+telephone
+telephony
+telepoetics
+teletext
+Tengen
+terminal
+text art
+textfiles.com
+textmode
+textmode art
+tfile
+the Bells of Yule
+the Clan
+the Demoscene Report
+the Edgewise Electrolit Centre
+The Extremist
+the Four Horsemen
+the Green Herring
+the ilf (imagination liberation front)
+the imagination liberation front
+The Impure Express
+the Jargon File
+The Living Closet
+The Majic Realm
+the Masters of Pixel Art
+the Pelvis of Elvis BBS
+The Product
+the Project
+The Stile Project
+Todd McFarlane
+toon - Calvin, Bone, Bloom County, Animaniacs, Inspector / JeD, Toon Goon, watOr, Chromatik
+Total Eclipse ][ BBS
+Tracker Fix
+tracker music
+Tradewars 2002
+Traxinspace
+TraxWeekly https://resources.openmpt.org/traxweekly/
+Trixter
+ungennant / lord jazz
+Unicode
+Uniserve
+UseNet
+Vancouver
+Vancouver Art Gallery
+Vancouver Chipmusic Society
+vector graphics
+VGM
+video art
+video game
+Visible Verse festival
+webring
+whazzit / mage
+wildcard
+Wildcat
+Wizard BBS
+Woe
+XBIN
+Yamaha
+ZX Spectrum
 
-a good start!
+... a good start!
 
 Plus some of the Wikipedia scrapes and Artscene Dictionary entries need to be radically revised (basically rewritten):
 
-AAA<br>
-ACiD Productions<br>
-ANSI art<br>
-artpack<br>
-artscene groups<br>
-ASCII<br>
-ASCII art<br>
-BBS<br>
-Creators of Intense Art<br>
-Dark Illustrated<br>
-diskmag - vs. e-mag<br>
-FILE_ID.DIZ<br>
-Fire Graphics<br>
-iCE Enterprises<br>
-lit<br>
-Pablodraw<br>
-RadMan<br>
-Remote Imaging Protocol<br>
-SAC<br>
-the Blade Nation<br>
-TheDraw<br>
-etc.<br>
+AAA
+ACiD Productions
+ANSI art
+artpack
+artscene groups
+ASCII
+ASCII art
+BBS
+Creators of Intense Art
+Dark Illustrated
+diskmag - vs. e-mag
+FILE_ID.DIZ
+Fire Graphics
+iCE Enterprises
+lit
+Pablodraw
+RadMan
+Remote Imaging Protocol
+SAC
+the Blade Nation
+TheDraw
+etc.
 
 ...
 
 It may be useful to consider the general disparate categories of terminology we may need to get into in order to explain our weird past, present and future:
 
-BBS / SysOp jargon (term programs, door games, echomail, etc.)<br>
-early Internet (IRC, shell accounts, telnet, newsgroup, MUDs, webrings, etc.) terminology<br>
-vintage computing (MS-DOS, C64, Amiga, Atari ST) subjects<br>
-computer underground (hacker/warez) culture and slang<br>
-phreaking terminology<br>
-computer graphics/audio/programming topics (bitmaps, vectors, anti-aliasing)<br>
-'90s popular culture phenomena (Image Comics, etc.)<br>
-computer music topics<br>
-Just Vancouver things<br>
-art history (Dada, pointillism, etc.)<br>
+BBS / SysOp jargon (term programs, door games, echomail, etc.)
+early Internet (IRC, shell accounts, telnet, newsgroup, MUDs, webrings, etc.) terminology
+vintage computing (MS-DOS, C64, Amiga, Atari ST) subjects
+computer underground (hacker/warez) culture and slang
+phreaking terminology
+computer graphics/audio/programming topics (bitmaps, vectors, anti-aliasing)
+'90s popular culture phenomena (Image Comics, etc.)
+computer music topics
+Just Vancouver things
+art history (Dada, pointillism, etc.)
+
+consolidate references:
+
+image viewer = art viewer !!! we have this article already, now who links to it?
+blinking = flashing
+loader = intro
+PC-ASCII = CP-437
