@@ -2,6 +2,6 @@ The history of the [IRC] is long and convoluted, but one can concisely state tha
 
 The culture of the EFNet was a little rough (only genteel relative to the Eris-inclusive A-net network that it initially split from) and it wasn't hard to stumble across channels that existed for cybercrime reasons, usually piracy-related.  Crowkeeper felt strongly at the time that we needed to migrate from the EFNet to the DALnet, which would reserve nicknames and channels for users, but we opted to not remove ourselves from where the action was happening in that way.
 
-Remnants of '90s artscene activity are still felt on the EFNet: #ans is synchronized (at least in one direction) via a [bot] [bridge] with the Sixteen Colors Discord, we still run Blender compos on the EFNet IRC, and it is also the home of historic and ongoing [mIRCart](https://github.com/NicheInterests/mistfunk/wiki/mIRCart) activity.
+Remnants of '90s artscene activity are still felt on the EFNet: #ans is synchronized (at least in one direction) via a [bot] [bridge](https://github.com/NicheInterests/mistfunk/wiki/bridge) with the Sixteen Colors Discord, we still run [Blender](https://github.com/NicheInterests/mistfunk/wiki/The-Blender) compos on the EFNet IRC, and it is also the home of historic and ongoing [mIRCart](https://github.com/NicheInterests/mistfunk/wiki/mIRCart) activity.
 
 [EFNet at Wikipedia](https://en.wikipedia.org/wiki/EFnet)
