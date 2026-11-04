@@ -4,4 +4,4 @@ Notably, this occasion also gave its name to a Very Large [joint](https://github
 
 The extraordinary proportions of ACiD Trip make it difficult to display through conventional means in ANSI art viewers, [editor](https://github.com/NicheInterests/mistfunk/wiki/ANSI-art-editor)s, graphics programs, and web browsers, so a video dump of its scrolling display has been arranged via [Trixter] at https://www.youtube.com/watch?v=ocgbtUR28UA , featuring music from Piano Man, ACiD's first musician member.
 
-The credited contributors to the ACiD Trip joint include: access denied, ant, avenging angel, cyonx, deeply disturbed, delicious, radman, enzo, filth, h7, misfit, mattmatthew, ober, retribution, smoke, sonic, spear, the creep fever, the textorcist, ungennant, whazzit, and zerovision.
+The credited contributors to the ACiD Trip joint include: access denied, ant, avenging angel, cyonx, deeply disturbed, delicious, [radman](https://github.com/NicheInterests/mistfunk/wiki/RaD-Man), [enzo], [filth], h7, [misfit], [mattmatthew], ober, retribution, smoke, sonic, spear, the creep fever, the textorcist, [ungennant], [whazzit], and zerovision.
