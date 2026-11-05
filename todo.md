@@ -35,7 +35,6 @@ ArakNet<br>
 arcade<br>
 area code 905<br>
 Arkham Asylum<br>
-art viewer<br>
 artscene<br>
 aSCIIaRENA<br>
 Astek<br>
