@@ -7,10 +7,12 @@
 2600: The Hacker Quarterly<br>
 8088 MPH<br>
 AAG (ANSI Art Gallery)<br>
+Acclaim Entertainment<br>
 Ace<br>
 ACiDDraw<br>
 Acidfrog<br>
 ACiDView<br>
+Acorn Electron<br>
 Activision<br>
 Adlib - HSC music<br>
 Adventure<br>
@@ -49,6 +51,7 @@ BBC Micro<br>
 BC Tel<br>
 Beatle<br>
 Bell Labs<br>
+Benny's Bagels<br>
 Big 5<br>
 BIN<br>
 binary<br>
@@ -58,6 +61,7 @@ Black Sheep Books<br>
 Blade Runner<br>
 Blaze<br>
 blinking<br>
+Blippypixel<br>
 block ASCII<br>
 block characters<br>
 block style<br>
@@ -66,6 +70,7 @@ blog<br>
 break movies<br>
 Break!ASCII<br>
 Breakout<br>
+Browser (Undergrown)<br>
 byte<br>
 CanLit<br>
 Captain Crunch<br>
@@ -89,6 +94,7 @@ crack<br>
 cracker<br>
 cracktro<br>
 Crash '97<br>
+the Creaking Planks<br>
 Crowkeeper<br>
 Cthulu<br>
 Cult of the Dead Cow<br>
@@ -96,6 +102,7 @@ Cyber Purge<br>
 cybercrime / (CCi)<br>
 cyberspace<br>
 Dada<br>
+Darker Image<br>
 ddir<br>
 de l'encre et des tripes<br>
 Defacto 2<br>
@@ -104,6 +111,7 @@ demo<br>
 demoparty<br>
 Demosplash<br>
 Demozoo<br>
+desktop publishing<br>
 dialup<br>
 Diamondie<br>
 Digitiser<br>
@@ -129,6 +137,7 @@ electronic music<br>
 EMIK - EMIK (Equinox Music Interface Kit v1.1) by Hexx<br>
 enzo<br>
 Eto<br>
+Evoke<br>
 FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
 FastTracker 2<br>
 FidoNet<br>
@@ -158,6 +167,7 @@ high ASCII<br>
 hirez<br>
 hirez.org<br>
 Hornet<br>
+Horsenburger<br>
 HRG (Hellraiser Group)<br>
 IBM<br>
 IBM codepage 437<br>
@@ -166,6 +176,7 @@ ICE Online<br>
 icecolor<br>
 IcyDraw<br>
 iDraw<br>
+Illarterate<br>
 IGS<br>
 Infocom<br>
 infofile (NFO)<br>
@@ -184,6 +195,7 @@ Kaypro<br>
 keygen music<br>
 Kibo<br>
 Kirkman<br>
+LDA<br>
 leetspeak<br>
 legacy mode<br>
 Legend of the Red Dragon<br>
@@ -225,6 +237,7 @@ modem<br>
 monkey fondulator drive<br>
 monochrome<br>
 Mortimer - "Dean Richardson, president of Left Coast Systems Corp. (www.mortimer.com), an ISP in Vancouver, British Columbia, Canada"<br>
+Mr. Biffo<br>
 Multics<br>
 Mystic<br>
 NES<br>
@@ -292,6 +305,7 @@ roguelike<br>
 RTFM<br>
 RTTY<br>
 S3M<br>
+Sam Kieth<br>
 Sarcastic Toaster<br>
 SAUCE<br>
 Scenelink https://defacto2.net/v/a42815<br>
@@ -315,6 +329,7 @@ Soulz at Zero<br>
 SPiCE<br>
 Starstew<br>
 Steve Jobs<br>
+Steve "SR" Duncan<br>
 Steve Wozniak<br>
 Stylus<br>
 sysadmin<br>
@@ -365,6 +380,7 @@ Transient Lunacy<br>
 Traxinspace<br>
 TraxWeekly https://resources.openmpt.org/traxweekly/<br>
 Trixter<br>
+Under Construction<br>
 ungennant / lord jazz<br>
 Unicode<br>
 Uniserve<br>
@@ -386,7 +402,9 @@ whazzit / mage<br>
 wildcard<br>
 Wildcat<br>
 Wizard BBS<br>
+Wizard Magazine<br>
 Woe<br>
+WTF<br>
 WWIV<br>
 XBIN<br>
 Yamaha<br>
