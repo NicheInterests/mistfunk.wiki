@@ -33,7 +33,7 @@ References: Interview with Ian Davis, creator of TheDraw, by [RaDMan](https://gi
 
 Cthulu's notes on TheDraw.  Specifically, why consider it in a post-ACiDDraw world?
 
-* TheDraw is, as far as I know, the only ANSI art editor of any kind to support [ANSImation] with a suite of built-in tools.  As well as native support starting from scratch, helpfully, you can provide pre-drawn static 80x25 ANSI screens and use TheDraw to splice them together.  (You can also save static screens with ANSImated transitions.)
+* TheDraw is, as far as I know, the only ANSI art editor of any kind to support ANSImation with a suite of built-in tools.  As well as native support starting from scratch, helpfully, you can provide pre-drawn static 80x25 ANSI screens and use TheDraw to splice them together.  (You can also save static screens with ANSImated transitions.)
 
 * TDF stands for _T_he_D_raw _F_ont, a format saving an entire alphabet's worth of crude pre-drawn ANSI art / ASCII art letters and allowing you to type on the screen with them as with any other kind of font.  The stock selection of TDF fonts that shipped with the editor were underwhelming, but in a misguided effort cementing his notoriety, Roy/SAC went to great lengths to extend classic ANSI art logos into complete TDF font sets without consent or input or awareness of the original logo designers.  This makes TDF fonts a handy tool for BBS SysOps who don't mind stepping on the toes of old elite artists.  TDF font sets have in recent years also begun to see support from [figlet](https://github.com/NicheInterests/mistfunk/wiki/figlet)-like software and [IcyDraw].
 
