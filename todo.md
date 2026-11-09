@@ -156,7 +156,7 @@ GIF2ANS<br>
 glow3<br>
 Glyph Drawing Club<br>
 GOTHiC<br>
-greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both <br>foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.
+greyscale -- less restrictive than it seems on the surface because with white and black colours plus light grey and dark grey (all useable as both foreground AND background with iCEcolour), plus the four ANSI shade blocks... that actually gives artists worryingly a lot of nuance to manage.<br>
 h/p/a<br>
 hacker<br>
 Hayes AT command set<br>
@@ -369,7 +369,6 @@ The Product<br>
 the Project<br>
 The Stile Project<br>
 Todd McFarlane<br>
-Tombstone<br>
 toon - Calvin, Bone, Bloom County, Animaniacs, Inspector / JeD, Toon Goon, watOr, Chromatik<br>
 Total Eclipse ][ BBS<br>
 Tracker Fix<br>
