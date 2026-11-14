@@ -137,6 +137,7 @@ EMIK - EMIK (Equinox Music Interface Kit v1.1) by Hexx<br>
 enzo<br>
 Eto<br>
 Evoke<br>
+Fairlight<br>
 FANSI 1 (8bitMUSH -- MUSHES generally it seems) and 2 (FART, aka freehand, aka no-copy)<br>
 FastTracker 2<br>
 FidoNet<br>
@@ -189,6 +190,7 @@ inverse block style<br>
 Irato<br>
 IRC<br>
 Israfel<br>
+JeD<br>
 jgs<br>
 Kaypro<br>
 keygen music<br>
@@ -201,7 +203,6 @@ Legend of the Red Dragon<br>
 Linux<br>
 lit.org<br>
 loader<br>
-logo<br>
 long-distance<br>
 Lord Nikon<br>
 low ASCII<br>
@@ -293,6 +294,7 @@ Quantum Wormhole<br>
 RAD (Radioactive Aardvark Dung) - rad.edu<br>
 Radiance - both<br>
 raw text<br>
+Razor 1911<br>
 README<br>
 Reality<br>
 RECOiL<br>
@@ -357,6 +359,7 @@ the Edgewise Electrolit Centre<br>
 The Extremist<br>
 the Four Horsemen<br>
 the Green Herring<br>
+the Humble Guys<br>
 the ilf (imagination liberation front)<br>
 the Jargon File<br>
 The Judge<br>
@@ -377,7 +380,9 @@ Tradewars 2002<br>
 Transient Lunacy<br>
 Traxinspace<br>
 TraxWeekly https://resources.openmpt.org/traxweekly/<br>
+TRSI (TriStar / Red Sector Inc.)
 Trixter<br>
+typesetting<br>
 Under Construction<br>
 ungennant / lord jazz<br>
 Unicode<br>
