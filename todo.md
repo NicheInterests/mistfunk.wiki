@@ -71,6 +71,7 @@ Break!ASCII<br>
 Breakout<br>
 Browser (Undergrown)<br>
 byte<br>
+call for submissions<br>
 CanLit<br>
 Captain Crunch<br>
 Celerity<br>
@@ -167,7 +168,6 @@ high ASCII<br>
 hirez<br>
 hirez.org<br>
 Hornet<br>
-Horsenburger<br>
 HRG (Hellraiser Group)<br>
 IBM<br>
 IBM codepage 437<br>
@@ -178,6 +178,7 @@ IcyDraw<br>
 iDraw<br>
 Illarterate<br>
 IGS<br>
+Infiltration<br>
 Infocom<br>
 infofile (NFO)<br>
 Infomatch<br>
@@ -233,7 +234,9 @@ Misprint Manuscripts<br>
 Mistergirls<br>
 mISTFUNK<br>
 MML BASIC music<br>
+Mobygames<br>
 modem<br>
+Mondo 2000<br>
 monkey fondulator drive<br>
 monochrome<br>
 Mortimer - "Dean Richardson, president of Left Coast Systems Corp. (www.mortimer.com), an ISP in Vancouver, British Columbia, Canada"<br>
@@ -288,6 +291,7 @@ poetry slam<br>
 POiSON<br>
 POTS<br>
 Pouet<br>
+publishing<br>
 punch card<br>
 Pungas De Villa Martelli<br>
 Quantum Wormhole<br>
@@ -343,6 +347,7 @@ telephone<br>
 telephony<br>
 telepoetics<br>
 teletext<br>
+Teletext Ltd.<br>
 Telix<br>
 Tengen<br>
 terminal<br>
