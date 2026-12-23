@@ -37,6 +37,7 @@ area code 905<br>
 Arkham Asylum<br>
 artscene<br>
 aSCIIaRENA<br>
+asemic writing<br>
 Astek<br>
 Atari 2600<br>
 Atari Games<br>
@@ -72,6 +73,7 @@ Breakout<br>
 Browser (Undergrown)<br>
 byte<br>
 call for submissions<br>
+calligraphy<br>
 CanLit<br>
 Captain Crunch<br>
 Celerity<br>
@@ -85,7 +87,7 @@ CLI (command line interface)<br>
 Commodore<br>
 computer animation<br>
 computer room<br>
-Concrete<br>
+concrete poetry<br>
 copyparty<br>
 courier<br>
 CP/M<br>
@@ -125,7 +127,6 @@ DR-DOS<br>
 Draw32<br>
 Dreams of Dark, Enchanted Lizards<br>
 dropping carrier<br>
-Duo Daughters<br>
 Dynix<br>
 e-mail<br>
 Ebony Eyes<br>
@@ -201,6 +202,7 @@ LDA<br>
 leetspeak<br>
 legacy mode<br>
 Legend of the Red Dragon<br>
+Lettrism<br>
 Linux<br>
 lit.org<br>
 loader<br>
@@ -214,6 +216,7 @@ mainframe<br>
 Majordomo<br>
 Malibu Comics<br>
 Mario Paint Composer<br>
+Markov chain<br>
 mattmatthew / ts<br>
 Maze<br>
 MegaZeux<br>
@@ -295,7 +298,6 @@ publishing<br>
 punch card<br>
 Pungas De Villa Martelli<br>
 Quantum Wormhole<br>
-RAD (Radioactive Aardvark Dung) - rad.edu<br>
 Radiance - both<br>
 raw text<br>
 Razor 1911<br>
@@ -326,7 +328,6 @@ SID chip<br>
 sixel<br>
 skin<br>
 Slashdot<br>
-slushpile<br>
 small press<br>
 SMILE<br>
 SMS<br>
@@ -352,7 +353,6 @@ Telix<br>
 Tengen<br>
 terminal<br>
 Terminate<br>
-text art<br>
 textfiles.com<br>
 textmode<br>
 textmode art<br>
@@ -382,12 +382,13 @@ Total Eclipse ][ BBS<br>
 Tracker Fix<br>
 tracker music<br>
 Tradewars 2002<br>
-Transient Lunacy<br>
 Traxinspace<br>
 TraxWeekly https://resources.openmpt.org/traxweekly/<br>
 TRSI (TriStar / Red Sector Inc.)
 Trixter<br>
 typesetting<br>
+typewriter art<br>
+typography<br>
 Under Construction<br>
 ungennant / lord jazz<br>
 Unicode<br>
@@ -410,7 +411,6 @@ whazzit / mage<br>
 wildcard<br>
 Wildcat<br>
 Wizard BBS<br>
-Wizard Magazine<br>
 Woe<br>
 WTF<br>
 WWIV<br>
